@@ -6,4 +6,5 @@ __pycache__/
 *.pyc
 *.bak*
 .tmp_json
+.tmp_json_*
 _bg_test.tmp

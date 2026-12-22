@@ -20,7 +20,7 @@ pause
 exit /b 1
 
 :run
-echo Starte Sync mit %PY% ...
-%PY% "get_all_skins.py"
+echo Starte JP-only Sync mit %PY% ...
+%PY% "get_all_skins.py" --all --jp
 echo.
 pause
