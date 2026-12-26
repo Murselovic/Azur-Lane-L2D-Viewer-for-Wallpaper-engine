@@ -475,23 +475,99 @@ def main():
         if not query:
             continue
 
+        import get_all_skins as ses
         q_low = query.lower()
-        matches = [
-            item for item in catalog
-            if q_low in item["display_name"].lower() or q_low in item["skin_code"].lower()
-        ]
+
+        # 1. Live2D-Treffer aus bestehendem Katalog
+        by_norm = {}
+        def _nk(s): return re.sub(r"[^a-z0-9]+", "", str(s or "").lower())
+
+        for item in catalog:
+            if q_low in item["display_name"].lower() or q_low in item["skin_code"].lower():
+                k = _nk(item["display_name"])
+                by_norm[k] = {
+                    "kind": "l2d",
+                    "display_name": item["display_name"],
+                    "skin_code": item["skin_code"],
+                    "folder": item["folder"],
+                    "l2d_item": item,
+                    "dyn_entry": None,
+                    "static_ship": None,
+                }
+
+        # 2. Dynamic/Spine-Treffer aus spine/index.json (JP-Server)
+        sp_idx = fetch_json(f"{DATA_BASE}/spine/index.json") or {}
+        sp_raw = sp_idx.get("skins") or {}
+        sp_list = sp_raw.values() if isinstance(sp_raw, dict) else sp_raw
+        for v in sp_list:
+            if not isinstance(v, dict) or not v.get("available", True) or "JP" not in (v.get("servers") or []):
+                continue
+            ship_en = (v.get("shipName") or {}).get("EN") or (v.get("displayName") or {}).get("EN") or v.get("asset") or ""
+            skin_en = (v.get("skinName") or {}).get("EN") or "Default"
+            disp = f"{ship_en} - {skin_en}"
+            asset = str(v.get("asset") or "")
+            if q_low in disp.lower() or q_low in asset.lower():
+                k = _nk(disp)
+                if k in by_norm:
+                    by_norm[k]["kind"] = "dual"
+                    by_norm[k]["dyn_entry"] = v
+                else:
+                    fld = f"dyn_{ses.slugify_extra(ship_en, skin_en, v.get('id', asset))}"
+                    by_norm[k] = {
+                        "kind": "dynamic",
+                        "display_name": disp,
+                        "skin_code": asset,
+                        "folder": fld,
+                        "l2d_item": None,
+                        "dyn_entry": v,
+                        "static_ship": None,
+                    }
+
+        # 3. Static-Treffer aus ships/index.json (JP-Server)
+        sh_idx = fetch_json(f"{DATA_BASE}/ships/index.json") or {}
+        for sh in (sh_idx.get("ships") or []):
+            if not isinstance(sh, dict) or "JP" not in (sh.get("servers") or []):
+                continue
+            ship_en = (sh.get("names") or {}).get("EN") or (sh.get("names") or {}).get("JP") or sh.get("painting") or ""
+            disp = f"{ship_en} - Default"
+            asset = str(sh.get("painting") or "")
+            if q_low in disp.lower() or q_low in asset.lower():
+                k = _nk(disp)
+                if k not in by_norm:
+                    fld = f"static_{ses.slugify_extra(ship_en, 'default', sh.get('groupId') or asset)}"
+                    by_norm[k] = {
+                        "kind": "static",
+                        "display_name": disp,
+                        "skin_code": asset,
+                        "folder": fld,
+                        "l2d_item": None,
+                        "dyn_entry": None,
+                        "static_ship": sh,
+                    }
+
+        matches = sorted(by_norm.values(), key=lambda x: x["display_name"].lower())
+
+        def _is_entry_installed(m):
+            if m["kind"] == "l2d":
+                return is_skin_complete(m["folder"])
+            if m["kind"] == "dual":
+                dyn_fld = f"dyn_{ses.slugify_extra((m['dyn_entry'].get('shipName') or {}).get('EN') or '', (m['dyn_entry'].get('skinName') or {}).get('EN') or 'Default', m['dyn_entry'].get('id', ''))}"
+                return is_skin_complete(m["folder"]) and os.path.exists(os.path.join(ASSETS_DIR, dyn_fld, "spine_bundle.js"))
+            if m["kind"] == "dynamic":
+                return os.path.exists(os.path.join(ASSETS_DIR, m["folder"], "spine_bundle.js"))
+            return os.path.exists(os.path.join(ASSETS_DIR, m["folder"], "painting.png"))
 
         selected = None
         if not matches:
             print(f"No matches found for '{query}'.")
         elif len(matches) == 1:
             selected = matches[0]
-            print(f"Found: {selected['display_name']} [{selected['skin_code']}]")
+            print(f"Found: [{selected['kind'].upper()}] {selected['display_name']} [{selected['skin_code']}]")
         else:
             print(f"\n{len(matches)} matches found:")
             for idx, m in enumerate(matches, 1):
-                installed = " (already installed)" if is_skin_complete(m["folder"]) else ""
-                print(f"  [{idx}] {m['display_name']}{installed}")
+                installed = " (already installed)" if _is_entry_installed(m) else ""
+                print(f"  [{idx}] [{m['kind'].upper()}] {m['display_name']}{installed}")
 
             choice = input("\nSelect number (or 0 to cancel): ").strip()
             if choice.isdigit():
@@ -500,22 +576,31 @@ def main():
                     selected = matches[num - 1]
 
         if selected:
-            already = is_skin_complete(selected["folder"])
+            already = _is_entry_installed(selected)
             if already and not force_mode:
                 confirm = input(f"'{selected['display_name']}' is already installed. Force re-download? (y/n): ").strip().lower()
             else:
                 label = "Force re-download" if already else "Download"
-                confirm = input(f"{label} '{selected['display_name']}'? (y/n): ").strip().lower()
+                confirm = input(f"{label} [{selected['kind'].upper()}] '{selected['display_name']}'? (y/n): ").strip().lower()
 
             if confirm in ("y", "yes"):
-                marker = os.path.join(ASSETS_DIR, selected["folder"], ".oath_synced_v2")
-                if os.path.exists(marker):
-                    try:
-                        os.remove(marker)
-                    except OSError:
-                        pass
-                if download_single_skin(selected):
-                    rebuild_js_lists()
+                do_force = already or force_mode
+                ok = False
+                if selected["l2d_item"]:
+                    marker = os.path.join(ASSETS_DIR, selected["folder"], ".oath_synced_v2")
+                    if os.path.exists(marker):
+                        try: os.remove(marker)
+                        except OSError: pass
+                    ok = bool(download_single_skin(selected["l2d_item"]))
+                    if ok: rebuild_js_lists()
+                if selected["dyn_entry"]:
+                    res_d = ses.sync_dynamic_skin(selected["dyn_entry"], force=do_force)
+                    ok = bool(res_d) or ok
+                if selected["static_ship"]:
+                    res_s = ses.sync_static_ship(selected["static_ship"], force=do_force)
+                    ok = bool(res_s) or ok
+                if selected["dyn_entry"] or selected["static_ship"]:
+                    ses.rebuild_extra_skins_js()
             else:
                 print("Download cancelled.")
 

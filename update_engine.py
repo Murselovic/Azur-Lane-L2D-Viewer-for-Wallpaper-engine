@@ -86,6 +86,139 @@ def discover_entry_nodes():
 
     return sorted(found)
 
+
+def build_nagami_spine_bundle(new_manifest):
+    spine_chunk = None
+    for fname in sorted(os.listdir(OUT_DIR)):
+        if not fname.endswith(".js") or fname in ("engine-entry.js", "nagami-bundle.js", "nagami-spine-bundle.js"):
+            continue
+        fpath = os.path.join(OUT_DIR, fname)
+        if not os.path.exists(fpath):
+            continue
+        try:
+            with open(fpath, "r", encoding="utf-8", errors="ignore") as f:
+                content = f.read()
+            if "SkeletonBinary" in content and "TextureAtlas" in content and "SpineParser" in content:
+                spine_chunk = fname
+                break
+        except Exception:
+            pass
+
+    if not spine_chunk:
+        print("[Spine Bundle] Kein Spine-Runtime-Chunk gefunden.")
+        return False
+
+    chunk_cache = {}
+    def read_chunk(fn):
+        if fn not in chunk_cache:
+            fp = os.path.join(OUT_DIR, fn)
+            if not os.path.exists(fp):
+                data = fetch_bytes(f"{SITE_URL}/_app/immutable/chunks/{fn}")
+                if data:
+                    with open(fp, "wb") as f:
+                        f.write(data)
+            if os.path.exists(fp):
+                with open(fp, "r", encoding="utf-8", errors="ignore") as f:
+                    chunk_cache[fn] = f.read()
+            else:
+                chunk_cache[fn] = ""
+        return chunk_cache[fn]
+
+    src = read_chunk(spine_chunk)
+    import_re = re.compile(r'import\s*\{([^}]+)\}\s*from\s*["\']\./([^"\']+)["\']\s*;?')
+
+    needed_chunks = {}
+    pixi_aliases = []
+
+    def repl_import(m):
+        spec_str = m.group(1)
+        target_fn = m.group(2)
+        target_src = read_chunk(target_fn)
+        is_pixi = ("createUBOElements" in target_src or "kMaxIfStatementsInShader" in target_src)
+
+        specs = []
+        for part in spec_str.split(","):
+            part = part.strip()
+            if not part:
+                continue
+            if " as " in part:
+                orig, alias = [x.strip() for x in part.split(" as ", 1)]
+            else:
+                orig = alias = part
+            specs.append((orig, alias))
+
+        if is_pixi:
+            for orig, alias in specs:
+                pixi_aliases.append(f"const {alias} = window.PIXI.{orig};")
+            return ""
+
+        mod_var = "__sp_mod_" + re.sub(r'[^A-Za-z0-9_]', '_', target_fn)
+        needed_chunks[target_fn] = mod_var
+        lines = []
+        for orig, alias in specs:
+            lines.append(f"const {alias} = {mod_var}.{orig};")
+        return "\n".join(lines)
+
+    body = import_re.sub(repl_import, src)
+
+    # Unter-Chunks einbetten (ohne deren eigene Imports, falls sie nur kleine Utility-Module sind)
+    dep_blocks = []
+    for dep_fn, mod_var in needed_chunks.items():
+        dep_src = read_chunk(dep_fn)
+        dep_src = import_re.sub("", dep_src)
+        exp_m = re.search(r'export\s*\{([^}]+)\}\s*;?\s*$', dep_src)
+        if exp_m:
+            exp_items = []
+            for part in exp_m.group(1).split(","):
+                part = part.strip()
+                if not part:
+                    continue
+                if " as " in part:
+                    local_n, exp_n = [x.strip() for x in part.split(" as ", 1)]
+                else:
+                    local_n = exp_n = part
+                exp_items.append(f"{exp_n}: {local_n}")
+            dep_body = dep_src[:exp_m.start()] + "\nreturn { " + ", ".join(exp_items) + " };"
+        else:
+            dep_body = dep_src + "\nreturn {};"
+        dep_blocks.append(f"const {mod_var} = (function() {{\n{dep_body}\n}})();")
+
+    # Export-Block am Ende von spine_chunk in window.NagamiSpine umwandeln
+    main_exp_m = re.search(r'export\s*\{([^}]+)\}\s*;?\s*$', body)
+    if not main_exp_m:
+        print(f"[Spine Bundle] Konnte export-Block in {spine_chunk} nicht parsen.")
+        return False
+
+    main_exports = []
+    for part in main_exp_m.group(1).split(","):
+        part = part.strip()
+        if not part:
+            continue
+        if " as " in part:
+            local_n, exp_n = [x.strip() for x in part.split(" as ", 1)]
+        else:
+            local_n = exp_n = part
+        main_exports.append(f"    {exp_n}: {local_n}")
+
+    clean_body = body[:main_exp_m.start()]
+    bundle_js = (
+        "// Auto-generated offline Spine 3.8 runtime bundle from " + spine_chunk + "\n"
+        "(function(global) {\n"
+        "  'use strict';\n"
+        "  if (!global.PIXI) { console.error('[NagamiSpine] PIXI must be loaded first'); return; }\n"
+        + "\n".join("  " + x for x in pixi_aliases) + "\n\n"
+        + "\n\n".join(dep_blocks) + "\n\n"
+        + clean_body + "\n"
+        + "  global.NagamiSpine = {\n" + ",\n".join(main_exports) + "\n  };\n"
+        + "})(window);\n"
+    )
+
+    out_bundle = os.path.join(OUT_DIR, "nagami-spine-bundle.js")
+    with open(out_bundle, "w", encoding="utf-8") as f:
+        f.write(bundle_js)
+    print(f"[Spine Bundle] Built nagami-spine-bundle.js ({len(bundle_js):,} bytes) from {spine_chunk}")
+    return True
+
 def sync_engine():
     print("=== Checking nagami.moe Live2D Engine for updates ===")
     old_manifest = {}
@@ -271,6 +404,8 @@ def sync_engine():
             print(f"  [Warning] Could not resolve all symbols ({sym}, trans={trans_exports}) - kept existing nagami-bundle.js.")
     else:
         print("  [Warning] Could not locate Live2D core/transform chunks for nagami-bundle.js.")
+    build_nagami_spine_bundle(new_manifest)
+
     print(f"\n[Done] New: {stats['new']} | Updated: {stats['updated']} | Unchanged: {stats['unchanged']} (Total: {len(new_manifest)} files)")
 
     # Check Live2D catalog via get_skin.load_catalog()

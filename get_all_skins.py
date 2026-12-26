@@ -1,3 +1,4 @@
+import base64
 import os
 import re
 import json
@@ -87,9 +88,12 @@ VOICE_MAP = {
 }
 
 def fetch_json(url):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    try:
+        req = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except Exception:
+        return None
 
 def download_file(url, dest_path, overwrite=False):
     if not overwrite and os.path.exists(dest_path) and os.path.getsize(dest_path) > 0:
@@ -685,63 +689,287 @@ def apply_catalog_diff_updates():
             pass
 
 
+
+def slugify_extra(ship_name, skin_name, fallback_id):
+    raw = f"{ship_name}_{skin_name}".strip().lower()
+    return re.sub(r"[^a-z0-9]+", "_", raw).strip("_") or f"skin_{fallback_id}"
+
+def download_voices_and_subtitles(skin_dir, skin_id="", ship_id="", asset="", force=False):
+    sub_path = os.path.join(skin_dir, "subtitles.json")
+    sounds_dir = os.path.join(skin_dir, "sounds")
+    if os.path.exists(sub_path) and os.path.isdir(sounds_dir) and len(os.listdir(sounds_dir)) > 0 and not force:
+        return True
+    candidates = []
+    for sid in [str(skin_id or "").strip(), str(ship_id or "").strip()]:
+        if sid:
+            candidates += [f"{DATA_BASE}/voices/EN/{sid}.json", f"{DATA_BASE}/live2d/EN/{sid}.json", f"{DATA_BASE}/voices/JP/{sid}.json", f"{DATA_BASE}/live2d/JP/{sid}.json"]
+    if asset:
+        candidates.append(f"{DATA_BASE}/voices/EN/{urllib.parse.quote(asset)}.json")
+    merged = {}
+    for v_url in candidates:
+        vj = fetch_json(v_url)
+        if isinstance(vj, dict):
+            entries = vj.get(str(skin_id)) or vj.get(str(ship_id)) or vj.get(asset) or vj.get("EN") or vj
+            if isinstance(entries, dict):
+                for k, v in entries.items():
+                    if isinstance(v, dict) and k not in merged:
+                        merged[k] = v
+            if merged and "/EN/" in v_url:
+                break
+    if not merged:
+        return False
+    subtitles = json.load(open(sub_path, encoding="utf-8")) if os.path.exists(sub_path) else {}
+    for raw_key, entry in merged.items():
+        cue = entry.get("cue") or entry.get("audio") or raw_key
+        text = entry.get("text") or entry.get("dialogue") or ""
+        if text:
+            subtitles[raw_key] = text
+        dest_ogg = os.path.join(sounds_dir, f"{raw_key}.ogg")
+        if os.path.exists(dest_ogg) and not force:
+            continue
+        for a_url in [f"{ASSETS_BASE}/JP/voicelines/{cue}.ogg", f"{ASSETS_BASE}/EN/voicelines/{cue}.ogg", f"{ASSETS_BASE}/voicelines/{cue}.ogg", f"{ASSETS_BASE}/EN/voices/{asset}/{cue}.ogg", f"{ASSETS_BASE}/voices/{asset}/{cue}.ogg"]:
+            if download_file(a_url, dest_ogg, overwrite=force):
+                break
+    if subtitles:
+        os.makedirs(skin_dir, exist_ok=True)
+        open(sub_path, "w", encoding="utf-8").write(json.dumps(subtitles, ensure_ascii=False, indent=2))
+    return bool(subtitles)
+
+def download_bg(bg_id):
+    bg_id = str(bg_id or "").strip()
+    if not bg_id: return ""
+    os.makedirs(os.path.join(ASSETS_DIR, "bg"), exist_ok=True)
+    for cand in (f"{bg_id}.png", f"bg_{bg_id}.png", f"star_level_bg_{bg_id}.png"):
+        bd = os.path.join(ASSETS_DIR, "bg", cand)
+        if os.path.exists(bd) or download_file(f"{ASSETS_BASE}/JP/bg/{urllib.parse.quote(cand)}", bd, overwrite=False):
+            return cand
+    return ""
+
+def download_icon(asset, sdir, force=False):
+    i_dest = os.path.join(sdir, "icon.png")
+    if os.path.exists(i_dest) and not force: return True
+    for sub in ("shipyardicon", "paintingface", "squareicon"):
+        if download_file(f"{ASSETS_BASE}/JP/{sub}/{urllib.parse.quote(asset)}.png", i_dest, overwrite=force):
+            return True
+    return False
+def build_offline_spine_bundle(skin_dir, model_meta):
+    layers_payload = []
+    for layer in model_meta.get("layers", []):
+        atlas_fn, skel_fn = layer.get("atlas"), layer.get("skel")
+        tex_fns = layer.get("textures") or []
+        if not atlas_fn or not skel_fn: continue
+        ap, sp = os.path.join(skin_dir, atlas_fn), os.path.join(skin_dir, skel_fn)
+        if not (os.path.exists(ap) and os.path.exists(sp)): return False
+        textures_b64 = {}
+        for tfn in tex_fns:
+            tp = os.path.join(skin_dir, tfn)
+            if not os.path.exists(tp): return False
+            textures_b64[tfn] = "data:image/png;base64," + base64.b64encode(open(tp, "rb").read()).decode("ascii")
+        layers_payload.append({
+            "name": layer.get("name", ""), "atlas": open(ap, "r", encoding="utf-8", errors="ignore").read(),
+            "skelBase64": base64.b64encode(open(sp, "rb").read()).decode("ascii"), "textures": textures_b64,
+            "startingAnimation": layer.get("startingAnimation", "normal"), "loop": bool(layer.get("loop", True)),
+            "initialSkin": layer.get("initialSkin", "default"), "timeScale": float(layer.get("timeScale", 1.0)),
+            "defaultMix": float(layer.get("defaultMix", 0.2)), "position": layer.get("position", [0.0, 0.0]),
+            "scale": layer.get("scale", [1.0, 1.0]), "order": int(layer.get("order", 0)), "sortingOrder": int(layer.get("sortingOrder", 0)),
+        })
+    if not layers_payload: return False
+    bundle = {"asset": model_meta.get("asset", ""), "hitAreas": model_meta.get("hitAreas", []), "layers": layers_payload}
+    open(os.path.join(skin_dir, "spine_bundle.js"), "w", encoding="utf-8").write("window.__ACTIVE_SPINE_BUNDLE__ = " + json.dumps(bundle, ensure_ascii=False) + ";\n")
+    return True
+
+def sync_dynamic_skin(entry, force=False):
+    sid, asset = str(entry.get("id") or "").strip(), str(entry.get("asset") or "").strip()
+    if not sid or not asset: return None
+    ship_id = sid[:-1] if len(sid) >= 5 else ""
+    ship_en = (entry.get("shipName") or {}).get("EN") or (entry.get("displayName") or {}).get("EN") or asset
+    skin_en = (entry.get("skinName") or {}).get("EN") or "Default"
+    folder = f"dyn_{slugify_extra(ship_en, skin_en, sid)}"
+    sdir = os.path.join(ASSETS_DIR, folder)
+    os.makedirs(sdir, exist_ok=True)
+    if os.path.exists(os.path.join(sdir, "spine_bundle.js")) and not force:
+        download_voices_and_subtitles(sdir, sid, ship_id, asset, force=False)
+        return folder
+    m_meta = fetch_json(f"{DATA_BASE}/spine/JP/models/{urllib.parse.quote(asset)}.json")
+    if not isinstance(m_meta, dict) or not m_meta.get("layers"): return None
+    s_meta = fetch_json(f"{DATA_BASE}/spine/JP/skins/{urllib.parse.quote(sid)}.json") or {}
+    open(os.path.join(sdir, "spine_model.json"), "w", encoding="utf-8").write(json.dumps(m_meta, indent=2, ensure_ascii=False))
+    if s_meta: open(os.path.join(sdir, "spine_skin.json"), "w", encoding="utf-8").write(json.dumps(s_meta, indent=2, ensure_ascii=False))
+    files = set(m_meta.get("files") or [])
+    for lyr in m_meta.get("layers", []):
+        files.update([x for x in [lyr.get("skel"), lyr.get("atlas")] + (lyr.get("textures") or []) if x])
+    for fn in sorted(files):
+        dest = os.path.join(sdir, fn)
+        if not os.path.exists(dest) or force:
+            if not download_file(f"{ASSETS_BASE}/JP/spinepainting/{urllib.parse.quote(asset)}/{urllib.parse.quote(fn)}", dest, overwrite=force): return None
+    p_dest = os.path.join(sdir, "painting.png")
+    has_p = (os.path.exists(p_dest) and not force) or bool(download_file(f"{ASSETS_BASE}/JP/painting/{urllib.parse.quote(asset)}.png", p_dest, overwrite=force))
+    download_icon(asset, sdir, force=force)
+    bg_file = download_bg(entry.get("background"))
+    if not build_offline_spine_bundle(sdir, m_meta): return None
+    download_voices_and_subtitles(sdir, sid, ship_id, asset, force=force)
+    meta = {"skinId": sid, "shipId": ship_id, "asset": asset, "shipName": ship_en, "skinName": skin_en, "displayName": f"{ship_en} - {skin_en}", "mode": "dual" if has_p else "spine", "hasPainting": has_p, "bg": bg_file}
+    open(os.path.join(sdir, "meta.json"), "w", encoding="utf-8").write(json.dumps(meta, indent=2, ensure_ascii=False))
+    return folder
+def sync_static_ship(ship, force=False):
+    asset = str(ship.get("painting") or "").strip()
+    gid = str(ship.get("groupId") or "").strip()
+    tid = str(ship.get("templateId") or "").strip()
+    if not asset: return None
+    ship_en = (ship.get("names") or {}).get("EN") or (ship.get("names") or {}).get("JP") or asset
+    folder = f"static_{slugify_extra(ship_en, 'default', gid or asset)}"
+    sdir = os.path.join(ASSETS_DIR, folder)
+    p_dest = os.path.join(sdir, "painting.png")
+    if os.path.exists(p_dest) and not force:
+        download_voices_and_subtitles(sdir, tid, gid, asset, force=False)
+        return folder
+    os.makedirs(sdir, exist_ok=True)
+    if not download_file(f"{ASSETS_BASE}/JP/painting/{urllib.parse.quote(asset)}.png", p_dest, overwrite=force):
+        if not download_file(f"{ASSETS_BASE}/EN/painting/{urllib.parse.quote(asset)}.png", p_dest, overwrite=force):
+            try:
+                if not os.listdir(sdir): os.rmdir(sdir)
+            except Exception: pass
+            return None
+    download_icon(asset, sdir, force=force)
+    download_voices_and_subtitles(sdir, tid, gid, asset, force=force)
+    meta = {"skinId": tid, "shipId": gid, "asset": asset, "shipName": ship_en, "skinName": "Default", "displayName": f"{ship_en} - Default", "mode": "static", "hasPainting": True, "bg": ""}
+    open(os.path.join(sdir, "meta.json"), "w", encoding="utf-8").write(json.dumps(meta, indent=2, ensure_ascii=False))
+    return folder
+
+def existing_assets():
+    seen = set()
+    for folder in os.listdir(ASSETS_DIR):
+        sdir = os.path.join(ASSETS_DIR, folder)
+        if not os.path.isdir(sdir) or folder == "bg": continue
+        seen.add(folder.lower())
+        mp = os.path.join(sdir, "meta.json")
+        if os.path.exists(mp):
+            try:
+                m = json.load(open(mp, encoding="utf-8"))
+                if m.get("asset"): seen.add(str(m["asset"]).lower())
+            except Exception: pass
+    return seen
+
+def rebuild_extra_skins_js():
+    entries = {}
+    for folder in sorted(os.listdir(ASSETS_DIR)):
+        sdir = os.path.join(ASSETS_DIR, folder)
+        if not os.path.isdir(sdir) or folder == "bg": continue
+        mp = os.path.join(sdir, "meta.json")
+        meta = json.load(open(mp, encoding="utf-8")) if os.path.exists(mp) else {}
+        hl, hs, hp = os.path.exists(os.path.join(sdir, f"{folder}.model3.json")), os.path.exists(os.path.join(sdir, "spine_bundle.js")), os.path.exists(os.path.join(sdir, "painting.png"))
+        if not (hl or hs or hp): continue
+        mode = "dual" if ((hl or hs) and hp) else ("live2d" if hl else ("spine" if hs else "static"))
+        entries[folder] = {"folder": folder, "displayName": meta.get("displayName") or folder, "mode": mode, "hasLive2D": hl, "hasSpine": hs, "hasStatic": hp, "bg": meta.get("bg") or ""}
+    open(os.path.join(BASE_DIR, "js", "extraSkinsData.js"), "w", encoding="utf-8").write("const extraSkinsData = " + json.dumps(entries, indent=2, ensure_ascii=False) + ";\n")
+    print(f"[Extra Skins] Updated js/extraSkinsData.js ({len(entries)} entries)")
+
+
+def ask_skin_types(args):
+    flag_map = {"--l2d": "l2d", "--live2d": "l2d", "--dynamic": "dynamic", "--spine": "dynamic", "--dualform": "dualform", "--dual": "dualform", "--static": "static"}
+    chosen = {flag_map[a.lower()] for a in args if a.lower() in flag_map}
+    if "--all" in [a.lower() for a in args]:
+        return {"l2d", "dynamic", "dualform", "static"}
+    if chosen:
+        return chosen
+    print("\nWelche Skin-Arten sollen heruntergeladen werden?")
+    print("  [1] Live2D (l2d)")
+    print("  [2] Dynamic / Spine (dynamic)")
+    print("  [3] Dual-Form (dualform)")
+    print("  [4] Static (static)")
+    print("  [all] Alle 4 Typen")
+    raw = input("Auswahl (z.B. 1,2,3 oder l2d,dynamic,dualform): ").strip().lower()
+    if not raw or raw == "all":
+        return {"l2d", "dynamic", "dualform", "static"}
+    aliases = {"1": "l2d", "l2d": "l2d", "live2d": "l2d", "2": "dynamic", "dynamic": "dynamic", "dyn": "dynamic", "spine": "dynamic", "3": "dualform", "dualform": "dualform", "dual": "dualform", "4": "static", "static": "static"}
+    for tok in re.split(r"[\s,;+]+", raw):
+        if tok in aliases:
+            chosen.add(aliases[tok])
+    return chosen or {"l2d", "dynamic", "dualform", "static"}
+
 if __name__ == "__main__":
     import sys
     raw_args = sys.argv[1:]
     force_mode = "--force" in raw_args
     no_engine = "--no-engine" in raw_args
     filter_terms = [a.lower() for a in raw_args if not a.startswith("--")]
-
-    print("=== Starting Azur Lane Live2D, Engine & Oath Updater ===")
+    selected_types = ask_skin_types(raw_args)
+    print(f"=== Syncing Types: {', '.join(sorted(selected_types))} ===")
 
     if not no_engine:
         try:
             import update_engine
             update_engine.sync_engine()
         except Exception as e:
-            print(f"[Engine] Warning during engine sync: {e}")
+            print(f"[Engine] Warning: {e}")
 
     apply_changelog_updates()
     apply_catalog_diff_updates()
     discovered = discover_new_skins()
 
-    all_folders = [
-        d for d in sorted(os.listdir(ASSETS_DIR))
-        if os.path.isdir(os.path.join(ASSETS_DIR, d)) and d != "bg"
-    ]
+    sp_idx = fetch_json(f"{DATA_BASE}/spine/index.json") or {}
+    sp_raw = sp_idx.get("skins") or {}
+    dyn_items = [v for v in (sp_raw.values() if isinstance(sp_raw, dict) else sp_raw) if isinstance(v, dict) and v.get("available", True) and "JP" in (v.get("servers") or [])]
 
-    if filter_terms:
-        all_folders = [
-            d for d in all_folders
-            if any(term in d.lower() for term in filter_terms)
-        ]
-        print(f"[Filter] Matched {len(all_folders)} folder(s) for: {', '.join(filter_terms)}")
+    def _nk(s): return re.sub(r"[^a-z0-9]+", "", str(s or "").lower())
+    l2d_norms = {_nk(v["display_name"]) for v in discovered.values()}
+    dyn_norms = set()
+    for v in dyn_items:
+        sh = (v.get("shipName") or {}).get("EN") or (v.get("displayName") or {}).get("EN") or ""
+        sk = (v.get("skinName") or {}).get("EN") or "Default"
+        dyn_norms.add(_nk(f"{sh} - {sk}"))
+    dual_norms = l2d_norms & dyn_norms
 
-    if force_mode:
-        print(f"[Force Mode] Resetting {len(all_folders)} skin(s) for full re-sync...")
-        for folder in all_folders:
-            reset_folder_for_resync(folder)
+    # 1. Live2D & Dual-Form Live2D-Teil
+    if "l2d" in selected_types or "dualform" in selected_types:
+        l2d_folders = []
+        for fld, info in sorted(discovered.items()):
+            is_dual = _nk(info["display_name"]) in dual_norms
+            if (is_dual and "dualform" in selected_types) or (not is_dual and "l2d" in selected_types):
+                if not filter_terms or any(t in fld.lower() or t in info["display_name"].lower() for t in filter_terms):
+                    l2d_folders.append(fld)
+        if force_mode:
+            for fld in l2d_folders: reset_folder_for_resync(fld)
+        print(f"[Live2D/Dual] Syncing {len(l2d_folders)} Live2D skin(s)...")
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            futs = {ex.submit(sync_skin_assets, fld, {"skinCode": discovered[fld]["skin_code"], "skinId": discovered[fld]["skin_id"], "shipId": discovered[fld]["ship_id"], "bg": discovered[fld]["bg"]}): fld for fld in l2d_folders}
+            for i, fut in enumerate(as_completed(futs), 1):
+                print(f"  [L2D {i}/{len(l2d_folders)}] Synced {fut.result()}")
+        rebuild_js_lists(discovered)
 
-    def process_folder(folder):
-        meta_path = os.path.join(ASSETS_DIR, folder, "meta.json")
-        meta = {}
-        if os.path.exists(meta_path):
-            try:
-                with open(meta_path, "r", encoding="utf-8") as f:
-                    meta = json.load(f)
-            except Exception:
-                pass
-        if not meta and folder in discovered:
-            meta = {"skinCode": discovered[folder]["skin_code"], "bg": discovered[folder]["bg"]}
+    # 2. Dynamic & Dual-Form Dynamic-Teil
+    if "dynamic" in selected_types or "dualform" in selected_types:
+        target_dyn = []
+        for v in dyn_items:
+            sh = (v.get("shipName") or {}).get("EN") or (v.get("displayName") or {}).get("EN") or v.get("asset") or ""
+            sk = (v.get("skinName") or {}).get("EN") or "Default"
+            disp = f"{sh} - {sk}"
+            is_dual = _nk(disp) in dual_norms
+            if (is_dual and "dualform" in selected_types) or (not is_dual and "dynamic" in selected_types):
+                if not filter_terms or any(t in disp.lower() or t in str(v.get("asset") or "").lower() for t in filter_terms):
+                    target_dyn.append(v)
+        print(f"[Dynamic/Dual] Syncing {len(target_dyn)} Dynamic skin(s)...")
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            futs = {ex.submit(sync_dynamic_skin, it, force_mode): it for it in target_dyn}
+            for i, fut in enumerate(as_completed(futs), 1):
+                it, res = futs[fut], fut.result()
+                print(f"  [Dyn {i}/{len(target_dyn)}] {'Ready' if res else 'Skipped'}: {(it.get('displayName') or {}).get('EN') or it.get('asset')} -> {res or '-'}")
+                if i % 15 == 0: rebuild_extra_skins_js()
 
-        sync_skin_assets(folder, meta)
-        return folder
+    # 3. Static
+    if "static" in selected_types:
+        s_idx = fetch_json(f"{DATA_BASE}/ships/index.json") or {}
+        ships = [s for s in (s_idx.get("ships") or []) if isinstance(s, dict) and "JP" in (s.get("servers") or [])]
+        seen = existing_assets()
+        ships = [s for s in ships if str(s.get("painting") or "").lower() not in seen]
+        if filter_terms:
+            ships = [s for s in ships if any(t in f"{s.get('painting','')} {(s.get('names') or {}).get('EN','')}".lower() for t in filter_terms)]
+        print(f"[Static] Syncing {len(ships)} Static ship artwork(s)...")
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            futs = {ex.submit(sync_static_ship, sh, force_mode): sh for sh in ships}
+            for i, fut in enumerate(as_completed(futs), 1):
+                sh, res = futs[fut], fut.result()
+                print(f"  [Static {i}/{len(ships)}] {'Ready' if res else 'Skipped'}: {(sh.get('names') or {}).get('EN') or sh.get('painting')} -> {res or '-'}")
+                if i % 25 == 0: rebuild_extra_skins_js()
 
-    total = len(all_folders)
-    with ThreadPoolExecutor(max_workers=8) as executor:
-        futures = [executor.submit(process_folder, folder) for folder in all_folders]
-        for idx, future in enumerate(as_completed(futures), 1):
-            folder = future.result()
-            print(f"[{idx}/{total}] Synced {folder}")
-
-    rebuild_js_lists(discovered)
+    rebuild_extra_skins_js()

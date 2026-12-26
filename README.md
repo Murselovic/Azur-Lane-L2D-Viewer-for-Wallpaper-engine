@@ -1,61 +1,36 @@
-# Azur Lane Live2D Viewer (Wallpaper Engine)
+# Azur Lane All-in-One Viewer (Wallpaper Engine)
 
-A local interactive Live2D web wallpaper for Wallpaper Engine. This repository contains only the viewer code, offline engine sync, and asset download scripts — no copyrighted models, textures, audio files, or backgrounds are included.
+A local interactive **Live2D, Dynamic (Spine 3.8–4.3), Static, and Dual-Form** web wallpaper for Wallpaper Engine. This repository contains only the viewer code, offline engine sync, and asset download scripts — no copyrighted models, textures, audio files, or backgrounds are included.
 
 ## Quick Start
 
 1. **Requirements:** Windows 10 or Windows 11 (uses preinstalled `curl.exe` as a fallback) and Python 3 (standard library only, no `pip install` needed; enable `Add python.exe to PATH` during installation).
 2. **Download or extract** this repository into your Wallpaper Engine projects folder (`...\wallpaper_engine\projects\myprojects\Azur lane Live 2D Viewer`).
-3. **Download all skins & backgrounds:** Double-click `update.bat` (auto-detects `py` or `python`), or run `py get_all_skins.py` / `python get_all_skins.py`.
-4. **Download a single skin:** Run `py get_skin.py` (or `python get_skin.py`) inside the project folder.
+3. **Sync skins & backgrounds:** Double-click `update.bat` or run `py get_all_skins.py` / `python get_all_skins.py`. Choose any combination of skin types (`1 = Live2D`, `2 = Dynamic`, `3 = Dual-Form`, `4 = Static`, or `all`), or pass CLI flags (`--l2d`, `--dynamic`, `--dualform`, `--static`, `--all`).
+4. **Download a single skin:** Run `py get_skin.py` (or `python get_skin.py`) inside the project folder to search across all skin types (`[L2D]`, `[DYNAMIC]`, `[STATIC]`, `[DUAL]`) for any ship.
 5. **Open in Wallpaper Engine:** Select the project under *My Projects* or open `project.json` in the editor.
 
 > **Troubleshooting:** If voice audio is silent in Wallpaper Engine, open display settings (*Choose Display*) and make sure the active monitor is not muted.
 
 ## 1. Project and Folder Structure
 
-All frontend paths are relative to the project root so the wallpaper loads directly in Wallpaper Engine without a local web server:
+- `index.html`: Base layout, `#charModal` selector with `#skinTypeFilterRow` type bar, alphabet bar, 4-column `.selectCharacter` grid, and playback/scale controls.
+- `js/main.js`: Manages the `Viewer` class, PIXI setup, Live2D loading, JP voice/subtitle playback with Oath/alias mapping, favorites sorting, and mouse follow.
+- `js/spine-offline-player.js`: Offline Spine 3.8–4.3 renderer (`window.SpineOfflinePlayer`) for Dynamic skins with full-screen cover/contain scaling and live Size/X/Y slider binding.
+- `js/all-in-one-bridge.js`: Integrates Live2D, Dynamic Spine, Static, and Dual-Form (`Live2D <-> Dynamic` / `Dynamic <-> Static`) modes, type filters (`ALL TYPES`, `LIVE2D`, `DYNAMIC`, `STATIC`, `DUAL-FORM`, `★ FAVORITES`), and `localStorage` favorites protection on reset.
+- `js/charData.js`, `js/extraSkinsData.js`, `js/backgroundData.js`: Locally generated skin, extra-mode metadata, and background indexes.
+- `update.bat`, `get_all_skins.py`, `get_skin.py`: Windows launcher and unified Python downloaders (100% JP server assets/voicelines + EN subtitles).
+- `update_engine.py` & `lib/nagami-engine/`: Mirrors and bundles the Live2D (`nagami-bundle.js`) and Spine 3.7–4.3 (`nagami-spine-bundle.js`) runtimes for offline `file://` execution.
+- `assets/<folder>/` & `assets/bg/`: Local skin folders (`<folder>.model3.json`, `spine_bundle.js`, `painting.png`, `states.json`, `subtitles.json`, `sounds/*.ogg`, `icon.*`, `meta.json`) and background images.
 
-- `index.html`: Base layout (background `<img>`, PIXI canvas, `#charModal` modal with alphabet bar and 4-column `.selectCharacter` grid, and settings such as `#lookAtPointerCheckbox`) plus skin card CSS.
-- `js/main.js`: Manages the `Viewer` class (`window.viewerInstance`), PIXI setup, skin loading/switching, background assignment (`selectBG`), favorites, filtering, and mouse follow.
-- `js/charData.js`: Locally generated mapping from `displayName` (`"Ship - Skin"`) to `folder`.
-- `js/backgroundData.js`: Locally generated list of image files inside `assets/bg/`.
-- `update.bat`: Windows launcher that detects `py` or `python` and runs `get_all_skins.py`.
-- `get_all_skins.py` and `get_skin.py`: Python scripts for full library syncing (with changelog tracking) and interactive single-skin downloads.
-- `update_engine.py`: Mirrors and bundles the Live2D viewer engine scripts into `lib/nagami-engine/` for offline `file://` execution.
-- `lib/nagami-engine/`: Stores synced engine chunks, `engine_manifest.json`, `engine-entry.js`, and the classic offline bundle `nagami-bundle.js`.
-- `assets/bg/<folder>.<ext>`: Local background images (`png`, `webp`, `jpg`, `jpeg`).
-- `assets/.last_changelog_run`: Stores the latest processed `data.nagami.moe` changelog run ID.
-- `assets/<folder>/`: One directory per skin containing `<folder>.model3.json`, `<folder>.animator.json`, `states.json`, `icon.<ext>`, `meta.json`, `subtitles.json`, `sounds/*.ogg`, and `.oath_synced_v2`.
+## 2. Features & Architecture
 
-## 2. Asset Fetching with Python (`get_all_skins.py` & `get_skin.py`)
-
-### Server Separation
-
-- **Data and metadata (`data.nagami.moe`):** `l2d_mapping.json` maps ships, skins (`skin_code` / `prefab`), and the `bg` field. Interaction/state files are fetched from `/live2d/{EN,JP,CN}/skins/<skin_code>.json` (with root and legacy fallbacks) and saved locally as `states.json`.
-- **Media files (`azlassets.nagami.moe`):** Models, `.animator.json`, backgrounds, portraits, and `/voicelines/<cue>.ogg` audio files are resolved across `EN/`, `JP/`, `CN/`, and unprefixed paths.
-
-### Download Mechanics & Incremental Updates
-
-- **Primary path (`urllib.request`):** Uses matching `User-Agent` and `Referer` headers and discards HTML error pages (`<!DOCTYPE`). HTTP `404` returns `False` immediately; other errors fall back to Windows `curl.exe -s -L -f`.
-- **Changelog tracking (`get_all_skins.py`):** Checks `https://nagami.moe` against `assets/.last_changelog_run` and resets `.oath_synced_v2` / `.no_bg` only for skins modified in newer runs.
-- **Background and card icon resolution:** Resolves `bg` values across plain names, `bg_<name>`, and `star_level_bg_<name>` (`png`, `webp`, `jpg`, `jpeg`). Card portraits (`icon.*`) prioritize `shipyardicon`, followed by `paintingface` and `squareicon`.
-- **Single-skin download (`get_skin.py`):** Filters the catalog by ship/skin name or `skin_code`, checks `is_skin_complete()` (requiring `states.json` to be at least `200` bytes alongside `<folder>.model3.json` and `<folder>.animator.json`), downloads missing files, and rebuilds `js/charData.js` and `js/backgroundData.js`.
-
-## 3. Offline Engine Sync and Bundling (`update_engine.py`)
-
-- **Entry node discovery (`discover_entry_nodes`):** Downloads `/live2d-viewer` via `curl.exe`, collects `_app/immutable/nodes/` and `_app/immutable/chunks/` references, and scans node files for `newMainOffset` or `live2d-viewer`.
-- **Chunk download & path rewriting (`process_file`):** Rewrites relative `../chunks/` imports to `./` for local resolution and recursively downloads imported sub-chunks.
-- **SHA-256 manifest & bundles:** Tracks file hashes in `lib/nagami-engine/engine_manifest.json`, removes obsolete chunks, writes `engine-entry.js` (`window.NagamiEngine`), and builds the classic IIFE bundle `nagami-bundle.js` (`window.NagamiCore`) for `file://` loading.
-
-## 4. Rendering Pipeline, Selector UI, and Mouse Follow (`js/main.js`)
-
-- **Transparent PIXI canvas:** Runs `new PIXI.Application(...)` with `backgroundAlpha: 0`, `resizeTo: window`, `antialias: true`, `stencil: true`, and `premultipliedAlpha: false`.
-- **Background control (`selectBG(id)`):** Updates `#backgroundImage` with `./assets/bg/<id>` (`display: block`) or hides it when no background file exists.
-- **4-column skin selector (`.selectCharacter`):** Renders `.skin-card-wrap` cards with `3:4` portrait thumbnails (`./assets/<folder>/icon.*`), `L2D` / `BG` badges, `localStorage` favorites (`favoriteSkins`), and `ALL` / `#` / `A`-`Z` filtering.
-- **Mouse follow & parameter focus:** Normalizes pointer coordinates in `this.focusTarget`, smooths them with `smoothDamp(..., 0.15, dt)` while `#lookAtPointerCheckbox` is active, and re-applies `applyParaRangeFocus` after `this.nagamiController.update(...)` so idle motions do not override gaze parameters.
+- **JP Server Assets & EN Subtitles:** Fetches all models, Spine paintings, static artworks, backgrounds, icons, and `/JP/voicelines/<cue>.ogg` files from `azlassets.nagami.moe/JP/` while loading English dialogue texts from `data.nagami.moe`.
+- **Offline Spine Bundling:** Packages each Dynamic skin's `.atlas`, `.skel` (Base64), and `.png` textures into `spine_bundle.js` so Spine animations run cleanly under `file://` without CORS issues.
+- **Unified Selector & Protected Favorites:** Combines type filters, alphabet filtering, and search; keeps `favoriteSkins` sorted at the top and preserves them across *Reset All Settings*.
+- **Full-Viewport Scaling:** Automatically adapts 16:9 scene artworks (`cover`) and portrait artworks (`contain`) to the viewport with live Size, X, and Y adjustments.
 
 ## Credits & License
 
-- Based on the original web viewer project: `N1ades (GitHub: https://github.com/N1ades | Website: https://n1ades.github.io/ | Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3038726815)`.
+- Based on the original web viewer project: `N1ades (GitHub: https://github.com | Website: https://github.io | Steam Workshop: https://steamcommunity.com)`.
 - Licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see `LICENSE` for details.

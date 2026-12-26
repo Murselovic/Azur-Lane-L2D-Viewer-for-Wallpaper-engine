@@ -651,7 +651,7 @@ class Viewer {
                 .map(fn => fn.replace(/\.(png|jpg|jpeg|webp)$/i, '').toLowerCase())
         );
 
-        Object.entries(charData).forEach(([displayName, folder]) => {
+        Object.entries(charData).sort((a, b) => { const fa = favs.includes(a[1]) ? 0 : 1; const fb = favs.includes(b[1]) ? 0 : 1; return fa !== fb ? fa - fb : a[0].localeCompare(b[0]); }).forEach(([displayName, folder]) => {
             const parts = displayName.split(' - ');
             const shipName = parts[0] || displayName;
             const skinName = parts.slice(1).join(' - ') || 'Default';
@@ -680,7 +680,7 @@ class Viewer {
 
             const badges = document.createElement('div');
             badges.className = 'skin-badges';
-            badges.innerHTML = `<span class="skin-badge">L2D</span>` +
+            badges.innerHTML = (window.AllInOneBridge ? window.AllInOneBridge.getBadge(folder) : `<span class="skin-badge">L2D</span>`) +
                 (bgSet.has(folder.toLowerCase()) ? `<span class="skin-badge">BG</span>` : '');
 
             const favBtn = document.createElement('button');
@@ -699,6 +699,21 @@ class Viewer {
                 localStorage.setItem('favoriteSkins', JSON.stringify(favs));
                 favBtn.classList.toggle('active', idx < 0);
                 favBtn.textContent = idx < 0 ? '★' : '☆';
+                const grid = this.selectCharacter;
+                if (grid) {
+                    const items = Array.from(grid.querySelectorAll('.skin-card-wrap'));
+                    items.sort((a, b) => {
+                        const va = a.querySelector('input')?.value || '';
+                        const vb = b.querySelector('input')?.value || '';
+                        const fa = favs.includes(va) ? 0 : 1;
+                        const fb = favs.includes(vb) ? 0 : 1;
+                        return fa !== fb ? fa - fb : (a.dataset.search || '').localeCompare(b.dataset.search || '');
+                    });
+                    items.forEach(el => grid.appendChild(el));
+                    if (window.AllInOneBridge && typeof window.AllInOneBridge.applyCardFilter === 'function') {
+                        window.AllInOneBridge.applyCardFilter();
+                    }
+                }
             });
 
             const img = document.createElement('img');
@@ -836,6 +851,11 @@ class Viewer {
             this.app.stage.removeChild(this.model);
             this.model.destroy({ children: true });
             this.model = null;
+        }
+
+        if (window.AllInOneBridge && typeof window.AllInOneBridge.handleCharacter === "function") {
+            const handledExtra = await window.AllInOneBridge.handleCharacter(this, value);
+            if (handledExtra) return;
         }
 
         const modelUrl = "./assets/" + value + "/" + value + ".model3.json";
@@ -1356,11 +1376,14 @@ this.nagamiController.endWarmup();
     }
 
     async startAnimation(motionGroup) {
-        if (!this.model) return;
-
         const oathCb = document.getElementById('oathModeCheckbox');
         const isOath = oathCb && oathCb.checked;
 
+        if (!this.model && window.AllInOneBridge && typeof window.AllInOneBridge.triggerSpineMotion === 'function') {
+            window.AllInOneBridge.triggerSpineMotion(motionGroup, isOath);
+        }
+
+        if (this.model) {
         const mm = this.model.internalModel.motionManager;
         const definitions = mm.definitions || {};
         const allGroups = Object.keys(definitions);
@@ -1397,6 +1420,7 @@ this.nagamiController.endWarmup();
             }
             this.model.motion(exactGroup, 0, 3);
         }
+        }
 
         if (this.currentAudio) {
             this.currentAudio.pause();
@@ -1415,11 +1439,21 @@ this.nagamiController.endWarmup();
             activeCard.classList.add('playing');
         }
 
+        const aliasMap = {
+            touch_body: ["touch", "touch_1", "touch1"],
+            touch_special: ["touch2", "touch_2"],
+            touch_head: ["headtouch", "touch_head", "touch"],
+            wedding: ["propose", "feeling5"],
+            mvp: ["win_mvp", "win"],
+            gift: ["gift_prefer", "gift_normal"],
+            get: ["unlock"]
+        };
+        const baseKeys = [motionGroup, ...(aliasMap[motionGroup.toLowerCase()] || [])];
+        const candidates = [];
+        if (isOath) baseKeys.forEach(k => candidates.push(k + "_ex"));
+        baseKeys.forEach(k => candidates.push(k));
+
         if (this.currentCharFolder && this.voiceVolume > 0) {
-            const candidates = [];
-            if (isOath) candidates.push(motionGroup + "_ex");
-            candidates.push(motionGroup);
-            if (motionGroup === "get") candidates.push("unlock");
 
             const tryAudioQueue = (list) => {
                 if (!list.length) {
@@ -1448,7 +1482,7 @@ this.nagamiController.endWarmup();
                     }
                 };
                 audio.addEventListener('ended', clearPlayingState);
-                audio.addEventListener('error', clearPlayingState);
+                audio.addEventListener('error', () => tryAudioQueue(list.slice(1)));
 
                 audio.play().catch(() => {
                     tryAudioQueue(list.slice(1));
@@ -1469,10 +1503,11 @@ this.nagamiController.endWarmup();
         clearTimeout(this.subtitleTimeout);
         let text = null;
         if (this.currentSubtitles) {
-            if (isOath && this.currentSubtitles[motionGroup + "_ex"]) {
-                text = this.currentSubtitles[motionGroup + "_ex"];
-            } else {
-                text = this.currentSubtitles[motionGroup] || (motionGroup === "get" ? this.currentSubtitles["unlock"] : null);
+            for (const k of candidates) {
+                if (this.currentSubtitles[k]) {
+                    text = this.currentSubtitles[k];
+                    break;
+                }
             }
         }
 
