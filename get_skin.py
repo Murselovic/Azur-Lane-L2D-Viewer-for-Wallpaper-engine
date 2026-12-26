@@ -154,9 +154,8 @@ def load_catalog():
     ts = int(time.time())
     mapping = None
     for url in [
-        f"{DATA_BASE}/live2d/EN/l2d_mapping.json?v={ts}",
         f"{DATA_BASE}/live2d/JP/l2d_mapping.json?v={ts}",
-        f"{DATA_BASE}/live2d/CN/l2d_mapping.json?v={ts}"
+        f"{DATA_BASE}/live2d/EN/l2d_mapping.json?v={ts}",
     ]:
         mapping = fetch_json(url)
         if isinstance(mapping, dict):
@@ -238,9 +237,8 @@ def download_single_skin(item):
     model_base_url = None
     local_model3 = os.path.join(skin_dir, f"{folder}.model3.json")
     for prefix in [
-        f"{ASSETS_BASE}/EN/live2d/{skin_code}",
         f"{ASSETS_BASE}/JP/live2d/{skin_code}",
-        f"{ASSETS_BASE}/CN/live2d/{skin_code}",
+        f"{ASSETS_BASE}/EN/live2d/{skin_code}",
         f"{ASSETS_BASE}/live2d/{skin_code}"
     ]:
         if download_file(f"{prefix}/{skin_code}.model3.json", local_model3):
@@ -274,16 +272,13 @@ def download_single_skin(item):
 
     if not os.path.exists(states_path) or os.path.getsize(states_path) < 200:
         for s_url in [
-            f"{DATA_BASE}/live2d/EN/skins/{skin_code}.json",
             f"{DATA_BASE}/live2d/JP/skins/{skin_code}.json",
-            f"{DATA_BASE}/live2d/CN/skins/{skin_code}.json",
+            f"{DATA_BASE}/live2d/EN/skins/{skin_code}.json",
             f"{DATA_BASE}/live2d/skins/{skin_code}.json",
-            f"{DATA_BASE}/live2d/EN/{skin_code}.json",
-            f"{DATA_BASE}/l2d/EN/{skin_code}.json",
             f"{DATA_BASE}/live2d/JP/{skin_code}.json",
             f"{DATA_BASE}/l2d/JP/{skin_code}.json",
-            f"{DATA_BASE}/live2d/CN/{skin_code}.json",
-            f"{DATA_BASE}/l2d/CN/{skin_code}.json",
+            f"{DATA_BASE}/live2d/EN/{skin_code}.json",
+            f"{DATA_BASE}/l2d/EN/{skin_code}.json",
             f"{DATA_BASE}/live2d/{skin_code}.json",
             f"{DATA_BASE}/l2d/{skin_code}.json",
             f"{DATA_BASE}/{skin_code}.json",
@@ -315,9 +310,8 @@ def download_single_skin(item):
         found_bg = False
         for cand in [x for c in bg_candidates for x in (c, chr(115)+chr(116)+chr(97)+chr(114)+chr(95)+chr(108)+chr(101)+chr(118)+chr(101)+chr(108)+chr(95)+chr(98)+chr(103)+chr(95)+str(c))]:
             for bg_prefix in [
-                f"{ASSETS_BASE}/EN/bg",
                 f"{ASSETS_BASE}/JP/bg",
-                f"{ASSETS_BASE}/CN/bg",
+                f"{ASSETS_BASE}/EN/bg",
                 f"{ASSETS_BASE}/bg",
                 f"{ASSETS_BASE}/EN/background",
                 f"{ASSETS_BASE}/background"
@@ -340,9 +334,8 @@ def download_single_skin(item):
     ]))
     found_icon = False
     for icon_prefix in [
-        f"{ASSETS_BASE}/EN/shipyardicon",
         f"{ASSETS_BASE}/JP/shipyardicon",
-        f"{ASSETS_BASE}/CN/shipyardicon",
+        f"{ASSETS_BASE}/EN/shipyardicon",
         f"{ASSETS_BASE}/shipyardicon",
         f"{ASSETS_BASE}/EN/paintingface",
         f"{ASSETS_BASE}/EN/squareicon",
@@ -371,10 +364,10 @@ def download_single_skin(item):
     voice_json = None
     voice_candidates = []
     if skin_id:
-        voice_candidates.extend([f"{DATA_BASE}/voices/EN/{skin_id}.json", f"{DATA_BASE}/live2d/EN/{skin_id}.json"])
+        voice_candidates.extend([f"{DATA_BASE}/voices/EN/{skin_id}.json", f"{DATA_BASE}/live2d/EN/{skin_id}.json", f"{DATA_BASE}/voices/JP/{skin_id}.json", f"{DATA_BASE}/live2d/JP/{skin_id}.json"])
     if ship_id:
-        voice_candidates.extend([f"{DATA_BASE}/voices/EN/{ship_id}.json", f"{DATA_BASE}/live2d/EN/{ship_id}.json"])
-    voice_candidates.append(f"{DATA_BASE}/voices/EN/{skin_code}.json")
+        voice_candidates.extend([f"{DATA_BASE}/voices/EN/{ship_id}.json", f"{DATA_BASE}/live2d/EN/{ship_id}.json", f"{DATA_BASE}/voices/JP/{ship_id}.json", f"{DATA_BASE}/live2d/JP/{ship_id}.json"])
+    voice_candidates.extend([f"{DATA_BASE}/voices/EN/{skin_code}.json", f"{DATA_BASE}/voices/JP/{skin_code}.json"])
 
     for v_url in voice_candidates:
         voice_json = fetch_json(v_url)
@@ -394,9 +387,8 @@ def download_single_skin(item):
                     subtitles[raw_key] = text
 
                 audio_urls = [
-                    f"{ASSETS_BASE}/EN/voicelines/{cue}.ogg",
                     f"{ASSETS_BASE}/JP/voicelines/{cue}.ogg",
-                    f"{ASSETS_BASE}/CN/voicelines/{cue}.ogg",
+                    f"{ASSETS_BASE}/EN/voicelines/{cue}.ogg",
                     f"{ASSETS_BASE}/voicelines/{cue}.ogg",
                     f"{ASSETS_BASE}/EN/voices/{skin_code}/{cue}.ogg",
                     f"{ASSETS_BASE}/EN/voices/{ship_id}/{cue}.ogg",
@@ -461,12 +453,25 @@ def rebuild_js_lists():
 
 
 def main():
+    import sys
+    args = [a for a in sys.argv[1:] if a != "--force"]
+    force_mode = "--force" in sys.argv[1:]
+    cli_query = " ".join(args).strip() if args else None
+
+    if force_mode:
+        print("[Force Mode] Bestehende Skins werden bei Auswahl neu heruntergeladen.")
+
     catalog = load_catalog()
     if not catalog:
         return
 
     while True:
-        query = input("\nWhich skin? ").strip()
+        if cli_query:
+            query = cli_query
+            cli_query = None
+            print(f"\nSearching for: {query}")
+        else:
+            query = input("\nWhich skin? ").strip()
         if not query:
             continue
 
@@ -495,15 +500,24 @@ def main():
                     selected = matches[num - 1]
 
         if selected:
-            if is_skin_complete(selected["folder"]):
-                print("Skin already downloaded!")
+            already = is_skin_complete(selected["folder"])
+            if already and not force_mode:
+                confirm = input(f"'{selected['display_name']}' is already installed. Force re-download? (y/n): ").strip().lower()
             else:
-                confirm = input(f"Download '{selected['display_name']}'? (y/n): ").strip().lower()
-                if confirm in ("y", "yes"):
-                    if download_single_skin(selected):
-                        rebuild_js_lists()
-                else:
-                    print("Download cancelled.")
+                label = "Force re-download" if already else "Download"
+                confirm = input(f"{label} '{selected['display_name']}'? (y/n): ").strip().lower()
+
+            if confirm in ("y", "yes"):
+                marker = os.path.join(ASSETS_DIR, selected["folder"], ".oath_synced_v2")
+                if os.path.exists(marker):
+                    try:
+                        os.remove(marker)
+                    except OSError:
+                        pass
+                if download_single_skin(selected):
+                    rebuild_js_lists()
+            else:
+                print("Download cancelled.")
 
         again = input("\nSearch for another skin? (y/n): ").strip().lower()
         if again not in ("y", "yes"):

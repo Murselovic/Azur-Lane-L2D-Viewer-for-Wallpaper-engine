@@ -1,0 +1,1262 @@
+{
+  "abeikelongbi_3": {
+    "name": "Abercrombie - Mischief on the Rocks",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Abercrombie - Mischief on the Rocks\", \"folder\": \"abercrombie_mischief_on_the_rocks\", \"raw_skin\": {\"bg\": \"145\", \"hx\": true, \"id\": \"213042\", \"names\": {\"CN\": \"坏坏兔的恶作剧！\", \"EN\": \"Mischief on the Rocks\", \"JP\": \"ミスチーフ・レッド\"}, \"prefab\": \"abeikelongbi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"21304\", \"ship_name\": \"Abercrombie\", \"skin_code\": \"abeikelongbi_3\", \"skin_id\": \"213042\", \"skin_name\": \"Mischief on the Rocks\"}",
+    "folder": "abercrombie_mischief_on_the_rocks"
+  },
+  "sipeibojue_5": {
+    "name": "Admiral Graf Spee - World's♥Cutest",
+    "sig": "{\"bg\": \"120\", \"display_name\": \"Admiral Graf Spee - World's♥Cutest\", \"folder\": \"admiral_graf_spee_world_s_cutest\", \"raw_skin\": {\"bg\": \"120\", \"id\": \"403054\", \"names\": {\"CN\": \"铁血♥最可爱\", \"EN\": \"World's♥Cutest\", \"JP\": \"Tekketsu♥Kawaii\"}, \"prefab\": \"sipeibojue_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 11}, \"ship_id\": \"40305\", \"ship_name\": \"Admiral Graf Spee\", \"skin_code\": \"sipeibojue_5\", \"skin_id\": \"403054\", \"skin_name\": \"World's♥Cutest\"}",
+    "folder": "admiral_graf_spee_world_s_cutest"
+  },
+  "naximofu_2": {
+    "name": "Admiral Nakhimov - First Time in the Limelight",
+    "sig": "{\"bg\": \"150\", \"display_name\": \"Admiral Nakhimov - First Time in the Limelight\", \"folder\": \"admiral_nakhimov_first_time_in_the_limelight\", \"raw_skin\": {\"bg\": \"150\", \"id\": \"799021\", \"names\": {\"CN\": \"聚光灯下的初体验\", \"EN\": \"First Time in the Limelight\", \"JP\": \"スポットライト・デビュー\"}, \"prefab\": \"naximofu_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"79902\", \"ship_name\": \"Admiral Nakhimov\", \"skin_code\": \"naximofu_2\", \"skin_id\": \"799021\", \"skin_name\": \"First Time in the Limelight\"}",
+    "folder": "admiral_nakhimov_first_time_in_the_limelight"
+  },
+  "zengkehaijunshangjiang_2": {
+    "name": "Admiral Zenker - Fun with...Interrogations?",
+    "sig": "{\"bg\": \"131\", \"display_name\": \"Admiral Zenker - Fun with...Interrogations?\", \"folder\": \"admiral_zenker_fun_with_interrogations\", \"raw_skin\": {\"bg\": \"131\", \"id\": \"404071\", \"names\": {\"CN\": \"心动审讯练习中 \", \"EN\": \"Fun with...Interrogations?\", \"JP\": \"ドキドキ尋問タイム\"}, \"prefab\": \"zengkehaijunshangjiang_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 12}, \"ship_id\": \"40407\", \"ship_name\": \"Admiral Zenker\", \"skin_code\": \"zengkehaijunshangjiang_2\", \"skin_id\": \"404071\", \"skin_name\": \"Fun with...Interrogations?\"}",
+    "folder": "admiral_zenker_fun_with_interrogations"
+  },
+  "chicheng_5": {
+    "name": "Akagi - Dawn-Phoenix's Summons",
+    "sig": "{\"bg\": \"152\", \"display_name\": \"Akagi - Dawn-Phoenix's Summons\", \"folder\": \"akagi_dawn_phoenix_s_summons\", \"raw_skin\": {\"bg\": \"152\", \"id\": \"307014\", \"names\": {\"CN\": \"朝凰来仪\", \"EN\": \"Dawn-Phoenix's Summons\", \"JP\": \"朝凰来儀\"}, \"prefab\": \"chicheng_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"30701\", \"ship_name\": \"Akagi\", \"skin_code\": \"chicheng_5\", \"skin_id\": \"307014\", \"skin_name\": \"Dawn-Phoenix's Summons\"}",
+    "folder": "akagi_dawn_phoenix_s_summons"
+  },
+  "mingshi": {
+    "name": "Akashi - Default",
+    "sig": "{\"bg\": \"4\", \"display_name\": \"Akashi - Default\", \"folder\": \"akashi_default\", \"raw_skin\": {\"bg\": \"4\", \"id\": \"312010\", \"names\": {\"CN\": \"{namecode:98}\", \"EN\": \"Akashi\", \"JP\": \"明石\"}, \"prefab\": \"mingshi\", \"servers\": [\"EN\", \"CN\", \"JP\"]}, \"ship_id\": \"31201\", \"ship_name\": \"Akashi\", \"skin_code\": \"mingshi\", \"skin_id\": \"312010\", \"skin_name\": \"Default\"}",
+    "folder": "akashi_default"
+  },
+  "aerbien_5": {
+    "name": "Albion - Awkward Fairy of the Arcade",
+    "sig": "{\"bg\": \"607\", \"display_name\": \"Albion - Awkward Fairy of the Arcade\", \"folder\": \"albion_awkward_fairy_of_the_arcade\", \"raw_skin\": {\"bg\": \"607\", \"id\": \"206074\", \"names\": {\"CN\": \"生涩的游戏时光\", \"EN\": \"Awkward Fairy of the Arcade\", \"JP\": \"ネオンまとう妖精遊戯\"}, \"prefab\": \"aerbien_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 16}, \"ship_id\": \"20607\", \"ship_name\": \"Albion\", \"skin_code\": \"aerbien_5\", \"skin_id\": \"206074\", \"skin_name\": \"Awkward Fairy of the Arcade\"}",
+    "folder": "albion_awkward_fairy_of_the_arcade"
+  },
+  "aerbien_3": {
+    "name": "Albion - Scent of Spring in the Red Pavilion",
+    "sig": "{\"bg\": \"152\", \"display_name\": \"Albion - Scent of Spring in the Red Pavilion\", \"folder\": \"albion_scent_of_spring_in_the_red_pavilion\", \"raw_skin\": {\"bg\": \"152\", \"id\": \"206072\", \"names\": {\"CN\": \"香气来朱阁\", \"EN\": \"Scent of Spring in the Red Pavilion\", \"JP\": \"春の香りは丹閣に吹き抜けて\"}, \"prefab\": \"aerbien_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"20607\", \"ship_name\": \"Albion\", \"skin_code\": \"aerbien_3\", \"skin_id\": \"206072\", \"skin_name\": \"Scent of Spring in the Red Pavilion\"}",
+    "folder": "albion_scent_of_spring_in_the_red_pavilion"
+  },
+  "ailunsamuna_2": {
+    "name": "Allen M. Sumner - Charming Rabbit",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Allen M. Sumner - Charming Rabbit\", \"folder\": \"allen_m_sumner_charming_rabbit\", \"raw_skin\": {\"bg\": \"145\", \"hx\": true, \"id\": \"101451\", \"names\": {\"CN\": \"Charming Rabbit\", \"EN\": \"Charming Rabbit\", \"JP\": \"チャーミングラビット\"}, \"prefab\": \"ailunsamuna_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"10145\", \"ship_name\": \"Allen M. Sumner\", \"skin_code\": \"ailunsamuna_2\", \"skin_id\": \"101451\", \"skin_name\": \"Charming Rabbit\"}",
+    "folder": "allen_m_sumner_charming_rabbit"
+  },
+  "aersasi_4": {
+    "name": "Alsace - Hands Bound, Fantasy Unbound",
+    "sig": "{\"bg\": \"663\", \"display_name\": \"Alsace - Hands Bound, Fantasy Unbound\", \"folder\": \"alsace_hands_bound_fantasy_unbound\", \"raw_skin\": {\"bg\": \"663\", \"changeSkin\": {\"asmr\": false, \"delayIn\": null, \"finishDelay\": 0.5, \"group\": \"80503\", \"hideShop\": false, \"index\": 1, \"kind\": \"change\", \"next\": \"805034\", \"partner\": {\"key\": \"805034\", \"viewer\": \"spine\"}, \"state\": 4, \"transition\": \"changeBlack\"}, \"id\": \"805033\", \"names\": {\"CN\": \"受缚的幻梦\", \"EN\": \"Hands Bound, Fantasy Unbound\", \"JP\": \"絆されし迷夢に手ほどきを\"}, \"prefab\": \"aersasi_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"change\", \"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"80503\", \"ship_name\": \"Alsace\", \"skin_code\": \"aersasi_4\", \"skin_id\": \"805033\", \"skin_name\": \"Hands Bound, Fantasy Unbound\"}",
+    "folder": "alsace_hands_bound_fantasy_unbound"
+  },
+  "aersasi_2": {
+    "name": "Alsace - Heat-Beating Summer Sacrament",
+    "sig": "{\"bg\": \"539\", \"display_name\": \"Alsace - Heat-Beating Summer Sacrament\", \"folder\": \"alsace_heat_beating_summer_sacrament\", \"raw_skin\": {\"bg\": \"539\", \"id\": \"805031\", \"names\": {\"CN\": \"盛夏的圣迹\", \"EN\": \"Heat-Beating Summer Sacrament\", \"JP\": \"陽差しの秘蹟、過熱す\"}, \"prefab\": \"aersasi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"80503\", \"ship_name\": \"Alsace\", \"skin_code\": \"aersasi_2\", \"skin_id\": \"805031\", \"skin_name\": \"Heat-Beating Summer Sacrament\"}",
+    "folder": "alsace_heat_beating_summer_sacrament"
+  },
+  "aersasi_3": {
+    "name": "Alsace - Tipsy Oni on a Sacred Night",
+    "sig": "{\"bg\": \"142\", \"display_name\": \"Alsace - Tipsy Oni on a Sacred Night\", \"folder\": \"alsace_tipsy_oni_on_a_sacred_night\", \"raw_skin\": {\"bg\": \"142\", \"id\": \"805032\", \"names\": {\"CN\": \"圣宵之鬼的微醺\", \"EN\": \"Tipsy Oni on a Sacred Night\", \"JP\": \"聖宵のオニに酩酊を\"}, \"prefab\": \"aersasi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 28}, \"ship_id\": \"80503\", \"ship_name\": \"Alsace\", \"skin_code\": \"aersasi_3\", \"skin_id\": \"805032\", \"skin_name\": \"Tipsy Oni on a Sacred Night\"}",
+    "folder": "alsace_tipsy_oni_on_a_sacred_night"
+  },
+  "tiancheng_3": {
+    "name": "Amagi - Red Kite Respite",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Amagi - Red Kite Respite\", \"folder\": \"amagi_red_kite_respite\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"304052\", \"names\": {\"CN\": \"红鸢的闲暇片刻\", \"EN\": \"Red Kite Respite\", \"JP\": \"紅鳶の寸閑\"}, \"prefab\": \"tiancheng_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"30405\", \"ship_name\": \"Amagi\", \"skin_code\": \"tiancheng_3\", \"skin_id\": \"304052\", \"skin_name\": \"Red Kite Respite\"}",
+    "folder": "amagi_red_kite_respite"
+  },
+  "tiancheng_cv_3": {
+    "name": "Amagi(CV) - The Mermaid of the Emerald Sea",
+    "sig": "{\"bg\": \"134\", \"display_name\": \"Amagi(CV) - The Mermaid of the Emerald Sea\", \"folder\": \"amagi_cv_the_mermaid_of_the_emerald_sea\", \"raw_skin\": {\"bg\": \"134\", \"id\": \"307152\", \"names\": {\"CN\": \"碧波绮尾\", \"EN\": \"The Mermaid of the Emerald Sea\", \"JP\": \"青凪の人魚\"}, \"prefab\": \"tiancheng_cv_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"30715\", \"ship_name\": \"Amagi(CV)\", \"skin_code\": \"tiancheng_cv_3\", \"skin_id\": \"307152\", \"skin_name\": \"The Mermaid of the Emerald Sea\"}",
+    "folder": "amagi_cv_the_mermaid_of_the_emerald_sea"
+  },
+  "tiancheng_cv_2": {
+    "name": "Amagi(CV) - Throne of Fallen Petals",
+    "sig": "{\"bg\": \"177\", \"display_name\": \"Amagi(CV) - Throne of Fallen Petals\", \"folder\": \"amagi_cv_throne_of_fallen_petals\", \"raw_skin\": {\"bg\": \"177\", \"id\": \"307151\", \"names\": {\"CN\": \"落于王座之花\", \"EN\": \"Throne of Fallen Petals\", \"JP\": \"玉座落鸞\"}, \"prefab\": \"tiancheng_cv_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"30715\", \"ship_name\": \"Amagi(CV)\", \"skin_code\": \"tiancheng_cv_2\", \"skin_id\": \"307151\", \"skin_name\": \"Throne of Fallen Petals\"}",
+    "folder": "amagi_cv_throne_of_fallen_petals"
+  },
+  "ankeleiqi_2": {
+    "name": "Anchorage - Dolphins and Swim Lessons",
+    "sig": "{\"bg\": \"168\", \"display_name\": \"Anchorage - Dolphins and Swim Lessons\", \"folder\": \"anchorage_dolphins_and_swim_lessons\", \"raw_skin\": {\"bg\": \"168\", \"hx\": true, \"id\": \"199031\", \"names\": {\"CN\": \"海豚、海洋、游泳课\", \"EN\": \"Dolphins and Swim Lessons\", \"JP\": \"ドルフィンブルー・レッスン\"}, \"prefab\": \"ankeleiqi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"19903\", \"ship_name\": \"Anchorage\", \"skin_code\": \"ankeleiqi_2\", \"skin_id\": \"199031\", \"skin_name\": \"Dolphins and Swim Lessons\"}",
+    "folder": "anchorage_dolphins_and_swim_lessons"
+  },
+  "ankeleiqi_3": {
+    "name": "Anchorage - Moonlit Boat Ride",
+    "sig": "{\"bg\": \"152\", \"display_name\": \"Anchorage - Moonlit Boat Ride\", \"folder\": \"anchorage_moonlit_boat_ride\", \"raw_skin\": {\"bg\": \"152\", \"id\": \"199032\", \"names\": {\"CN\": \"舟畔共明月\", \"EN\": \"Moonlit Boat Ride\", \"JP\": \"ふねとおつきさま\"}, \"prefab\": \"ankeleiqi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"19903\", \"ship_name\": \"Anchorage\", \"skin_code\": \"ankeleiqi_3\", \"skin_id\": \"199032\", \"skin_name\": \"Moonlit Boat Ride\"}",
+    "folder": "anchorage_moonlit_boat_ride"
+  },
+  "ankeleiqi_4": {
+    "name": "Anchorage - Sweet Evening Milk",
+    "sig": "{\"bg\": \"185\", \"display_name\": \"Anchorage - Sweet Evening Milk\", \"folder\": \"anchorage_sweet_evening_milk\", \"raw_skin\": {\"bg\": \"185\", \"id\": \"199033\", \"names\": {\"CN\": \"香甜牛奶味之夜\", \"EN\": \"Sweet Evening Milk\", \"JP\": \"おいしいイブニング・ミルク\"}, \"prefab\": \"ankeleiqi_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 20}, \"ship_id\": \"19903\", \"ship_name\": \"Anchorage\", \"skin_code\": \"ankeleiqi_4\", \"skin_id\": \"199033\", \"skin_name\": \"Sweet Evening Milk\"}",
+    "folder": "anchorage_sweet_evening_milk"
+  },
+  "baiyanjuren_4": {
+    "name": "Argus - Dignified Swimsuit Training",
+    "sig": "{\"bg\": \"539\", \"display_name\": \"Argus - Dignified Swimsuit Training\", \"folder\": \"argus_dignified_swimsuit_training\", \"raw_skin\": {\"bg\": \"539\", \"id\": \"206023\", \"names\": {\"CN\": \"特训中的威严之人\", \"EN\": \"Dignified Swimsuit Training\", \"JP\": \"威厳ある水着特訓\"}, \"prefab\": \"baiyanjuren_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\", \"bgm\"], \"theme\": 6}, \"ship_id\": \"20602\", \"ship_name\": \"Argus\", \"skin_code\": \"baiyanjuren_4\", \"skin_id\": \"206023\", \"skin_name\": \"Dignified Swimsuit Training\"}",
+    "folder": "argus_dignified_swimsuit_training"
+  },
+  "huangjiafangzhou_3": {
+    "name": "Ark Royal - Guardian of the Ball",
+    "sig": "{\"bg\": \"115\", \"display_name\": \"Ark Royal - Guardian of the Ball\", \"folder\": \"ark_royal_guardian_of_the_ball\", \"raw_skin\": {\"bg\": \"115\", \"id\": \"207022\", \"names\": {\"CN\": \"晚会的守护者\", \"EN\": \"Guardian of the Ball\", \"JP\": \"バンケットガーディアン\"}, \"prefab\": \"huangjiafangzhou_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"20702\", \"ship_name\": \"Ark Royal\", \"skin_code\": \"huangjiafangzhou_3\", \"skin_id\": \"207022\", \"skin_name\": \"Guardian of the Ball\"}",
+    "folder": "ark_royal_guardian_of_the_ball"
+  },
+  "qianjian_2": {
+    "name": "Asama - Blooming Upon a Bewitching Night",
+    "sig": "{\"bg\": \"172\", \"display_name\": \"Asama - Blooming Upon a Bewitching Night\", \"folder\": \"asama_blooming_upon_a_bewitching_night\", \"raw_skin\": {\"bg\": \"172\", \"id\": \"303201\", \"names\": {\"CN\": \"绽放于至深之夜\", \"EN\": \"Blooming Upon a Bewitching Night\", \"JP\": \"あやかしの夜に咲いて\"}, \"prefab\": \"qianjian_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 28}, \"ship_id\": \"30320\", \"ship_name\": \"Asama\", \"skin_code\": \"qianjian_2\", \"skin_id\": \"303201\", \"skin_name\": \"Blooming Upon a Bewitching Night\"}",
+    "folder": "asama_blooming_upon_a_bewitching_night"
+  },
+  "aidang_2": {
+    "name": "Atago - Summer March",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Atago - Summer March\", \"folder\": \"atago_summer_march\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"303121\", \"names\": {\"CN\": \"盛夏进行曲\", \"EN\": \"Summer March\", \"JP\": \"真夏の行進曲\"}, \"prefab\": \"aidang_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"30312\", \"ship_name\": \"Atago\", \"skin_code\": \"aidang_2\", \"skin_id\": \"303121\", \"skin_name\": \"Summer March\"}",
+    "folder": "atago_summer_march"
+  },
+  "aogusite_4": {
+    "name": "August von Parseval - Night Rendezvous with the Unhulde",
+    "sig": "{\"bg\": \"135\", \"display_name\": \"August von Parseval - Night Rendezvous with the Unhulde\", \"folder\": \"august_von_parseval_night_rendezvous_with_the_unhulde\", \"raw_skin\": {\"bg\": \"135\", \"id\": \"499063\", \"names\": {\"CN\": \"与“魔女”的星夜之约\", \"EN\": \"Night Rendezvous with the Unhulde\", \"JP\": \"ウイッチ・スター・ランデヴー\"}, \"prefab\": \"aogusite_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"dtbg\"], \"theme\": 7}, \"ship_id\": \"49906\", \"ship_name\": \"August von Parseval\", \"skin_code\": \"aogusite_4\", \"skin_id\": \"499063\", \"skin_name\": \"Night Rendezvous with the Unhulde\"}",
+    "folder": "august_von_parseval_night_rendezvous_with_the_unhulde"
+  },
+  "ouruola_4": {
+    "name": "Aurora - Heritage of Yu City",
+    "sig": "{\"bg\": \"128\", \"display_name\": \"Aurora - Heritage of Yu City\", \"folder\": \"aurora_heritage_of_yu_city\", \"raw_skin\": {\"bg\": \"128\", \"id\": \"202153\", \"names\": {\"CN\": \"渝城秘技\", \"EN\": \"Heritage of Yu City\", \"JP\": \"渝城秘技\"}, \"prefab\": \"ouruola_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"20215\", \"ship_name\": \"Aurora\", \"skin_code\": \"ouruola_4\", \"skin_id\": \"202153\", \"skin_name\": \"Heritage of Yu City\"}",
+    "folder": "aurora_heritage_of_yu_city"
+  },
+  "lingbo": {
+    "name": "Ayanami - Default",
+    "sig": "{\"bg\": \"3\", \"display_name\": \"Ayanami - Default\", \"folder\": \"ayanami_default\", \"raw_skin\": {\"bg\": \"3\", \"id\": \"301050\", \"names\": {\"CN\": \"{namecode:6}\", \"EN\": \"Ayanami\", \"JP\": \"綾波\"}, \"prefab\": \"lingbo\", \"servers\": [\"EN\", \"CN\", \"JP\"]}, \"ship_id\": \"30105\", \"ship_name\": \"Ayanami\", \"skin_code\": \"lingbo\", \"skin_id\": \"301050\", \"skin_name\": \"Default\"}",
+    "folder": "ayanami_default"
+  },
+  "lingbo_10": {
+    "name": "Ayanami - Nightfall Raiment",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Ayanami - Nightfall Raiment\", \"folder\": \"ayanami_nightfall_raiment\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"331051\", \"names\": {\"CN\": \"黯然礼装\", \"EN\": \"Nightfall Raiment\", \"JP\": \"闇然礼装\"}, \"prefab\": \"lingbo_10\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 7}, \"ship_id\": \"30105\", \"ship_name\": \"Ayanami\", \"skin_code\": \"lingbo_10\", \"skin_id\": \"331051\", \"skin_name\": \"Nightfall Raiment\"}",
+    "folder": "ayanami_nightfall_raiment"
+  },
+  "antu_2": {
+    "name": "Azuchi - Testing Courage in Crimson",
+    "sig": "{\"bg\": \"5\", \"display_name\": \"Azuchi - Testing Courage in Crimson\", \"folder\": \"azuchi_testing_courage_in_crimson\", \"raw_skin\": {\"bg\": \"5\", \"changeSkin\": {\"asmr\": false, \"delayIn\": null, \"finishDelay\": 0.5, \"group\": \"30409\", \"hideShop\": false, \"index\": 1, \"kind\": \"change\", \"next\": \"304092\", \"partner\": {\"key\": \"304092\", \"viewer\": \"spine\"}, \"state\": 4, \"transition\": \"changeBlack\"}, \"id\": \"304091\", \"names\": {\"CN\": \"午夜的瑰色电梯\", \"EN\": \"Testing Courage in Crimson\", \"JP\": \"紅姫の肝試し遊戯\"}, \"prefab\": \"antu_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"change\", \"live2d\"], \"theme\": 29}, \"ship_id\": \"30409\", \"ship_name\": \"Azuchi\", \"skin_code\": \"antu_2\", \"skin_id\": \"304091\", \"skin_name\": \"Testing Courage in Crimson\"}",
+    "folder": "azuchi_testing_courage_in_crimson"
+  },
+  "wuqi_3": {
+    "name": "Azuma - Career Counseling for the Groom",
+    "sig": "{\"bg\": \"602\", \"display_name\": \"Azuma - Career Counseling for the Groom\", \"folder\": \"azuma_career_counseling_for_the_groom\", \"raw_skin\": {\"bg\": \"602\", \"hx\": true, \"id\": \"399042\", \"names\": {\"CN\": \"心向何方的指导课\", \"EN\": \"Career Counseling for the Groom\", \"JP\": \"ハナムコの進路相談\"}, \"prefab\": \"wuqi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 23}, \"ship_id\": \"39904\", \"ship_name\": \"Azuma\", \"skin_code\": \"wuqi_3\", \"skin_id\": \"399042\", \"skin_name\": \"Career Counseling for the Groom\"}",
+    "folder": "azuma_career_counseling_for_the_groom"
+  },
+  "wuqi_2": {
+    "name": "Azuma - Soft Voice of Spring",
+    "sig": "{\"bg\": \"128\", \"display_name\": \"Azuma - Soft Voice of Spring\", \"folder\": \"azuma_soft_voice_of_spring\", \"raw_skin\": {\"bg\": \"128\", \"id\": \"399041\", \"names\": {\"CN\": \"细语春霞\", \"EN\": \"Soft Voice of Spring\", \"JP\": \"語らいの春霞\"}, \"prefab\": \"wuqi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"39904\", \"ship_name\": \"Azuma\", \"skin_code\": \"wuqi_2\", \"skin_id\": \"399041\", \"skin_name\": \"Soft Voice of Spring\"}",
+    "folder": "azuma_soft_voice_of_spring"
+  },
+  "baerdimo_5": {
+    "name": "Baltimore - Evening Breeze Minuet",
+    "sig": "{\"bg\": \"135\", \"display_name\": \"Baltimore - Evening Breeze Minuet\", \"folder\": \"baltimore_evening_breeze_minuet\", \"raw_skin\": {\"bg\": \"135\", \"id\": \"103163\", \"names\": {\"CN\": \"夜风Minuet\", \"EN\": \"Evening Breeze Minuet\", \"JP\": \"夜風Minuet\"}, \"prefab\": \"baerdimo_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 7}, \"ship_id\": \"10316\", \"ship_name\": \"Baltimore\", \"skin_code\": \"baerdimo_5\", \"skin_id\": \"103163\", \"skin_name\": \"Evening Breeze Minuet\"}",
+    "folder": "baltimore_evening_breeze_minuet"
+  },
+  "baerdimo_6": {
+    "name": "Baltimore - Finish Line Flagbearer",
+    "sig": "{\"bg\": \"132\", \"display_name\": \"Baltimore - Finish Line Flagbearer\", \"folder\": \"baltimore_finish_line_flagbearer\", \"raw_skin\": {\"bg\": \"132\", \"id\": \"103165\", \"names\": {\"CN\": \"迅疾的蓝星\", \"EN\": \"Finish Line Flagbearer\", \"JP\": \"スプレンディッド・ギア\"}, \"prefab\": \"baerdimo_6\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 14}, \"ship_id\": \"10316\", \"ship_name\": \"Baltimore\", \"skin_code\": \"baerdimo_6\", \"skin_id\": \"103165\", \"skin_name\": \"Finish Line Flagbearer\"}",
+    "folder": "baltimore_finish_line_flagbearer"
+  },
+  "beierfasite_2": {
+    "name": "Belfast - Iridescent Rosa",
+    "sig": "{\"bg\": \"102\", \"display_name\": \"Belfast - Iridescent Rosa\", \"folder\": \"belfast_iridescent_rosa\", \"raw_skin\": {\"bg\": \"102\", \"id\": \"202121\", \"names\": {\"CN\": \"彩云之玫瑰\", \"EN\": \"Iridescent Rosa\", \"JP\": \"彩雲の薔薇\"}, \"prefab\": \"beierfasite_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"20212\", \"ship_name\": \"Belfast\", \"skin_code\": \"beierfasite_2\", \"skin_id\": \"202121\", \"skin_name\": \"Iridescent Rosa\"}",
+    "folder": "belfast_iridescent_rosa"
+  },
+  "benningdun_2": {
+    "name": "Bennington - Sunshine Chaser",
+    "sig": "{\"bg\": \"118\", \"display_name\": \"Bennington - Sunshine Chaser\", \"folder\": \"bennington_sunshine_chaser\", \"raw_skin\": {\"bg\": \"118\", \"id\": \"107201\", \"names\": {\"CN\": \"全速！盛夏逐光企划\", \"EN\": \"Sunshine Chaser\", \"JP\": \"サンシャイン・チェイシング\"}, \"prefab\": \"benningdun_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 6}, \"ship_id\": \"10720\", \"ship_name\": \"Bennington\", \"skin_code\": \"benningdun_2\", \"skin_id\": \"107201\", \"skin_name\": \"Sunshine Chaser\"}",
+    "folder": "bennington_sunshine_chaser"
+  },
+  "bisimai_2": {
+    "name": "Bismarck - Beacon of the Iron Blood",
+    "sig": "{\"bg\": \"115\", \"display_name\": \"Bismarck - Beacon of the Iron Blood\", \"folder\": \"bismarck_beacon_of_the_iron_blood\", \"raw_skin\": {\"bg\": \"115\", \"hx\": true, \"id\": \"405011\", \"names\": {\"CN\": \"铁血的辉光\", \"EN\": \"Beacon of the Iron Blood\", \"JP\": \"鉄血の威光\"}, \"prefab\": \"bisimai_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"40501\", \"ship_name\": \"Bismarck\", \"skin_code\": \"bisimai_2\", \"skin_id\": \"405011\", \"skin_name\": \"Beacon of the Iron Blood\"}",
+    "folder": "bismarck_beacon_of_the_iron_blood"
+  },
+  "bisimai_4": {
+    "name": "Bismarck - Unpacked Surprise",
+    "sig": "{\"bg\": \"193\", \"display_name\": \"Bismarck - Unpacked Surprise\", \"folder\": \"bismarck_unpacked_surprise\", \"raw_skin\": {\"bg\": \"193\", \"id\": \"405013\", \"names\": {\"CN\": \"未完成的圣诞惊喜\", \"EN\": \"Unpacked Surprise\", \"JP\": \"アンパックド・サプライズ\"}, \"prefab\": \"bisimai_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 1}, \"ship_id\": \"40501\", \"ship_name\": \"Bismarck\", \"skin_code\": \"bisimai_4\", \"skin_id\": \"405013\", \"skin_name\": \"Unpacked Surprise\"}",
+    "folder": "bismarck_unpacked_surprise"
+  },
+  "heitaizi_2": {
+    "name": "Black Prince - White Princess",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Black Prince - White Princess\", \"folder\": \"black_prince_white_princess\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"202241\", \"names\": {\"CN\": \"White Princess\", \"EN\": \"White Princess\", \"JP\": \"ホワイトプリンセス\"}, \"prefab\": \"heitaizi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"20224\", \"ship_name\": \"Black Prince\", \"skin_code\": \"heitaizi_2\", \"skin_id\": \"202241\", \"skin_name\": \"White Princess\"}",
+    "folder": "black_prince_white_princess"
+  },
+  "beilaosenlin_2": {
+    "name": "Bois Belleau - Steamy Therapy",
+    "sig": "{\"bg\": \"4\", \"display_name\": \"Bois Belleau - Steamy Therapy\", \"folder\": \"bois_belleau_steamy_therapy\", \"raw_skin\": {\"bg\": \"4\", \"id\": \"806011\", \"names\": {\"CN\": \"水色疗愈\", \"EN\": \"Steamy Therapy\", \"JP\": \"湯けむりセラピー\"}, \"prefab\": \"beilaosenlin_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\"], \"theme\": 22}, \"ship_id\": \"80601\", \"ship_name\": \"Bois Belleau\", \"skin_code\": \"beilaosenlin_2\", \"skin_id\": \"806011\", \"skin_name\": \"Steamy Therapy\"}",
+    "folder": "bois_belleau_steamy_therapy"
+  },
+  "boyixi_2": {
+    "name": "Boise - Sheepish Sapphire",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Boise - Sheepish Sapphire\", \"folder\": \"boise_sheepish_sapphire\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"102291\", \"names\": {\"CN\": \"羞怯的蓝宝石\", \"EN\": \"Sheepish Sapphire\", \"JP\": \"恥じらいのエメラルド\"}, \"prefab\": \"boyixi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"10229\", \"ship_name\": \"Boise\", \"skin_code\": \"boyixi_2\", \"skin_id\": \"102291\", \"skin_name\": \"Sheepish Sapphire\"}",
+    "folder": "boise_sheepish_sapphire"
+  },
+  "bulaimodun_2": {
+    "name": "Bremerton - Day-Off Date",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Bremerton - Day-Off Date\", \"folder\": \"bremerton_day_off_date\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"103243\", \"names\": {\"CN\": \"Happy Dating！\", \"EN\": \"Day-Off Date\", \"JP\": \"ハッピーデーティング！\"}, \"prefab\": \"bulaimodun_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 9}, \"ship_id\": \"10324\", \"ship_name\": \"Bremerton\", \"skin_code\": \"bulaimodun_2\", \"skin_id\": \"103243\", \"skin_name\": \"Day-Off Date\"}",
+    "folder": "bremerton_day_off_date"
+  },
+  "bulaimodun_4": {
+    "name": "Bremerton - Kung Fu Cruiser",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Bremerton - Kung Fu Cruiser\", \"folder\": \"bremerton_kung_fu_cruiser\", \"raw_skin\": {\"bg\": \"1102\", \"hx\": true, \"id\": \"103242\", \"names\": {\"CN\": \"功夫少女！\", \"EN\": \"Kung Fu Cruiser\", \"JP\": \"アクションクルーズ\"}, \"prefab\": \"bulaimodun_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"10324\", \"ship_name\": \"Bremerton\", \"skin_code\": \"bulaimodun_4\", \"skin_id\": \"103242\", \"skin_name\": \"Kung Fu Cruiser\"}",
+    "folder": "bremerton_kung_fu_cruiser"
+  },
+  "bulaimodun_5": {
+    "name": "Bremerton - Relaxation Consultation",
+    "sig": "{\"bg\": \"109\", \"display_name\": \"Bremerton - Relaxation Consultation\", \"folder\": \"bremerton_relaxation_consultation\", \"raw_skin\": {\"bg\": \"109\", \"id\": \"103244\", \"names\": {\"CN\": \"悠然放松时光\", \"EN\": \"Relaxation Consultation\", \"JP\": \"ゆったりリラックスタイム\"}, \"prefab\": \"bulaimodun_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 20}, \"ship_id\": \"10324\", \"ship_name\": \"Bremerton\", \"skin_code\": \"bulaimodun_5\", \"skin_id\": \"103244\", \"skin_name\": \"Relaxation Consultation\"}",
+    "folder": "bremerton_relaxation_consultation"
+  },
+  "buleisite_2": {
+    "name": "Brest - Marine Muse",
+    "sig": "{\"bg\": \"1101\", \"display_name\": \"Brest - Marine Muse\", \"folder\": \"brest_marine_muse\", \"raw_skin\": {\"bg\": \"1101\", \"id\": \"899031\", \"names\": {\"CN\": \"苍海织歌\", \"EN\": \"Marine Muse\", \"JP\": \"蒼海の織歌\"}, \"prefab\": \"buleisite_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"89903\", \"ship_name\": \"Brest\", \"skin_code\": \"buleisite_2\", \"skin_id\": \"899031\", \"skin_name\": \"Marine Muse\"}",
+    "folder": "brest_marine_muse"
+  },
+  "buleisite_3": {
+    "name": "Brest - Moonlit Night's Spring Vista",
+    "sig": "{\"bg\": \"144\", \"display_name\": \"Brest - Moonlit Night's Spring Vista\", \"folder\": \"brest_moonlit_night_s_spring_vista\", \"raw_skin\": {\"bg\": \"144\", \"id\": \"899032\", \"names\": {\"CN\": \"良夜春景\", \"EN\": \"Moonlit Night's Spring Vista\", \"JP\": \"良夜の春景\"}, \"prefab\": \"buleisite_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"89903\", \"ship_name\": \"Brest\", \"skin_code\": \"buleisite_3\", \"skin_id\": \"899032\", \"skin_name\": \"Moonlit Night's Spring Vista\"}",
+    "folder": "brest_moonlit_night_s_spring_vista"
+  },
+  "banrenma_2": {
+    "name": "Centaur - Beachside Undine",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Centaur - Beachside Undine\", \"folder\": \"centaur_beachside_undine\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"206041\", \"names\": {\"CN\": \"沙滨的水之精灵\", \"EN\": \"Beachside Undine\", \"JP\": \"砂浜のウンディーネ\"}, \"prefab\": \"banrenma_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"20604\", \"ship_name\": \"Centaur\", \"skin_code\": \"banrenma_2\", \"skin_id\": \"206041\", \"skin_name\": \"Beachside Undine\"}",
+    "folder": "centaur_beachside_undine"
+  },
+  "zhangwu_2": {
+    "name": "Chang Wu - In Full Glory, Spring's Branch Blooms",
+    "sig": "{\"bg\": \"152\", \"display_name\": \"Chang Wu - In Full Glory, Spring's Branch Blooms\", \"folder\": \"chang_wu_in_full_glory_spring_s_branch_blooms\", \"raw_skin\": {\"bg\": \"152\", \"id\": \"503021\", \"names\": {\"CN\": \"一枝春欲放\", \"EN\": \"In Full Glory, Spring's Branch Blooms\", \"JP\": \"一枝の春、咲き誇らん\"}, \"prefab\": \"zhangwu_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"50302\", \"ship_name\": \"Chang Wu\", \"skin_code\": \"zhangwu_2\", \"skin_id\": \"503021\", \"skin_name\": \"In Full Glory, Spring's Branch Blooms\"}",
+    "folder": "chang_wu_in_full_glory_spring_s_branch_blooms"
+  },
+  "zhaohe_3": {
+    "name": "Chao Ho - Frolicking Flowers, Verse II",
+    "sig": "{\"bg\": \"1101\", \"display_name\": \"Chao Ho - Frolicking Flowers, Verse II\", \"folder\": \"chao_ho_frolicking_flowers_verse_ii\", \"raw_skin\": {\"bg\": \"1101\", \"id\": \"502052\", \"names\": {\"CN\": \"松戏梅·其下\", \"EN\": \"Frolicking Flowers, Verse II\", \"JP\": \"戯れる松梅・下\"}, \"prefab\": \"zhaohe_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"50205\", \"ship_name\": \"Chao Ho\", \"skin_code\": \"zhaohe_3\", \"skin_id\": \"502052\", \"skin_name\": \"Frolicking Flowers, Verse II\"}",
+    "folder": "chao_ho_frolicking_flowers_verse_ii"
+  },
+  "kalvbudisi_2": {
+    "name": "Charybdis - Red Chamber of Healing",
+    "sig": "{\"bg\": \"144\", \"display_name\": \"Charybdis - Red Chamber of Healing\", \"folder\": \"charybdis_red_chamber_of_healing\", \"raw_skin\": {\"bg\": \"144\", \"id\": \"202301\", \"names\": {\"CN\": \"治愈的红闺\", \"EN\": \"Red Chamber of Healing\", \"JP\": \"癒やしの紅閨\"}, \"prefab\": \"kalvbudisi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"20230\", \"ship_name\": \"Charybdis\", \"skin_code\": \"kalvbudisi_2\", \"skin_id\": \"202301\", \"skin_name\": \"Red Chamber of Healing\"}",
+    "folder": "charybdis_red_chamber_of_healing"
+  },
+  "sebao_2": {
+    "name": "Cherbourg - What's Inside the Bear",
+    "sig": "{\"bg\": \"159\", \"display_name\": \"Cherbourg - What's Inside the Bear\", \"folder\": \"cherbourg_what_s_inside_the_bear\", \"raw_skin\": {\"bg\": \"159\", \"id\": \"818011\", \"names\": {\"CN\": \"布偶熊里面的是……？\", \"EN\": \"What's Inside the Bear\", \"JP\": \"着ぐるみの中身は……？\"}, \"prefab\": \"sebao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"dtbg\"], \"theme\": 26}, \"ship_id\": \"81801\", \"ship_name\": \"Cherbourg\", \"skin_code\": \"sebao_2\", \"skin_id\": \"818011\", \"skin_name\": \"What's Inside the Bear\"}",
+    "folder": "cherbourg_what_s_inside_the_bear"
+  },
+  "chaijun_3": {
+    "name": "Cheshire - Cait Sith Crooner",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Cheshire - Cait Sith Crooner\", \"folder\": \"cheshire_cait_sith_crooner\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"299032\", \"names\": {\"CN\": \"音乐绚烂CaitSith\", \"EN\": \"Cait Sith Crooner\", \"JP\": \"音楽絢爛ケットシー\"}, \"prefab\": \"chaijun_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"29903\", \"ship_name\": \"Cheshire\", \"skin_code\": \"chaijun_3\", \"skin_id\": \"299032\", \"skin_name\": \"Cait Sith Crooner\"}",
+    "folder": "cheshire_cait_sith_crooner"
+  },
+  "chaijun_6": {
+    "name": "Cheshire - Cheshire Cat's Fairytale Maze",
+    "sig": "{\"bg\": \"159\", \"display_name\": \"Cheshire - Cheshire Cat's Fairytale Maze\", \"folder\": \"cheshire_cheshire_cat_s_fairytale_maze\", \"raw_skin\": {\"bg\": \"159\", \"id\": \"299035\", \"names\": {\"CN\": \"柴郡猫的童话书迷宫\", \"EN\": \"Cheshire Cat's Fairytale Maze\", \"JP\": \"チェシャー猫のメルヘンメイズ\"}, \"prefab\": \"chaijun_6\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"dtbg\"], \"theme\": 19}, \"ship_id\": \"29903\", \"ship_name\": \"Cheshire\", \"skin_code\": \"chaijun_6\", \"skin_id\": \"299035\", \"skin_name\": \"Cheshire Cat's Fairytale Maze\"}",
+    "folder": "cheshire_cheshire_cat_s_fairytale_maze"
+  },
+  "chaijun_4": {
+    "name": "Cheshire - The Cat and the White Steed",
+    "sig": "{\"bg\": \"1101\", \"display_name\": \"Cheshire - The Cat and the White Steed\", \"folder\": \"cheshire_the_cat_and_the_white_steed\", \"raw_skin\": {\"bg\": \"1101\", \"hx\": true, \"id\": \"299033\", \"names\": {\"CN\": \"冰雪公主\", \"EN\": \"The Cat and the White Steed\", \"JP\": \"ハイネス・イン・ホワイト\"}, \"prefab\": \"chaijun_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\"], \"theme\": 7}, \"ship_id\": \"29903\", \"ship_name\": \"Cheshire\", \"skin_code\": \"chaijun_4\", \"skin_id\": \"299033\", \"skin_name\": \"The Cat and the White Steed\"}",
+    "folder": "cheshire_the_cat_and_the_white_steed"
+  },
+  "chaijun_5": {
+    "name": "Cheshire - The Cat in the Magic Hat",
+    "sig": "{\"bg\": \"161\", \"display_name\": \"Cheshire - The Cat in the Magic Hat\", \"folder\": \"cheshire_the_cat_in_the_magic_hat\", \"raw_skin\": {\"bg\": \"161\", \"id\": \"299034\", \"names\": {\"CN\": \"绚烂夜梦\", \"EN\": \"The Cat in the Magic Hat\", \"JP\": \"ファンシー・ナイトドリーム\"}, \"prefab\": \"chaijun_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 7}, \"ship_id\": \"29903\", \"ship_name\": \"Cheshire\", \"skin_code\": \"chaijun_5\", \"skin_id\": \"299034\", \"skin_name\": \"The Cat in the Magic Hat\"}",
+    "folder": "cheshire_the_cat_in_the_magic_hat"
+  },
+  "jian_3": {
+    "name": "Chi An - Exotic Dreamland",
+    "sig": "{\"bg\": \"303\", \"display_name\": \"Chi An - Exotic Dreamland\", \"folder\": \"chi_an_exotic_dreamland\", \"raw_skin\": {\"bg\": \"303\", \"id\": \"502092\", \"names\": {\"CN\": \"异域绮梦\", \"EN\": \"Exotic Dreamland\", \"JP\": \"異域の夢想郷\"}, \"prefab\": \"jian_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 27}, \"ship_id\": \"50209\", \"ship_name\": \"Chi An\", \"skin_code\": \"jian_3\", \"skin_id\": \"502092\", \"skin_name\": \"Exotic Dreamland\"}",
+    "folder": "chi_an_exotic_dreamland"
+  },
+  "jianwu_2": {
+    "name": "Chien Wu - Dressed for Just Tonight",
+    "sig": "{\"bg\": \"157\", \"display_name\": \"Chien Wu - Dressed for Just Tonight\", \"folder\": \"chien_wu_dressed_for_just_tonight\", \"raw_skin\": {\"bg\": \"157\", \"changeSkin\": {\"asmr\": false, \"delayIn\": null, \"finishDelay\": 0.5, \"group\": \"50301\", \"hideShop\": false, \"index\": 1, \"kind\": \"change\", \"next\": \"503012\", \"partner\": {\"key\": \"503012\", \"viewer\": \"spine\"}, \"state\": 1, \"transition\": \"jianwu3c\"}, \"id\": \"503011\", \"names\": {\"CN\": \"妆点，只为今夜\", \"EN\": \"Dressed for Just Tonight\", \"JP\": \"今宵だけのおめかし\"}, \"prefab\": \"jianwu_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"change\", \"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"50301\", \"ship_name\": \"Chien Wu\", \"skin_code\": \"jianwu_2\", \"skin_id\": \"503011\", \"skin_name\": \"Dressed for Just Tonight\"}",
+    "folder": "chien_wu_dressed_for_just_tonight"
+  },
+  "kelaimengsuo_2": {
+    "name": "Clemenceau - Splendid Breeze",
+    "sig": "{\"bg\": \"118\", \"display_name\": \"Clemenceau - Splendid Breeze\", \"folder\": \"clemenceau_splendid_breeze\", \"raw_skin\": {\"bg\": \"118\", \"id\": \"905021\", \"names\": {\"CN\": \"金日煦风\", \"EN\": \"Splendid Breeze\", \"JP\": \"ブリーズ・スプレンディド\"}, \"prefab\": \"kelaimengsuo_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 13}, \"ship_id\": \"90502\", \"ship_name\": \"Clemenceau\", \"skin_code\": \"kelaimengsuo_2\", \"skin_id\": \"905021\", \"skin_name\": \"Splendid Breeze\"}",
+    "folder": "clemenceau_splendid_breeze"
+  },
+  "kelifulan_3": {
+    "name": "Cleveland - Gentry Knight",
+    "sig": "{\"bg\": \"107\", \"display_name\": \"Cleveland - Gentry Knight\", \"folder\": \"cleveland_gentry_knight\", \"raw_skin\": {\"bg\": \"107\", \"id\": \"102092\", \"names\": {\"CN\": \"骑士之夜\", \"EN\": \"Gentry Knight\", \"JP\": \"ジェントリーナイト\"}, \"prefab\": \"kelifulan_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"10209\", \"ship_name\": \"Cleveland\", \"skin_code\": \"kelifulan_3\", \"skin_id\": \"102092\", \"skin_name\": \"Gentry Knight\"}",
+    "folder": "cleveland_gentry_knight"
+  },
+  "kelifulan_8": {
+    "name": "Cleveland - Knight of the Pop-Up Shop",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Cleveland - Knight of the Pop-Up Shop\", \"folder\": \"cleveland_knight_of_the_pop_up_shop\", \"raw_skin\": {\"bg\": \"145\", \"id\": \"102097\", \"names\": {\"CN\": \"休息室的意外邂逅？\", \"EN\": \"Knight of the Pop-Up Shop\", \"JP\": \"模擬店の騎士\"}, \"prefab\": \"kelifulan_8\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"10209\", \"ship_name\": \"Cleveland\", \"skin_code\": \"kelifulan_8\", \"skin_id\": \"102097\", \"skin_name\": \"Knight of the Pop-Up Shop\"}",
+    "folder": "cleveland_knight_of_the_pop_up_shop"
+  },
+  "kubo_2": {
+    "name": "Cooper - Blazing Tennis Battle",
+    "sig": "{\"bg\": \"132\", \"display_name\": \"Cooper - Blazing Tennis Battle\", \"folder\": \"cooper_blazing_tennis_battle\", \"raw_skin\": {\"bg\": \"132\", \"id\": \"101441\", \"names\": {\"CN\": \"烈日的网球场\", \"EN\": \"Blazing Tennis Battle\", \"JP\": \"烈日のテニスバトル\"}, \"prefab\": \"kubo_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 13}, \"ship_id\": \"10144\", \"ship_name\": \"Cooper\", \"skin_code\": \"kubo_2\", \"skin_id\": \"101441\", \"skin_name\": \"Blazing Tennis Battle\"}",
+    "folder": "cooper_blazing_tennis_battle"
+  },
+  "kebensi_2": {
+    "name": "Cowpens - Milky Ministrations",
+    "sig": "{\"bg\": \"185\", \"display_name\": \"Cowpens - Milky Ministrations\", \"folder\": \"cowpens_milky_ministrations\", \"raw_skin\": {\"bg\": \"185\", \"id\": \"107251\", \"names\": {\"CN\": \"心动营养灌输中\", \"EN\": \"Milky Ministrations\", \"JP\": \"ミルキィケア\"}, \"prefab\": \"kebensi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"10725\", \"ship_name\": \"Cowpens\", \"skin_code\": \"kebensi_2\", \"skin_id\": \"107251\", \"skin_name\": \"Milky Ministrations\"}",
+    "folder": "cowpens_milky_ministrations"
+  },
+  "qisheng_2": {
+    "name": "De Zeven Provinciën - Snuggling for Warmth",
+    "sig": "{\"bg\": \"185\", \"display_name\": \"De Zeven Provinciën - Snuggling for Warmth\", \"folder\": \"de_zeven_provinci_n_snuggling_for_warmth\", \"raw_skin\": {\"bg\": \"185\", \"id\": \"1102011\", \"names\": {\"CN\": \"相依偎的温度\", \"EN\": \"Snuggling for Warmth\", \"JP\": \"寄り添う温もり\"}, \"prefab\": \"qisheng_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 20}, \"ship_id\": \"110201\", \"ship_name\": \"De Zeven Provinciën\", \"skin_code\": \"qisheng_2\", \"skin_id\": \"1102011\", \"skin_name\": \"Snuggling for Warmth\"}",
+    "folder": "de_zeven_provinci_n_snuggling_for_warmth"
+  },
+  "deyizhi_3": {
+    "name": "Deutschland - Service Time?!",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Deutschland - Service Time?!\", \"folder\": \"deutschland_service_time\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"403042\", \"names\": {\"CN\": \"艳阳下的“福利”时间\", \"EN\": \"Service Time?!\", \"JP\": \"サービスタイム？\"}, \"prefab\": \"deyizhi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"40304\", \"ship_name\": \"Deutschland\", \"skin_code\": \"deyizhi_3\", \"skin_id\": \"403042\", \"skin_name\": \"Service Time?!\"}",
+    "folder": "deutschland_service_time"
+  },
+  "dewenjun_2": {
+    "name": "Devonshire - Sadistic Demon",
+    "sig": "{\"bg\": \"156\", \"display_name\": \"Devonshire - Sadistic Demon\", \"folder\": \"devonshire_sadistic_demon\", \"raw_skin\": {\"bg\": \"156\", \"id\": \"203131\", \"names\": {\"CN\": \"红月下的恶魔\", \"EN\": \"Sadistic Demon\", \"JP\": \"デーモン・サディスティック\"}, \"prefab\": \"dewenjun_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 24}, \"ship_id\": \"20313\", \"ship_name\": \"Devonshire\", \"skin_code\": \"dewenjun_2\", \"skin_id\": \"203131\", \"skin_name\": \"Sadistic Demon\"}",
+    "folder": "devonshire_sadistic_demon"
+  },
+  "dunkeerke_2": {
+    "name": "Dunkerque - Summer Sucré",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Dunkerque - Summer Sucré\", \"folder\": \"dunkerque_summer_sucr\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"904011\", \"names\": {\"CN\": \"“甜蜜”夏日\", \"EN\": \"Summer Sucré\", \"JP\": \"夏のスュクレ\"}, \"prefab\": \"dunkeerke_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"90401\", \"ship_name\": \"Dunkerque\", \"skin_code\": \"dunkeerke_2\", \"skin_id\": \"904011\", \"skin_name\": \"Summer Sucré\"}",
+    "folder": "dunkerque_summer_sucr"
+  },
+  "yibei_3": {
+    "name": "Elbe - Pure-Hearted Bad Girl",
+    "sig": "{\"bg\": \"105\", \"display_name\": \"Elbe - Pure-Hearted Bad Girl\", \"folder\": \"elbe_pure_hearted_bad_girl\", \"raw_skin\": {\"bg\": \"105\", \"id\": \"406022\", \"names\": {\"CN\": \"清纯的“反派小姐”？\", \"EN\": \"Pure-Hearted Bad Girl\", \"JP\": \"清らかのヴァレンチンズターク\"}, \"prefab\": \"yibei_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 9}, \"ship_id\": \"40602\", \"ship_name\": \"Elbe\", \"skin_code\": \"yibei_3\", \"skin_id\": \"406022\", \"skin_name\": \"Pure-Hearted Bad Girl\"}",
+    "folder": "elbe_pure_hearted_bad_girl"
+  },
+  "aierdeliqi_5": {
+    "name": "Eldridge - Kitty Idol",
+    "sig": "{\"bg\": \"120\", \"display_name\": \"Eldridge - Kitty Idol\", \"folder\": \"eldridge_kitty_idol\", \"raw_skin\": {\"bg\": \"120\", \"id\": \"101264\", \"names\": {\"CN\": \"喵喵偶像团？\", \"EN\": \"Kitty Idol\", \"JP\": \"ニャンニャンアイドル？\"}, \"prefab\": \"aierdeliqi_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 11}, \"ship_id\": \"10126\", \"ship_name\": \"Eldridge\", \"skin_code\": \"aierdeliqi_5\", \"skin_id\": \"101264\", \"skin_name\": \"Kitty Idol\"}",
+    "folder": "eldridge_kitty_idol"
+  },
+  "aierdeliqi_4": {
+    "name": "Eldridge - New Year's Outing",
+    "sig": "{\"bg\": \"101\", \"display_name\": \"Eldridge - New Year's Outing\", \"folder\": \"eldridge_new_year_s_outing\", \"raw_skin\": {\"bg\": \"101\", \"id\": \"101263\", \"names\": {\"CN\": \"正月的牵手\", \"EN\": \"New Year's Outing\", \"JP\": \"正月のおてて\"}, \"prefab\": \"aierdeliqi_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 2}, \"ship_id\": \"10126\", \"ship_name\": \"Eldridge\", \"skin_code\": \"aierdeliqi_4\", \"skin_id\": \"101263\", \"skin_name\": \"New Year's Outing\"}",
+    "folder": "eldridge_new_year_s_outing"
+  },
+  "aimudeng_2": {
+    "name": "Emden - White-Black Partita",
+    "sig": "{\"bg\": \"156\", \"display_name\": \"Emden - White-Black Partita\", \"folder\": \"emden_white_black_partita\", \"raw_skin\": {\"bg\": \"156\", \"hx\": true, \"id\": \"402071\", \"names\": {\"CN\": \"黑白的夜之主\", \"EN\": \"White-Black Partita\", \"JP\": \"白黒のパルティータ\"}, \"prefab\": \"aimudeng_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 18}, \"ship_id\": \"40207\", \"ship_name\": \"Emden\", \"skin_code\": \"aimudeng_2\", \"skin_id\": \"402071\", \"skin_name\": \"White-Black Partita\"}",
+    "folder": "emden_white_black_partita"
+  },
+  "qiye_10": {
+    "name": "Enterprise - Bathing Under Sunny Skies",
+    "sig": "{\"bg\": \"4\", \"display_name\": \"Enterprise - Bathing Under Sunny Skies\", \"folder\": \"enterprise_bathing_under_sunny_skies\", \"raw_skin\": {\"bg\": \"4\", \"id\": \"137061\", \"names\": {\"CN\": \"雨霁于心晴之时\", \"EN\": \"Bathing Under Sunny Skies\", \"JP\": \"晴れやかなれ湯上がりの空\"}, \"prefab\": \"qiye_10\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\"], \"theme\": 22}, \"ship_id\": \"10706\", \"ship_name\": \"Enterprise\", \"skin_code\": \"qiye_10\", \"skin_id\": \"137061\", \"skin_name\": \"Bathing Under Sunny Skies\"}",
+    "folder": "enterprise_bathing_under_sunny_skies"
+  },
+  "qiye_9": {
+    "name": "Enterprise - Diving Under Blue Skies",
+    "sig": "{\"bg\": \"133\", \"display_name\": \"Enterprise - Diving Under Blue Skies\", \"folder\": \"enterprise_diving_under_blue_skies\", \"raw_skin\": {\"bg\": \"133\", \"id\": \"137060\", \"names\": {\"CN\": \"天际的潜水者\", \"EN\": \"Diving Under Blue Skies\", \"JP\": \"スカイスケープ・ダイバー\"}, \"prefab\": \"qiye_9\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"10706\", \"ship_name\": \"Enterprise\", \"skin_code\": \"qiye_9\", \"skin_id\": \"137060\", \"skin_name\": \"Diving Under Blue Skies\"}",
+    "folder": "enterprise_diving_under_blue_skies"
+  },
+  "qiye_7": {
+    "name": "Enterprise - Wind Catcher",
+    "sig": "{\"bg\": \"132\", \"display_name\": \"Enterprise - Wind Catcher\", \"folder\": \"enterprise_wind_catcher\", \"raw_skin\": {\"bg\": \"132\", \"hx\": true, \"id\": \"107066\", \"names\": {\"CN\": \"Wind Catcher\", \"EN\": \"Wind Catcher\", \"JP\": \"ウィンド・キャッチャー\"}, \"prefab\": \"qiye_7\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 14}, \"ship_id\": \"10706\", \"ship_name\": \"Enterprise\", \"skin_code\": \"qiye_7\", \"skin_id\": \"107066\", \"skin_name\": \"Wind Catcher\"}",
+    "folder": "enterprise_wind_catcher"
+  },
+  "aisaikesi_4": {
+    "name": "Essex - Craft Fairytail",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Essex - Craft Fairytail\", \"folder\": \"essex_craft_fairytail\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"107092\", \"names\": {\"CN\": \"Craft Fairytail\", \"EN\": \"Craft Fairytail\", \"JP\": \"Craft Fairytail\"}, \"prefab\": \"aisaikesi_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 7}, \"ship_id\": \"10709\", \"ship_name\": \"Essex\", \"skin_code\": \"aisaikesi_4\", \"skin_id\": \"107092\", \"skin_name\": \"Craft Fairytail\"}",
+    "folder": "essex_craft_fairytail"
+  },
+  "kewei_6": {
+    "name": "Formidable - Anniversary Memories",
+    "sig": "{\"bg\": \"107\", \"display_name\": \"Formidable - Anniversary Memories\", \"folder\": \"formidable_anniversary_memories\", \"raw_skin\": {\"bg\": \"107\", \"id\": \"207055\", \"names\": {\"CN\": \"纪念印记\", \"EN\": \"Anniversary Memories\", \"JP\": \"アニバーサリー・メモリーズ\"}, \"prefab\": \"kewei_6\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"20705\", \"ship_name\": \"Formidable\", \"skin_code\": \"kewei_6\", \"skin_id\": \"207055\", \"skin_name\": \"Anniversary Memories\"}",
+    "folder": "formidable_anniversary_memories"
+  },
+  "kewei_4": {
+    "name": "Formidable - The Lover's Heart Flutters On Duty",
+    "sig": "{\"bg\": \"519\", \"display_name\": \"Formidable - The Lover's Heart Flutters On Duty\", \"folder\": \"formidable_the_lover_s_heart_flutters_on_duty\", \"raw_skin\": {\"bg\": \"519\", \"id\": \"207053\", \"names\": {\"CN\": \"值日时的春心萌动\", \"EN\": \"The Lover's Heart Flutters On Duty\", \"JP\": \"恋心、ときめく日直\"}, \"prefab\": \"kewei_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 4}, \"ship_id\": \"20705\", \"ship_name\": \"Formidable\", \"skin_code\": \"kewei_4\", \"skin_id\": \"207053\", \"skin_name\": \"The Lover's Heart Flutters On Duty\"}",
+    "folder": "formidable_the_lover_s_heart_flutters_on_duty"
+  },
+  "feiteliekaer_3": {
+    "name": "Friedrich Carl - Tender Summer Care",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Friedrich Carl - Tender Summer Care\", \"folder\": \"friedrich_carl_tender_summer_care\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"403142\", \"names\": {\"CN\": \"夏日防晒计划\", \"EN\": \"Tender Summer Care\", \"JP\": \"愛のサマーケア\"}, \"prefab\": \"feiteliekaer_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"40314\", \"ship_name\": \"Friedrich Carl\", \"skin_code\": \"feiteliekaer_3\", \"skin_id\": \"403142\", \"skin_name\": \"Tender Summer Care\"}",
+    "folder": "friedrich_carl_tender_summer_care"
+  },
+  "feiteliekaer_4": {
+    "name": "Friedrich Carl - The Midnight Channel",
+    "sig": "{\"bg\": \"310\", \"display_name\": \"Friedrich Carl - The Midnight Channel\", \"folder\": \"friedrich_carl_the_midnight_channel\", \"raw_skin\": {\"bg\": \"310\", \"id\": \"403143\", \"names\": {\"CN\": \"午夜频道\", \"EN\": \"The Midnight Channel\", \"JP\": \"ミッドナイト・チャンネル\"}, \"prefab\": \"feiteliekaer_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 29}, \"ship_id\": \"40314\", \"ship_name\": \"Friedrich Carl\", \"skin_code\": \"feiteliekaer_4\", \"skin_id\": \"403143\", \"skin_name\": \"The Midnight Channel\"}",
+    "folder": "friedrich_carl_the_midnight_channel"
+  },
+  "feiteliedadi_4": {
+    "name": "Friedrich der Große - Boudoir's Lingering Flame",
+    "sig": "{\"bg\": \"175\", \"display_name\": \"Friedrich der Große - Boudoir's Lingering Flame\", \"folder\": \"friedrich_der_gro_e_boudoir_s_lingering_flame\", \"raw_skin\": {\"bg\": \"175\", \"changeSkin\": {\"asmr\": false, \"delayIn\": null, \"finishDelay\": 0.5, \"group\": \"49902\", \"hideShop\": true, \"index\": 1, \"kind\": \"change\", \"next\": \"499024\", \"partner\": {\"key\": \"499024\", \"viewer\": \"spine\"}, \"state\": 4, \"transition\": \"changeBlack\"}, \"id\": \"499023\", \"names\": {\"CN\": \"红封之礼\", \"EN\": \"Boudoir's Lingering Flame\", \"JP\": \"ほのめく閨の焔\"}, \"prefab\": \"feiteliedadi_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"change\", \"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"49902\", \"ship_name\": \"Friedrich der Große\", \"skin_code\": \"feiteliedadi_4\", \"skin_id\": \"499023\", \"skin_name\": \"Boudoir's Lingering Flame\"}",
+    "folder": "friedrich_der_gro_e_boudoir_s_lingering_flame"
+  },
+  "feiteliedadi_3": {
+    "name": "Friedrich der Große - One Summer Night's Intimacy",
+    "sig": "{\"bg\": \"164\", \"display_name\": \"Friedrich der Große - One Summer Night's Intimacy\", \"folder\": \"friedrich_der_gro_e_one_summer_night_s_intimacy\", \"raw_skin\": {\"bg\": \"164\", \"id\": \"499022\", \"names\": {\"CN\": \"相会于盛夏之夜\", \"EN\": \"One Summer Night's Intimacy\", \"JP\": \"真夏の夜の親昵\"}, \"prefab\": \"feiteliedadi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"49902\", \"ship_name\": \"Friedrich der Große\", \"skin_code\": \"feiteliedadi_3\", \"skin_id\": \"499022\", \"skin_name\": \"One Summer Night's Intimacy\"}",
+    "folder": "friedrich_der_gro_e_one_summer_night_s_intimacy"
+  },
+  "fulici_2": {
+    "name": "Fritz Rumey - Schwarzes Kaninchen",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Fritz Rumey - Schwarzes Kaninchen\", \"folder\": \"fritz_rumey_schwarzes_kaninchen\", \"raw_skin\": {\"bg\": \"145\", \"id\": \"407041\", \"names\": {\"CN\": \"Schwarzes Kaninchen\", \"EN\": \"Schwarzes Kaninchen\", \"JP\": \"Schwarzes Kaninchen\"}, \"prefab\": \"fulici_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"40704\", \"ship_name\": \"Fritz Rumey\", \"skin_code\": \"fulici_2\", \"skin_id\": \"407041\", \"skin_name\": \"Schwarzes Kaninchen\"}",
+    "folder": "fritz_rumey_schwarzes_kaninchen"
+  },
+  "chuixue_3": {
+    "name": "Fubuki - Music Pixy",
+    "sig": "{\"bg\": \"107\", \"display_name\": \"Fubuki - Music Pixy\", \"folder\": \"fubuki_music_pixy\", \"raw_skin\": {\"bg\": \"107\", \"id\": \"301013\", \"names\": {\"CN\": \"Music Pixy\", \"EN\": \"Music Pixy\", \"JP\": \"Music Pixy\"}, \"prefab\": \"chuixue_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"30101\", \"ship_name\": \"Fubuki\", \"skin_code\": \"chuixue_3\", \"skin_id\": \"301013\", \"skin_name\": \"Music Pixy\"}",
+    "folder": "fubuki_music_pixy"
+  },
+  "gangyishawa_3": {
+    "name": "Ganj-i-Sawai - My Innermost Self",
+    "sig": "{\"bg\": \"670\", \"display_name\": \"Ganj-i-Sawai - My Innermost Self\", \"folder\": \"ganj_i_sawai_my_innermost_self\", \"raw_skin\": {\"bg\": \"670\", \"id\": \"9600072\", \"names\": {\"CN\": \"真我的显影\", \"EN\": \"My Innermost Self\", \"JP\": \"トゥルー・マイセルフ\"}, \"prefab\": \"gangyishawa_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 15}, \"ship_id\": \"960007\", \"ship_name\": \"Ganj-i-Sawai\", \"skin_code\": \"gangyishawa_3\", \"skin_id\": \"9600072\", \"skin_name\": \"My Innermost Self\"}",
+    "folder": "ganj_i_sawai_my_innermost_self"
+  },
+  "guangrong_3": {
+    "name": "Glorious - Pungent Plum",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Glorious - Pungent Plum\", \"folder\": \"glorious_pungent_plum\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"207062\", \"names\": {\"CN\": \"凉夜香雪\", \"EN\": \"Pungent Plum\", \"JP\": \"とらぶるプラム\"}, \"prefab\": \"guangrong_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"20706\", \"ship_name\": \"Glorious\", \"skin_code\": \"guangrong_3\", \"skin_id\": \"207062\", \"skin_name\": \"Pungent Plum\"}",
+    "folder": "glorious_pungent_plum"
+  },
+  "genaisennao_2": {
+    "name": "Gneisenau - Nightmarish Succubus",
+    "sig": "{\"bg\": \"119\", \"display_name\": \"Gneisenau - Nightmarish Succubus\", \"folder\": \"gneisenau_nightmarish_succubus\", \"raw_skin\": {\"bg\": \"119\", \"id\": \"404021\", \"names\": {\"CN\": \"梦魇魅影\", \"EN\": \"Nightmarish Succubus\", \"JP\": \"サキュバスナイトメア\"}, \"prefab\": \"genaisennao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 8}, \"ship_id\": \"40402\", \"ship_name\": \"Gneisenau\", \"skin_code\": \"genaisennao_2\", \"skin_id\": \"404021\", \"skin_name\": \"Nightmarish Succubus\"}",
+    "folder": "gneisenau_nightmarish_succubus"
+  },
+  "jinluhao_2": {
+    "name": "Golden Hind - Forlorn Femme Fatale",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Golden Hind - Forlorn Femme Fatale\", \"folder\": \"golden_hind_forlorn_femme_fatale\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"9600031\", \"names\": {\"CN\": \"古堡中的恐怖淑女\", \"EN\": \"Forlorn Femme Fatale\", \"JP\": \"古城のキラーレディ\"}, \"prefab\": \"jinluhao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 8}, \"ship_id\": \"960003\", \"ship_name\": \"Golden Hind\", \"skin_code\": \"jinluhao_2\", \"skin_id\": \"9600031\", \"skin_name\": \"Forlorn Femme Fatale\"}",
+    "folder": "golden_hind_forlorn_femme_fatale"
+  },
+  "jinluhao_3": {
+    "name": "Golden Hind - The Pale Phantom's Smile",
+    "sig": "{\"bg\": \"156\", \"display_name\": \"Golden Hind - The Pale Phantom's Smile\", \"folder\": \"golden_hind_the_pale_phantom_s_smile\", \"raw_skin\": {\"bg\": \"156\", \"changeSkin\": {\"asmr\": false, \"delayIn\": null, \"finishDelay\": 0.5, \"group\": \"960003\", \"hideShop\": true, \"index\": 2, \"kind\": \"change\", \"next\": \"9600033\", \"partner\": {\"key\": \"9600033\", \"viewer\": \"spine\"}, \"state\": 4, \"transition\": \"changeBlack\"}, \"id\": \"9600032\", \"names\": {\"CN\": \"微笑的白色魅影\", \"EN\": \"The Pale Phantom's Smile\", \"JP\": \"微笑む怪談の金鹿様\"}, \"prefab\": \"jinluhao_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"change\", \"live2d\", \"bg\"], \"theme\": 29}, \"ship_id\": \"960003\", \"ship_name\": \"Golden Hind\", \"skin_code\": \"jinluhao_3\", \"skin_id\": \"9600032\", \"skin_name\": \"The Pale Phantom's Smile\"}",
+    "folder": "golden_hind_the_pale_phantom_s_smile"
+  },
+  "geliqiya_2": {
+    "name": "Gorizia - Unrequited Office Love?",
+    "sig": "{\"bg\": \"169\", \"display_name\": \"Gorizia - Unrequited Office Love?\", \"folder\": \"gorizia_unrequited_office_love\", \"raw_skin\": {\"bg\": \"169\", \"id\": \"603061\", \"names\": {\"CN\": \"办公室的“隔阂”\", \"EN\": \"Unrequited Office Love?\", \"JP\": \"叶わぬオフィスラブ？\"}, \"prefab\": \"geliqiya_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 23}, \"ship_id\": \"60306\", \"ship_name\": \"Gorizia\", \"skin_code\": \"geliqiya_2\", \"skin_id\": \"603061\", \"skin_name\": \"Unrequited Office Love?\"}",
+    "folder": "gorizia_unrequited_office_love"
+  },
+  "jinshi_2": {
+    "name": "Gouden Leeuw - An Intimate Cleaning",
+    "sig": "{\"bg\": \"116\", \"display_name\": \"Gouden Leeuw - An Intimate Cleaning\", \"folder\": \"gouden_leeuw_an_intimate_cleaning\", \"raw_skin\": {\"bg\": \"116\", \"id\": \"1199011\", \"names\": {\"CN\": \"朦胧的宠溺时刻\", \"EN\": \"An Intimate Cleaning\", \"JP\": \"慈愛の清め合いっこ\"}, \"prefab\": \"jinshi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 17}, \"ship_id\": \"119901\", \"ship_name\": \"Gouden Leeuw\", \"skin_code\": \"jinshi_2\", \"skin_id\": \"1199011\", \"skin_name\": \"An Intimate Cleaning\"}",
+    "folder": "gouden_leeuw_an_intimate_cleaning"
+  },
+  "qibolin_2": {
+    "name": "Graf Zeppelin - Beachside Urd",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Graf Zeppelin - Beachside Urd\", \"folder\": \"graf_zeppelin_beachside_urd\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"407011\", \"names\": {\"CN\": \"沙滩上的乌尔德\", \"EN\": \"Beachside Urd\", \"JP\": \"砂浜のウルズ\"}, \"prefab\": \"qibolin_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"40701\", \"ship_name\": \"Graf Zeppelin\", \"skin_code\": \"qibolin_2\", \"skin_id\": \"407011\", \"skin_name\": \"Beachside Urd\"}",
+    "folder": "graf_zeppelin_beachside_urd"
+  },
+  "weiyan_2": {
+    "name": "Grozny - Bad Bunny Behind Bars",
+    "sig": "{\"bg\": \"130\", \"display_name\": \"Grozny - Bad Bunny Behind Bars\", \"folder\": \"grozny_bad_bunny_behind_bars\", \"raw_skin\": {\"bg\": \"130\", \"id\": \"701021\", \"names\": {\"CN\": \"囚牢里的危险兔\", \"EN\": \"Bad Bunny Behind Bars\", \"JP\": \"囚われた危険兎\"}, \"prefab\": \"weiyan_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 12}, \"ship_id\": \"70102\", \"ship_name\": \"Grozny\", \"skin_code\": \"weiyan_2\", \"skin_id\": \"701021\", \"skin_name\": \"Bad Bunny Behind Bars\"}",
+    "folder": "grozny_bad_bunny_behind_bars"
+  },
+  "weiyan_6": {
+    "name": "Grozny - Bunny in the Banya",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Grozny - Bunny in the Banya\", \"folder\": \"grozny_bunny_in_the_banya\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"701025\", \"names\": {\"CN\": \"野兔和蒸汽房\", \"EN\": \"Bunny in the Banya\", \"JP\": \"野ウサギと蒸し湯部屋\"}, \"prefab\": \"weiyan_6\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 22}, \"ship_id\": \"70102\", \"ship_name\": \"Grozny\", \"skin_code\": \"weiyan_6\", \"skin_id\": \"701025\", \"skin_name\": \"Bunny in the Banya\"}",
+    "folder": "grozny_bunny_in_the_banya"
+  },
+  "weiyan_4": {
+    "name": "Grozny - Shadowy Syndicate Showdown",
+    "sig": "{\"bg\": \"154\", \"display_name\": \"Grozny - Shadowy Syndicate Showdown\", \"folder\": \"grozny_shadowy_syndicate_showdown\", \"raw_skin\": {\"bg\": \"154\", \"hx\": true, \"id\": \"701023\", \"names\": {\"CN\": \"突袭！暗黑基地！\", \"EN\": \"Shadowy Syndicate Showdown\", \"JP\": \"暗黒コーポ突撃！\"}, \"prefab\": \"weiyan_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 12}, \"ship_id\": \"70102\", \"ship_name\": \"Grozny\", \"skin_code\": \"weiyan_4\", \"skin_id\": \"701023\", \"skin_name\": \"Shadowy Syndicate Showdown\"}",
+    "folder": "grozny_shadowy_syndicate_showdown"
+  },
+  "guandao_2": {
+    "name": "Guam - Stage-Setting Charmer",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Guam - Stage-Setting Charmer\", \"folder\": \"guam_stage_setting_charmer\", \"raw_skin\": {\"bg\": \"145\", \"id\": \"118021\", \"names\": {\"CN\": \"魅力舞台\", \"EN\": \"Stage-Setting Charmer\", \"JP\": \"チャーミング・ステージング\"}, \"prefab\": \"guandao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"11802\", \"ship_name\": \"Guam\", \"skin_code\": \"guandao_2\", \"skin_id\": \"118021\", \"skin_name\": \"Stage-Setting Charmer\"}",
+    "folder": "guam_stage_setting_charmer"
+  },
+  "guandao_3": {
+    "name": "Guam - The Kunoichi's Dangerous Variety Show",
+    "sig": "{\"bg\": \"191\", \"display_name\": \"Guam - The Kunoichi's Dangerous Variety Show\", \"folder\": \"guam_the_kunoichi_s_dangerous_variety_show\", \"raw_skin\": {\"bg\": \"191\", \"id\": \"118022\", \"names\": {\"CN\": \"女忍者的危险综艺秀\", \"EN\": \"The Kunoichi's Dangerous Variety Show\", \"JP\": \"クノイチ・デンジャーバラエティ\"}, \"prefab\": \"guandao_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 28}, \"ship_id\": \"11802\", \"ship_name\": \"Guam\", \"skin_code\": \"guandao_3\", \"skin_id\": \"118022\", \"skin_name\": \"The Kunoichi's Dangerous Variety Show\"}",
+    "folder": "guam_the_kunoichi_s_dangerous_variety_show"
+  },
+  "gezi_2": {
+    "name": "Götz von Berlichingen - Rapture Beneath the Blood Moon",
+    "sig": "{\"bg\": \"149\", \"display_name\": \"Götz von Berlichingen - Rapture Beneath the Blood Moon\", \"folder\": \"g_tz_von_berlichingen_rapture_beneath_the_blood_moon\", \"raw_skin\": {\"bg\": \"149\", \"id\": \"405071\", \"names\": {\"CN\": \"赤红之月的幻想\", \"EN\": \"Rapture Beneath the Blood Moon\", \"JP\": \"紅月が幻夢を想い耽る\"}, \"prefab\": \"gezi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 6}, \"ship_id\": \"40507\", \"ship_name\": \"Götz von Berlichingen\", \"skin_code\": \"gezi_2\", \"skin_id\": \"405071\", \"skin_name\": \"Rapture Beneath the Blood Moon\"}",
+    "folder": "g_tz_von_berlichingen_rapture_beneath_the_blood_moon"
+  },
+  "baifeng_2": {
+    "name": "Hakuhou - Floral Ninja Roleplay",
+    "sig": "{\"bg\": \"172\", \"display_name\": \"Hakuhou - Floral Ninja Roleplay\", \"folder\": \"hakuhou_floral_ninja_roleplay\", \"raw_skin\": {\"bg\": \"172\", \"id\": \"307161\", \"names\": {\"CN\": \"缭乱之花的忍者游戏\", \"EN\": \"Floral Ninja Roleplay\", \"JP\": \"繚乱あれお忍び遊興\"}, \"prefab\": \"baifeng_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 28}, \"ship_id\": \"30716\", \"ship_name\": \"Hakuhou\", \"skin_code\": \"baifeng_2\", \"skin_id\": \"307161\", \"skin_name\": \"Floral Ninja Roleplay\"}",
+    "folder": "hakuhou_floral_ninja_roleplay"
+  },
+  "baifeng_3": {
+    "name": "Hakuhou - Sunshower Fox Bride",
+    "sig": "{\"bg\": \"142\", \"display_name\": \"Hakuhou - Sunshower Fox Bride\", \"folder\": \"hakuhou_sunshower_fox_bride\", \"raw_skin\": {\"bg\": \"142\", \"id\": \"307162\", \"names\": {\"CN\": \"晴雨狐嫁\", \"EN\": \"Sunshower Fox Bride\", \"JP\": \"天気雨のキツネヨメ\"}, \"prefab\": \"baifeng_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 29}, \"ship_id\": \"30716\", \"ship_name\": \"Hakuhou\", \"skin_code\": \"baifeng_3\", \"skin_id\": \"307162\", \"skin_name\": \"Sunshower Fox Bride\"}",
+    "folder": "hakuhou_sunshower_fox_bride"
+  },
+  "bailong_3": {
+    "name": "Hakuryuu - Flash of Silk and Strings",
+    "sig": "{\"bg\": \"172\", \"display_name\": \"Hakuryuu - Flash of Silk and Strings\", \"folder\": \"hakuryuu_flash_of_silk_and_strings\", \"raw_skin\": {\"bg\": \"172\", \"id\": \"399052\", \"names\": {\"CN\": \"丝竹喧阗\", \"EN\": \"Flash of Silk and Strings\", \"JP\": \"急竹繁刀\"}, \"prefab\": \"bailong_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"39905\", \"ship_name\": \"Hakuryuu\", \"skin_code\": \"bailong_3\", \"skin_id\": \"399052\", \"skin_name\": \"Flash of Silk and Strings\"}",
+    "folder": "hakuryuu_flash_of_silk_and_strings"
+  },
+  "chuyue_2": {
+    "name": "Hatsuzuki - August's First Romance",
+    "sig": "{\"bg\": \"117\", \"display_name\": \"Hatsuzuki - August's First Romance\", \"folder\": \"hatsuzuki_august_s_first_romance\", \"raw_skin\": {\"bg\": \"117\", \"id\": \"301891\", \"names\": {\"CN\": \"八月恋夏\", \"EN\": \"August's First Romance\", \"JP\": \"葉月の恋模様\"}, \"prefab\": \"chuyue_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"30189\", \"ship_name\": \"Hatsuzuki\", \"skin_code\": \"chuyue_2\", \"skin_id\": \"301891\", \"skin_name\": \"August's First Romance\"}",
+    "folder": "hatsuzuki_august_s_first_romance"
+  },
+  "hailunna_4": {
+    "name": "Helena - Shimmering Triangle Wave",
+    "sig": "{\"bg\": \"133\", \"display_name\": \"Helena - Shimmering Triangle Wave\", \"folder\": \"helena_shimmering_triangle_wave\", \"raw_skin\": {\"bg\": \"133\", \"id\": \"102053\", \"names\": {\"CN\": \"耀眼的波纹\", \"EN\": \"Shimmering Triangle Wave\", \"JP\": \"光輝のトライアングルウェーブ\"}, \"prefab\": \"hailunna_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"10205\", \"ship_name\": \"Helena\", \"skin_code\": \"hailunna_4\", \"skin_id\": \"102053\", \"skin_name\": \"Shimmering Triangle Wave\"}",
+    "folder": "helena_shimmering_triangle_wave"
+  },
+  "hemin_3": {
+    "name": "Hermione - Pure White Angel",
+    "sig": "{\"bg\": \"1101\", \"display_name\": \"Hermione - Pure White Angel\", \"folder\": \"hermione_pure_white_angel\", \"raw_skin\": {\"bg\": \"1101\", \"id\": \"202271\", \"names\": {\"CN\": \"温柔的纯白天使\", \"EN\": \"Pure White Angel\", \"JP\": \"ピュアホワイトエンジェル\"}, \"prefab\": \"hemin_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 15}, \"ship_id\": \"20227\", \"ship_name\": \"Hermione\", \"skin_code\": \"hemin_3\", \"skin_id\": \"202271\", \"skin_name\": \"Pure White Angel\"}",
+    "folder": "hermione_pure_white_angel"
+  },
+  "hemin_2": {
+    "name": "Hermione - Pure White Holiday",
+    "sig": "{\"bg\": \"133\", \"display_name\": \"Hermione - Pure White Holiday\", \"folder\": \"hermione_pure_white_holiday\", \"raw_skin\": {\"bg\": \"133\", \"id\": \"202272\", \"names\": {\"CN\": \"纯白的悠闲假日\", \"EN\": \"Pure White Holiday\", \"JP\": \"ピュアホワイトホリデー\"}, \"prefab\": \"hemin_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"20227\", \"ship_name\": \"Hermione\", \"skin_code\": \"hemin_2\", \"skin_id\": \"202272\", \"skin_name\": \"Pure White Holiday\"}",
+    "folder": "hermione_pure_white_holiday"
+  },
+  "xingdengbao_3": {
+    "name": "Hindenburg - Dancer of the Deep Chamber",
+    "sig": "{\"bg\": \"157\", \"display_name\": \"Hindenburg - Dancer of the Deep Chamber\", \"folder\": \"hindenburg_dancer_of_the_deep_chamber\", \"raw_skin\": {\"bg\": \"157\", \"id\": \"499092\", \"names\": {\"CN\": \"深阁舞戏\", \"EN\": \"Dancer of the Deep Chamber\", \"JP\": \"深閨の魅舞\"}, \"prefab\": \"xingdengbao_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"49909\", \"ship_name\": \"Hindenburg\", \"skin_code\": \"xingdengbao_3\", \"skin_id\": \"499092\", \"skin_name\": \"Dancer of the Deep Chamber\"}",
+    "folder": "hindenburg_dancer_of_the_deep_chamber"
+  },
+  "xingdengbao_2": {
+    "name": "Hindenburg - Delirious Duel",
+    "sig": "{\"bg\": \"501\", \"display_name\": \"Hindenburg - Delirious Duel\", \"folder\": \"hindenburg_delirious_duel\", \"raw_skin\": {\"bg\": \"501\", \"id\": \"499091\", \"names\": {\"CN\": \"微醺胜负\", \"EN\": \"Delirious Duel\", \"JP\": \"パラリティク・バーサス\"}, \"prefab\": \"xingdengbao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"49909\", \"ship_name\": \"Hindenburg\", \"skin_code\": \"xingdengbao_2\", \"skin_id\": \"499091\", \"skin_name\": \"Delirious Duel\"}",
+    "folder": "hindenburg_delirious_duel"
+  },
+  "huonululu_5": {
+    "name": "Honolulu - Among the Stalls",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Honolulu - Among the Stalls\", \"folder\": \"honolulu_among_the_stalls\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"102124\", \"names\": {\"CN\": \"两人的夏日祭\", \"EN\": \"Among the Stalls\", \"JP\": \"二人のお祭り\"}, \"prefab\": \"huonululu_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 10}, \"ship_id\": \"10212\", \"ship_name\": \"Honolulu\", \"skin_code\": \"huonululu_5\", \"skin_id\": \"102124\", \"skin_name\": \"Among the Stalls\"}",
+    "folder": "honolulu_among_the_stalls"
+  },
+  "huonululu_3": {
+    "name": "Honolulu - Summer Accident?!",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Honolulu - Summer Accident?!\", \"folder\": \"honolulu_summer_accident\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"102122\", \"names\": {\"CN\": \"盛夏的「灾难」\", \"EN\": \"Summer Accident?!\", \"JP\": \"夏の災難！？\"}, \"prefab\": \"huonululu_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"10212\", \"ship_name\": \"Honolulu\", \"skin_code\": \"huonululu_3\", \"skin_id\": \"102122\", \"skin_name\": \"Summer Accident?!\"}",
+    "folder": "honolulu_summer_accident"
+  },
+  "yichui_2": {
+    "name": "Ibuki - Winter Sylph's Reverie",
+    "sig": "{\"bg\": \"101\", \"display_name\": \"Ibuki - Winter Sylph's Reverie\", \"folder\": \"ibuki_winter_sylph_s_reverie\", \"raw_skin\": {\"bg\": \"101\", \"id\": \"399011\", \"names\": {\"CN\": \"永梦的青女\", \"EN\": \"Winter Sylph's Reverie\", \"JP\": \"冬籠の夢\"}, \"prefab\": \"yichui_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 2}, \"ship_id\": \"39901\", \"ship_name\": \"Ibuki\", \"skin_code\": \"yichui_2\", \"skin_id\": \"399011\", \"skin_name\": \"Winter Sylph's Reverie\"}",
+    "folder": "ibuki_winter_sylph_s_reverie"
+  },
+  "guanghui_7": {
+    "name": "Illustrious - Our Private \"Study\" Session",
+    "sig": "{\"bg\": \"109\", \"display_name\": \"Illustrious - Our Private \\\"Study\\\" Session\", \"folder\": \"illustrious_our_private_study_session\", \"raw_skin\": {\"bg\": \"109\", \"id\": \"207037\", \"names\": {\"CN\": \"二人的学习时间\", \"EN\": \"Our Private \\\"Study\\\" Session\", \"JP\": \"2人の勉強タイム\"}, \"prefab\": \"guanghui_7\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 23}, \"ship_id\": \"20703\", \"ship_name\": \"Illustrious\", \"skin_code\": \"guanghui_7\", \"skin_id\": \"207037\", \"skin_name\": \"Our Private \\\"Study\\\" Session\"}",
+    "folder": "illustrious_our_private_study_session"
+  },
+  "guanghui_9": {
+    "name": "Illustrious - Wandering Glow of Midnight",
+    "sig": "{\"bg\": \"177\", \"display_name\": \"Illustrious - Wandering Glow of Midnight\", \"folder\": \"illustrious_wandering_glow_of_midnight\", \"raw_skin\": {\"bg\": \"177\", \"id\": \"237031\", \"names\": {\"CN\": \"幽影徘徊之夜\", \"EN\": \"Wandering Glow of Midnight\", \"JP\": \"彷徨える夜の輝き\"}, \"prefab\": \"guanghui_9\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 29}, \"ship_id\": \"20703\", \"ship_name\": \"Illustrious\", \"skin_code\": \"guanghui_9\", \"skin_id\": \"237031\", \"skin_name\": \"Wandering Glow of Midnight\"}",
+    "folder": "illustrious_wandering_glow_of_midnight"
+  },
+  "yuanchou_3": {
+    "name": "Implacable - Her Beauty Runneth Over",
+    "sig": "{\"bg\": \"152\", \"display_name\": \"Implacable - Her Beauty Runneth Over\", \"folder\": \"implacable_her_beauty_runneth_over\", \"raw_skin\": {\"bg\": \"152\", \"id\": \"207072\", \"names\": {\"CN\": \"杯盏盈芳华\", \"EN\": \"Her Beauty Runneth Over\", \"JP\": \"馨香靡く盃\"}, \"prefab\": \"yuanchou_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"20707\", \"ship_name\": \"Implacable\", \"skin_code\": \"yuanchou_3\", \"skin_id\": \"207072\", \"skin_name\": \"Her Beauty Runneth Over\"}",
+    "folder": "implacable_her_beauty_runneth_over"
+  },
+  "bunao_3": {
+    "name": "Indomitable - The Laid-Back Navigator",
+    "sig": "{\"bg\": \"326\", \"display_name\": \"Indomitable - The Laid-Back Navigator\", \"folder\": \"indomitable_the_laid_back_navigator\", \"raw_skin\": {\"bg\": \"326\", \"id\": \"207122\", \"names\": {\"CN\": \"慵懒的领航员小姐\", \"EN\": \"The Laid-Back Navigator\", \"JP\": \"レイジー・ナビ\"}, \"prefab\": \"bunao_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 14}, \"ship_id\": \"20712\", \"ship_name\": \"Indomitable\", \"skin_code\": \"bunao_3\", \"skin_id\": \"207122\", \"skin_name\": \"The Laid-Back Navigator\"}",
+    "folder": "indomitable_the_laid_back_navigator"
+  },
+  "yanusi_3": {
+    "name": "Janus - Fright-Night Scaredy-Cat",
+    "sig": "{\"bg\": \"156\", \"display_name\": \"Janus - Fright-Night Scaredy-Cat\", \"folder\": \"janus_fright_night_scaredy_cat\", \"raw_skin\": {\"bg\": \"156\", \"id\": \"201351\", \"names\": {\"CN\": \"万圣喵喵惊悚夜\", \"EN\": \"Fright-Night Scaredy-Cat\", \"JP\": \"怖がりのランタンナイト\"}, \"prefab\": \"yanusi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 8}, \"ship_id\": \"20135\", \"ship_name\": \"Janus\", \"skin_code\": \"yanusi_3\", \"skin_id\": \"201351\", \"skin_name\": \"Fright-Night Scaredy-Cat\"}",
+    "folder": "janus_fright_night_scaredy_cat"
+  },
+  "yanusi_7": {
+    "name": "Janus - Shimmering Splashes Above the Clouds",
+    "sig": "{\"bg\": \"133\", \"display_name\": \"Janus - Shimmering Splashes Above the Clouds\", \"folder\": \"janus_shimmering_splashes_above_the_clouds\", \"raw_skin\": {\"bg\": \"133\", \"id\": \"201355\", \"names\": {\"CN\": \"云端的水光\", \"EN\": \"Shimmering Splashes Above the Clouds\", \"JP\": \"雲の上の波しぶき\"}, \"prefab\": \"yanusi_7\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 6}, \"ship_id\": \"20135\", \"ship_name\": \"Janus\", \"skin_code\": \"yanusi_7\", \"skin_id\": \"201355\", \"skin_name\": \"Shimmering Splashes Above the Clouds\"}",
+    "folder": "janus_shimmering_splashes_above_the_clouds"
+  },
+  "biaoqiang_3": {
+    "name": "Javelin - Beach Picnic!",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Javelin - Beach Picnic!\", \"folder\": \"javelin_beach_picnic\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"201212\", \"names\": {\"CN\": \"沙滩野餐会\", \"EN\": \"Beach Picnic!\", \"JP\": \"ビーチピクニック！\"}, \"prefab\": \"biaoqiang_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"20121\", \"ship_name\": \"Javelin\", \"skin_code\": \"biaoqiang_3\", \"skin_id\": \"201212\", \"skin_name\": \"Beach Picnic!\"}",
+    "folder": "javelin_beach_picnic"
+  },
+  "biaoqiang": {
+    "name": "Javelin - Default",
+    "sig": "{\"bg\": \"3\", \"display_name\": \"Javelin - Default\", \"folder\": \"javelin_default\", \"raw_skin\": {\"bg\": \"3\", \"id\": \"201210\", \"names\": {\"CN\": \"标枪\", \"EN\": \"Javelin\", \"JP\": \"ジャベリン\"}, \"prefab\": \"biaoqiang\", \"servers\": [\"EN\", \"CN\", \"JP\"]}, \"ship_id\": \"20121\", \"ship_name\": \"Javelin\", \"skin_code\": \"biaoqiang\", \"skin_id\": \"201210\", \"skin_name\": \"Default\"}",
+    "folder": "javelin_default"
+  },
+  "rangbaer_4": {
+    "name": "Jean Bart - First Snow Upon the Cutlass's Edge",
+    "sig": "{\"bg\": \"126\", \"display_name\": \"Jean Bart - First Snow Upon the Cutlass's Edge\", \"folder\": \"jean_bart_first_snow_upon_the_cutlass_s_edge\", \"raw_skin\": {\"bg\": \"126\", \"id\": \"905013\", \"names\": {\"CN\": \"舶刀Première neige\", \"EN\": \"First Snow Upon the Cutlass's Edge\", \"JP\": \"舶刀Première neige\"}, \"prefab\": \"rangbaer_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 2}, \"ship_id\": \"90501\", \"ship_name\": \"Jean Bart\", \"skin_code\": \"rangbaer_4\", \"skin_id\": \"905013\", \"skin_name\": \"First Snow Upon the Cutlass's Edge\"}",
+    "folder": "jean_bart_first_snow_upon_the_cutlass_s_edge"
+  },
+  "rangbaer_3": {
+    "name": "Jean Bart - Private Après Midi",
+    "sig": "{\"bg\": \"133\", \"display_name\": \"Jean Bart - Private Après Midi\", \"folder\": \"jean_bart_private_apr_s_midi\", \"raw_skin\": {\"bg\": \"133\", \"id\": \"905012\", \"names\": {\"CN\": \"秘密的Après midi\", \"EN\": \"Private Après Midi\", \"JP\": \"秘密のAprès midi\"}, \"prefab\": \"rangbaer_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"90501\", \"ship_name\": \"Jean Bart\", \"skin_code\": \"rangbaer_3\", \"skin_id\": \"905012\", \"skin_name\": \"Private Après Midi\"}",
+    "folder": "jean_bart_private_apr_s_midi"
+  },
+  "rangbaer_5": {
+    "name": "Jean Bart - Springlight Étoiles",
+    "sig": "{\"bg\": \"302\", \"display_name\": \"Jean Bart - Springlight Étoiles\", \"folder\": \"jean_bart_springlight_toiles\", \"raw_skin\": {\"bg\": \"302\", \"id\": \"905014\", \"names\": {\"CN\": \"灯映星展\", \"EN\": \"Springlight Étoiles\", \"JP\": \"春燈のétoiles\"}, \"prefab\": \"rangbaer_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"90501\", \"ship_name\": \"Jean Bart\", \"skin_code\": \"rangbaer_5\", \"skin_id\": \"905014\", \"skin_name\": \"Springlight Étoiles\"}",
+    "folder": "jean_bart_springlight_toiles"
+  },
+  "xiafei_4": {
+    "name": "Joffre - Blessings' First Flight",
+    "sig": "{\"bg\": \"4\", \"display_name\": \"Joffre - Blessings' First Flight\", \"folder\": \"joffre_blessings_first_flight\", \"raw_skin\": {\"bg\": \"4\", \"id\": \"907013\", \"names\": {\"CN\": \"祝福的起步冲刺\", \"EN\": \"Blessings' First Flight\", \"JP\": \"祝福のスタートダッシュ\"}, \"prefab\": \"xiafei_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\"], \"theme\": 14}, \"ship_id\": \"90701\", \"ship_name\": \"Joffre\", \"skin_code\": \"xiafei_4\", \"skin_id\": \"907013\", \"skin_name\": \"Blessings' First Flight\"}",
+    "folder": "joffre_blessings_first_flight"
+  },
+  "jianye_2": {
+    "name": "Kashino - Hot Springs Relaxation",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Kashino - Hot Springs Relaxation\", \"folder\": \"kashino_hot_springs_relaxation\", \"raw_skin\": {\"bg\": \"106\", \"hx\": true, \"id\": \"319011\", \"names\": {\"CN\": \"温泉放松时间\", \"EN\": \"Hot Springs Relaxation\", \"JP\": \"湯上がりプレシュアタイム\"}, \"prefab\": \"jianye_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"31901\", \"ship_name\": \"Kashino\", \"skin_code\": \"jianye_2\", \"skin_id\": \"319011\", \"skin_name\": \"Hot Springs Relaxation\"}",
+    "folder": "kashino_hot_springs_relaxation"
+  },
+  "jianye_3": {
+    "name": "Kashino - Maid for Mayhem",
+    "sig": "{\"bg\": \"160\", \"display_name\": \"Kashino - Maid for Mayhem\", \"folder\": \"kashino_maid_for_mayhem\", \"raw_skin\": {\"bg\": \"160\", \"id\": \"319012\", \"names\": {\"CN\": \"绊倒的迷糊女仆\", \"EN\": \"Maid for Mayhem\", \"JP\": \"つまずきトラブルメイド\"}, \"prefab\": \"jianye_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"31901\", \"ship_name\": \"Kashino\", \"skin_code\": \"jianye_3\", \"skin_id\": \"319012\", \"skin_name\": \"Maid for Mayhem\"}",
+    "folder": "kashino_maid_for_mayhem"
+  },
+  "jianye_4": {
+    "name": "Kashino - Robust Floral Strings",
+    "sig": "{\"bg\": \"172\", \"display_name\": \"Kashino - Robust Floral Strings\", \"folder\": \"kashino_robust_floral_strings\", \"raw_skin\": {\"bg\": \"172\", \"id\": \"319013\", \"names\": {\"CN\": \"花绽之乐章\", \"EN\": \"Robust Floral Strings\", \"JP\": \"花咲くラブリーストレイン\"}, \"prefab\": \"jianye_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"31901\", \"ship_name\": \"Kashino\", \"skin_code\": \"jianye_4\", \"skin_id\": \"319013\", \"skin_name\": \"Robust Floral Strings\"}",
+    "folder": "kashino_robust_floral_strings"
+  },
+  "fengyun_4": {
+    "name": "Kazagumo - Diligent Domestic Discipline",
+    "sig": "{\"bg\": \"142\", \"display_name\": \"Kazagumo - Diligent Domestic Discipline\", \"folder\": \"kazagumo_diligent_domestic_discipline\", \"raw_skin\": {\"bg\": \"142\", \"id\": \"301863\", \"names\": {\"CN\": \"热茶与女仆修行\", \"EN\": \"Diligent Domestic Discipline\", \"JP\": \"風雲はコツコツと修業す\"}, \"prefab\": \"fengyun_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 20}, \"ship_id\": \"30186\", \"ship_name\": \"Kazagumo\", \"skin_code\": \"fengyun_4\", \"skin_id\": \"301863\", \"skin_name\": \"Diligent Domestic Discipline\"}",
+    "folder": "kazagumo_diligent_domestic_discipline"
+  },
+  "qiershazhi_2": {
+    "name": "Kearsarge - All-Night Charge",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Kearsarge - All-Night Charge\", \"folder\": \"kearsarge_all_night_charge\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"199041\", \"names\": {\"CN\": \"Allnight Charge\", \"EN\": \"All-Night Charge\", \"JP\": \"オールナイト・チャージ\"}, \"prefab\": \"qiershazhi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"19904\", \"ship_name\": \"Kearsarge\", \"skin_code\": \"qiershazhi_2\", \"skin_id\": \"199041\", \"skin_name\": \"All-Night Charge\"}",
+    "folder": "kearsarge_all_night_charge"
+  },
+  "jiluofu_3": {
+    "name": "Kirov - Drifting Justice",
+    "sig": "{\"bg\": \"154\", \"display_name\": \"Kirov - Drifting Justice\", \"folder\": \"kirov_drifting_justice\", \"raw_skin\": {\"bg\": \"154\", \"id\": \"702042\", \"names\": {\"CN\": \"疾速截击\", \"EN\": \"Drifting Justice\", \"JP\": \"ピーキー・チューニング\"}, \"prefab\": \"jiluofu_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 12}, \"ship_id\": \"70204\", \"ship_name\": \"Kirov\", \"skin_code\": \"jiluofu_3\", \"skin_id\": \"702042\", \"skin_name\": \"Drifting Justice\"}",
+    "folder": "kirov_drifting_justice"
+  },
+  "kalangshitade_2": {
+    "name": "Kronshtadt - Begin the Rush!",
+    "sig": "{\"bg\": \"154\", \"display_name\": \"Kronshtadt - Begin the Rush!\", \"folder\": \"kronshtadt_begin_the_rush\", \"raw_skin\": {\"bg\": \"154\", \"id\": \"718011\", \"names\": {\"CN\": \"突击行动开始！\", \"EN\": \"Begin the Rush!\", \"JP\": \"突入開始ッッ！\"}, \"prefab\": \"kalangshitade_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 12}, \"ship_id\": \"71801\", \"ship_name\": \"Kronshtadt\", \"skin_code\": \"kalangshitade_2\", \"skin_id\": \"718011\", \"skin_name\": \"Begin the Rush!\"}",
+    "folder": "kronshtadt_begin_the_rush"
+  },
+  "kuersike_2": {
+    "name": "Kursk - Lone Wolf Amid the Steam",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Kursk - Lone Wolf Amid the Steam\", \"folder\": \"kursk_lone_wolf_amid_the_steam\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"703021\", \"names\": {\"CN\": \"雾中雪狼\", \"EN\": \"Lone Wolf Amid the Steam\", \"JP\": \"湯煙の孤狼\"}, \"prefab\": \"kuersike_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 22}, \"ship_id\": \"70302\", \"ship_name\": \"Kursk\", \"skin_code\": \"kuersike_2\", \"skin_id\": \"703021\", \"skin_name\": \"Lone Wolf Amid the Steam\"}",
+    "folder": "kursk_lone_wolf_amid_the_steam"
+  },
+  "jialisuoniye_3": {
+    "name": "La Galissonnière - Black Cat of All Hallows' Eve",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"La Galissonnière - Black Cat of All Hallows' Eve\", \"folder\": \"la_galissonni_re_black_cat_of_all_hallows_eve\", \"raw_skin\": {\"bg\": \"1102\", \"hx\": true, \"id\": \"902013\", \"names\": {\"CN\": \"黑猫与南瓜之夜\", \"EN\": \"Black Cat of All Hallows' Eve\", \"JP\": \"黒猫とかぼちゃの夜\"}, \"prefab\": \"jialisuoniye_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 8}, \"ship_id\": \"90201\", \"ship_name\": \"La Galissonnière\", \"skin_code\": \"jialisuoniye_3\", \"skin_id\": \"902013\", \"skin_name\": \"Black Cat of All Hallows' Eve\"}",
+    "folder": "la_galissonni_re_black_cat_of_all_hallows_eve"
+  },
+  "jialisuoniye_4": {
+    "name": "La Galissonnière - Lush Spring Dreams",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"La Galissonnière - Lush Spring Dreams\", \"folder\": \"la_galissonni_re_lush_spring_dreams\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"902012\", \"names\": {\"CN\": \"春晓醉梦\", \"EN\": \"Lush Spring Dreams\", \"JP\": \"ほろよい春曙の夢\"}, \"prefab\": \"jialisuoniye_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"90201\", \"ship_name\": \"La Galissonnière\", \"skin_code\": \"jialisuoniye_4\", \"skin_id\": \"902012\", \"skin_name\": \"Lush Spring Dreams\"}",
+    "folder": "la_galissonni_re_lush_spring_dreams"
+  },
+  "lafei": {
+    "name": "Laffey - Default",
+    "sig": "{\"bg\": \"3\", \"display_name\": \"Laffey - Default\", \"folder\": \"laffey_default\", \"raw_skin\": {\"bg\": \"3\", \"id\": \"101170\", \"names\": {\"CN\": \"拉菲\", \"EN\": \"Laffey\", \"JP\": \"ラフィー\"}, \"prefab\": \"lafei\", \"servers\": [\"EN\", \"CN\", \"JP\"]}, \"ship_id\": \"10117\", \"ship_name\": \"Laffey\", \"skin_code\": \"lafei\", \"skin_id\": \"101170\", \"skin_name\": \"Default\"}",
+    "folder": "laffey_default"
+  },
+  "lafei_4": {
+    "name": "Laffey - White Rabbit Welcomes the Spring",
+    "sig": "{\"bg\": \"102\", \"display_name\": \"Laffey - White Rabbit Welcomes the Spring\", \"folder\": \"laffey_white_rabbit_welcomes_the_spring\", \"raw_skin\": {\"bg\": \"102\", \"id\": \"101173\", \"names\": {\"CN\": \"白兔迎春\", \"EN\": \"White Rabbit Welcomes the Spring\", \"JP\": \"春待ちウサギ\"}, \"prefab\": \"lafei_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"10117\", \"ship_name\": \"Laffey\", \"skin_code\": \"lafei_4\", \"skin_id\": \"101173\", \"skin_name\": \"White Rabbit Welcomes the Spring\"}",
+    "folder": "laffey_white_rabbit_welcomes_the_spring"
+  },
+  "lafeiii_3": {
+    "name": "Laffey II - Sleepy on a Busy Day",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Laffey II - Sleepy on a Busy Day\", \"folder\": \"laffey_ii_sleepy_on_a_busy_day\", \"raw_skin\": {\"bg\": \"145\", \"id\": \"101511\", \"names\": {\"CN\": \"睡意满满忙碌DAY\", \"EN\": \"Sleepy on a Busy Day\", \"JP\": \"うとうとビジーデー\"}, \"prefab\": \"lafeiii_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"10151\", \"ship_name\": \"Laffey II\", \"skin_code\": \"lafeiii_3\", \"skin_id\": \"101511\", \"skin_name\": \"Sleepy on a Busy Day\"}",
+    "folder": "laffey_ii_sleepy_on_a_busy_day"
+  },
+  "kongxiang_2": {
+    "name": "Le Fantasque - Fantastic Cinderella",
+    "sig": "{\"bg\": \"5\", \"display_name\": \"Le Fantasque - Fantastic Cinderella\", \"folder\": \"le_fantasque_fantastic_cinderella\", \"raw_skin\": {\"bg\": \"5\", \"changeSkin\": {\"asmr\": false, \"delayIn\": null, \"finishDelay\": 0.5, \"group\": \"80110\", \"hideShop\": false, \"index\": 2, \"kind\": \"change\", \"next\": \"801102\", \"partner\": {\"key\": \"801102\", \"viewer\": \"spine\"}, \"state\": 4, \"transition\": \"changeBlack\"}, \"id\": \"801101\", \"names\": {\"CN\": \"怦然心动！\", \"EN\": \"Fantastic Cinderella\", \"JP\": \"空想のシンデレラ\"}, \"prefab\": \"kongxiang_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"change\", \"live2d\"], \"theme\": 17}, \"ship_id\": \"80110\", \"ship_name\": \"Le Fantasque\", \"skin_code\": \"kongxiang_2\", \"skin_id\": \"801101\", \"skin_name\": \"Fantastic Cinderella\"}",
+    "folder": "le_fantasque_fantastic_cinderella"
+  },
+  "edu_4": {
+    "name": "Le Malin - Listless Lapin",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Le Malin - Listless Lapin\", \"folder\": \"le_malin_listless_lapin\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"901113\", \"names\": {\"CN\": \"懒懒的白兔\", \"EN\": \"Listless Lapin\", \"JP\": \"昼寝好きのラピヌ\"}, \"prefab\": \"edu_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"90111\", \"ship_name\": \"Le Malin\", \"skin_code\": \"edu_4\", \"skin_id\": \"901113\", \"skin_name\": \"Listless Lapin\"}",
+    "folder": "le_malin_listless_lapin"
+  },
+  "edu_3": {
+    "name": "Le Malin - Mercredi at the Secret Base",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Le Malin - Mercredi at the Secret Base\", \"folder\": \"le_malin_mercredi_at_the_secret_base\", \"raw_skin\": {\"bg\": \"106\", \"hx\": true, \"id\": \"901112\", \"names\": {\"CN\": \"秘密基地的Mercredi\", \"EN\": \"Mercredi at the Secret Base\", \"JP\": \"隠れ家のマルコディ\"}, \"prefab\": \"edu_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"90111\", \"ship_name\": \"Le Malin\", \"skin_code\": \"edu_3\", \"skin_id\": \"901112\", \"skin_name\": \"Mercredi at the Secret Base\"}",
+    "folder": "le_malin_mercredi_at_the_secret_base"
+  },
+  "liekexingdunii_2": {
+    "name": "Lexington II - The Fluffiest of Maids",
+    "sig": "{\"bg\": \"109\", \"display_name\": \"Lexington II - The Fluffiest of Maids\", \"folder\": \"lexington_ii_the_fluffiest_of_maids\", \"raw_skin\": {\"bg\": \"109\", \"id\": \"107161\", \"names\": {\"CN\": \"轻飘飘的拂拭时光\", \"EN\": \"The Fluffiest of Maids\", \"JP\": \"ふわふわメイドさん\"}, \"prefab\": \"liekexingdunii_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"10716\", \"ship_name\": \"Lexington II\", \"skin_code\": \"liekexingdunii_2\", \"skin_id\": \"107161\", \"skin_name\": \"The Fluffiest of Maids\"}",
+    "folder": "lexington_ii_the_fluffiest_of_maids"
+  },
+  "shi_3": {
+    "name": "Lion - Alleyway Temptress",
+    "sig": "{\"bg\": \"497\", \"display_name\": \"Lion - Alleyway Temptress\", \"folder\": \"lion_alleyway_temptress\", \"raw_skin\": {\"bg\": \"497\", \"id\": \"205162\", \"names\": {\"CN\": \"夜巷中的诱引者\", \"EN\": \"Alleyway Temptress\", \"JP\": \"引き裂く「路地裏」\"}, \"prefab\": \"shi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 29}, \"ship_id\": \"20516\", \"ship_name\": \"Lion\", \"skin_code\": \"shi_3\", \"skin_id\": \"205162\", \"skin_name\": \"Alleyway Temptress\"}",
+    "folder": "lion_alleyway_temptress"
+  },
+  "shi_2": {
+    "name": "Lion - The Reclining Dandelion",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Lion - The Reclining Dandelion\", \"folder\": \"lion_the_reclining_dandelion\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"205161\", \"names\": {\"CN\": \"沙滩的慵懒主宰\", \"EN\": \"The Reclining Dandelion\", \"JP\": \"遊興心のダンディライオン\"}, \"prefab\": \"shi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"20516\", \"ship_name\": \"Lion\", \"skin_code\": \"shi_2\", \"skin_id\": \"205161\", \"skin_name\": \"The Reclining Dandelion\"}",
+    "folder": "lion_the_reclining_dandelion"
+  },
+  "longwu_2": {
+    "name": "Lung Wu - Ascendant Dragon's Spring Feast",
+    "sig": "{\"bg\": \"144\", \"display_name\": \"Lung Wu - Ascendant Dragon's Spring Feast\", \"folder\": \"lung_wu_ascendant_dragon_s_spring_feast\", \"raw_skin\": {\"bg\": \"144\", \"id\": \"501051\", \"names\": {\"CN\": \"腾龙新春宴\", \"EN\": \"Ascendant Dragon's Spring Feast\", \"JP\": \"昇り龍の新春晩餉\"}, \"prefab\": \"longwu_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"50105\", \"ship_name\": \"Lung Wu\", \"skin_code\": \"longwu_2\", \"skin_id\": \"501051\", \"skin_name\": \"Ascendant Dragon's Spring Feast\"}",
+    "folder": "lung_wu_ascendant_dragon_s_spring_feast"
+  },
+  "lvzuofu_2": {
+    "name": "Lützow - Everlasting Blood Banquet",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Lützow - Everlasting Blood Banquet\", \"folder\": \"l_tzow_everlasting_blood_banquet\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"404041\", \"names\": {\"CN\": \"永夜的赤之贵族\", \"EN\": \"Everlasting Blood Banquet\", \"JP\": \"永き夜のノーブルレッド\"}, \"prefab\": \"lvzuofu_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 18}, \"ship_id\": \"40404\", \"ship_name\": \"Lützow\", \"skin_code\": \"lvzuofu_2\", \"skin_id\": \"404041\", \"skin_name\": \"Everlasting Blood Banquet\"}",
+    "folder": "l_tzow_everlasting_blood_banquet"
+  },
+  "meiyinci_3": {
+    "name": "Mainz - A Blend of Serenity",
+    "sig": "{\"bg\": \"302\", \"display_name\": \"Mainz - A Blend of Serenity\", \"folder\": \"mainz_a_blend_of_serenity\", \"raw_skin\": {\"bg\": \"302\", \"id\": \"499033\", \"names\": {\"CN\": \"静雅之所的安逸\", \"EN\": \"A Blend of Serenity\", \"JP\": \"セレニティ・ブレンド\"}, \"prefab\": \"meiyinci_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"49903\", \"ship_name\": \"Mainz\", \"skin_code\": \"meiyinci_3\", \"skin_id\": \"499033\", \"skin_name\": \"A Blend of Serenity\"}",
+    "folder": "mainz_a_blend_of_serenity"
+  },
+  "maliluosi_3_doa": {
+    "name": "Marie Rose - Steamy Venus",
+    "sig": "{\"bg\": \"142\", \"display_name\": \"Marie Rose - Steamy Venus\", \"folder\": \"marie_rose_steamy_venus\", \"raw_skin\": {\"bg\": \"142\", \"id\": \"10600012\", \"names\": {\"CN\": \"热气蒸腾的女神\", \"EN\": \"Steamy Venus\", \"JP\": \"湯けむりのヴィーナス\"}, \"prefab\": \"maliluosi_3_doa\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\", \"bgm\"], \"theme\": 22}, \"ship_id\": \"1060001\", \"ship_name\": \"Marie Rose\", \"skin_code\": \"maliluosi_3_doa\", \"skin_id\": \"10600012\", \"skin_name\": \"Steamy Venus\"}",
+    "folder": "marie_rose_steamy_venus"
+  },
+  "masaina_2": {
+    "name": "Masséna - Sweetly Intoxicating Spring",
+    "sig": "{\"bg\": \"167\", \"display_name\": \"Masséna - Sweetly Intoxicating Spring\", \"folder\": \"mass_na_sweetly_intoxicating_spring\", \"raw_skin\": {\"bg\": \"167\", \"id\": \"804011\", \"names\": {\"CN\": \"醉甜之泉\", \"EN\": \"Sweetly Intoxicating Spring\", \"JP\": \"甘酔の湯\"}, \"prefab\": \"masaina_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 22}, \"ship_id\": \"80401\", \"ship_name\": \"Masséna\", \"skin_code\": \"masaina_2\", \"skin_id\": \"804011\", \"skin_name\": \"Sweetly Intoxicating Spring\"}",
+    "folder": "mass_na_sweetly_intoxicating_spring"
+  },
+  "makesi_2": {
+    "name": "Max Immelmann - Treasure-Guarding Dragon",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Max Immelmann - Treasure-Guarding Dragon\", \"folder\": \"max_immelmann_treasure_guarding_dragon\", \"raw_skin\": {\"bg\": \"145\", \"id\": \"499111\", \"names\": {\"CN\": \"宝藏与守护之龙\", \"EN\": \"Treasure-Guarding Dragon\", \"JP\": \"トレジャーガードドラゴン\"}, \"prefab\": \"makesi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 16}, \"ship_id\": \"49911\", \"ship_name\": \"Max Immelmann\", \"skin_code\": \"makesi_2\", \"skin_id\": \"499111\", \"skin_name\": \"Treasure-Guarding Dragon\"}",
+    "folder": "max_immelmann_treasure_guarding_dragon"
+  },
+  "meikelunbao_2": {
+    "name": "Mecklenburg - Branding Witchcraft",
+    "sig": "{\"bg\": \"156\", \"display_name\": \"Mecklenburg - Branding Witchcraft\", \"folder\": \"mecklenburg_branding_witchcraft\", \"raw_skin\": {\"bg\": \"156\", \"id\": \"499101\", \"names\": {\"CN\": \"作茧自缚\", \"EN\": \"Branding Witchcraft\", \"JP\": \"烙印のヘクセレイ\"}, \"prefab\": \"meikelunbao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 17}, \"ship_id\": \"49910\", \"ship_name\": \"Mecklenburg\", \"skin_code\": \"meikelunbao_2\", \"skin_id\": \"499101\", \"skin_name\": \"Branding Witchcraft\"}",
+    "folder": "mecklenburg_branding_witchcraft"
+  },
+  "shuixinghao_2": {
+    "name": "Merkuriy - Envoy Angel of Love",
+    "sig": "{\"bg\": \"156\", \"display_name\": \"Merkuriy - Envoy Angel of Love\", \"folder\": \"merkuriy_envoy_angel_of_love\", \"raw_skin\": {\"bg\": \"156\", \"id\": \"9600171\", \"names\": {\"CN\": \"天使降临之日\", \"EN\": \"Envoy Angel of Love\", \"JP\": \"愛恋天使メルクーリィ\"}, \"prefab\": \"shuixinghao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 24}, \"ship_id\": \"960017\", \"ship_name\": \"Merkuriy\", \"skin_code\": \"shuixinghao_2\", \"skin_id\": \"9600171\", \"skin_name\": \"Envoy Angel of Love\"}",
+    "folder": "merkuriy_envoy_angel_of_love"
+  },
+  "mojiaduoer_4": {
+    "name": "Mogador - Diving for Desire",
+    "sig": "{\"bg\": \"611\", \"display_name\": \"Mogador - Diving for Desire\", \"folder\": \"mogador_diving_for_desire\", \"raw_skin\": {\"bg\": \"611\", \"changeSkin\": {\"asmr\": false, \"delayIn\": null, \"finishDelay\": 0.5, \"group\": \"90107\", \"hideShop\": false, \"index\": 1, \"kind\": \"change\", \"next\": \"901074\", \"partner\": {\"key\": \"901074\", \"viewer\": \"spine\"}, \"state\": 4, \"transition\": \"changeBlack\"}, \"id\": \"901073\", \"names\": {\"CN\": \"共坠的渴慕\", \"EN\": \"Diving for Desire\", \"JP\": \"スウェティ・ダイビング\"}, \"prefab\": \"mojiaduoer_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"change\", \"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"90107\", \"ship_name\": \"Mogador\", \"skin_code\": \"mojiaduoer_4\", \"skin_id\": \"901073\", \"skin_name\": \"Diving for Desire\"}",
+    "folder": "mogador_diving_for_desire"
+  },
+  "mojiaduoer_2": {
+    "name": "Mogador - Locker Room Lechery",
+    "sig": "{\"bg\": \"164\", \"display_name\": \"Mogador - Locker Room Lechery\", \"folder\": \"mogador_locker_room_lechery\", \"raw_skin\": {\"bg\": \"164\", \"id\": \"901071\", \"names\": {\"CN\": \"静谧一隅的燥热\", \"EN\": \"Locker Room Lechery\", \"JP\": \"悶々ロッカーシークレット\"}, \"prefab\": \"mojiaduoer_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"90107\", \"ship_name\": \"Mogador\", \"skin_code\": \"mojiaduoer_2\", \"skin_id\": \"901071\", \"skin_name\": \"Locker Room Lechery\"}",
+    "folder": "mogador_locker_room_lechery"
+  },
+  "mojiaduoer_3": {
+    "name": "Mogador - Olfactory Nursery Call",
+    "sig": "{\"bg\": \"308\", \"display_name\": \"Mogador - Olfactory Nursery Call\", \"folder\": \"mogador_olfactory_nursery_call\", \"raw_skin\": {\"bg\": \"308\", \"id\": \"901072\", \"names\": {\"CN\": \"嗅诊的护理天使\", \"EN\": \"Olfactory Nursery Call\", \"JP\": \"嗅診ナーサリーコール\"}, \"prefab\": \"mojiaduoer_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 15}, \"ship_id\": \"90107\", \"ship_name\": \"Mogador\", \"skin_code\": \"mojiaduoer_3\", \"skin_id\": \"901072\", \"skin_name\": \"Olfactory Nursery Call\"}",
+    "folder": "mogador_olfactory_nursery_call"
+  },
+  "moluotuofu_2": {
+    "name": "Molotov - A Vacation Worth Every Last Point",
+    "sig": "{\"bg\": \"610\", \"display_name\": \"Molotov - A Vacation Worth Every Last Point\", \"folder\": \"molotov_a_vacation_worth_every_last_point\", \"raw_skin\": {\"bg\": \"610\", \"id\": \"702131\", \"names\": {\"CN\": \"水上微醺\", \"EN\": \"A Vacation Worth Every Last Point\", \"JP\": \"バカンスポイント\"}, \"prefab\": \"moluotuofu_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 6}, \"ship_id\": \"70213\", \"ship_name\": \"Molotov\", \"skin_code\": \"moluotuofu_2\", \"skin_id\": \"702131\", \"skin_name\": \"A Vacation Worth Every Last Point\"}",
+    "folder": "molotov_a_vacation_worth_every_last_point"
+  },
+  "junzhu_5": {
+    "name": "Monarch - Sovereign of the Beach",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Monarch - Sovereign of the Beach\", \"folder\": \"monarch_sovereign_of_the_beach\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"299024\", \"names\": {\"CN\": \"海滩享受计划\", \"EN\": \"Sovereign of the Beach\", \"JP\": \"ビーチ・アイコニック\"}, \"prefab\": \"junzhu_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"29902\", \"ship_name\": \"Monarch\", \"skin_code\": \"junzhu_5\", \"skin_id\": \"299024\", \"skin_name\": \"Sovereign of the Beach\"}",
+    "folder": "monarch_sovereign_of_the_beach"
+  },
+  "wuzang_4": {
+    "name": "Musashi - Cheering For You Alone",
+    "sig": "{\"bg\": \"132\", \"display_name\": \"Musashi - Cheering For You Alone\", \"folder\": \"musashi_cheering_for_you_alone\", \"raw_skin\": {\"bg\": \"132\", \"id\": \"305103\", \"names\": {\"CN\": \"只为你献上的应援\", \"EN\": \"Cheering For You Alone\", \"JP\": \"汝だけのために応援す\"}, \"prefab\": \"wuzang_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"dtbg\"], \"theme\": 14}, \"ship_id\": \"30510\", \"ship_name\": \"Musashi\", \"skin_code\": \"wuzang_4\", \"skin_id\": \"305103\", \"skin_name\": \"Cheering For You Alone\"}",
+    "folder": "musashi_cheering_for_you_alone"
+  },
+  "wuzang_3": {
+    "name": "Musashi - The Purple Rabbit's Marksmanship",
+    "sig": "{\"bg\": \"181\", \"display_name\": \"Musashi - The Purple Rabbit's Marksmanship\", \"folder\": \"musashi_the_purple_rabbit_s_marksmanship\", \"raw_skin\": {\"bg\": \"181\", \"id\": \"305102\", \"names\": {\"CN\": \"堇色兔的狙击游戏\", \"EN\": \"The Purple Rabbit's Marksmanship\", \"JP\": \"菫兎のスナイピングゲーム\"}, \"prefab\": \"wuzang_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 26}, \"ship_id\": \"30510\", \"ship_name\": \"Musashi\", \"skin_code\": \"wuzang_3\", \"skin_id\": \"305102\", \"skin_name\": \"The Purple Rabbit's Marksmanship\"}",
+    "folder": "musashi_the_purple_rabbit_s_marksmanship"
+  },
+  "nabulesi_2": {
+    "name": "Napoli - Dreamy Night",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Napoli - Dreamy Night\", \"folder\": \"napoli_dreamy_night\", \"raw_skin\": {\"bg\": \"145\", \"id\": \"699021\", \"names\": {\"CN\": \"Dreamy Night\", \"EN\": \"Dreamy Night\", \"JP\": \"ドリーミィナイト\"}, \"prefab\": \"nabulesi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"69902\", \"ship_name\": \"Napoli\", \"skin_code\": \"nabulesi_2\", \"skin_id\": \"699021\", \"skin_name\": \"Dreamy Night\"}",
+    "folder": "napoli_dreamy_night"
+  },
+  "nabulesi_3": {
+    "name": "Napoli - Lost White Bird",
+    "sig": "{\"bg\": \"138\", \"display_name\": \"Napoli - Lost White Bird\", \"folder\": \"napoli_lost_white_bird\", \"raw_skin\": {\"bg\": \"138\", \"id\": \"699022\", \"names\": {\"CN\": \"误入纯白迷途\", \"EN\": \"Lost White Bird\", \"JP\": \"純白の迷い鳥\"}, \"prefab\": \"nabulesi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 15}, \"ship_id\": \"69902\", \"ship_name\": \"Napoli\", \"skin_code\": \"nabulesi_3\", \"skin_id\": \"699022\", \"skin_name\": \"Lost White Bird\"}",
+    "folder": "napoli_lost_white_bird"
+  },
+  "mingji_2": {
+    "name": "Nayoro - Electric Affection",
+    "sig": "{\"bg\": \"154\", \"display_name\": \"Nayoro - Electric Affection\", \"folder\": \"nayoro_electric_affection\", \"raw_skin\": {\"bg\": \"154\", \"id\": \"302291\", \"names\": {\"CN\": \"Electric Affection\", \"EN\": \"Electric Affection\", \"JP\": \"Electric Affection\"}, \"prefab\": \"mingji_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 12}, \"ship_id\": \"30229\", \"ship_name\": \"Nayoro\", \"skin_code\": \"mingji_2\", \"skin_id\": \"302291\", \"skin_name\": \"Electric Affection\"}",
+    "folder": "nayoro_electric_affection"
+  },
+  "xinzexi_5": {
+    "name": "New Jersey - Black Blur Prelude",
+    "sig": "{\"bg\": \"132\", \"display_name\": \"New Jersey - Black Blur Prelude\", \"folder\": \"new_jersey_black_blur_prelude\", \"raw_skin\": {\"bg\": \"132\", \"id\": \"105174\", \"names\": {\"CN\": \"漆黑的超极速前奏\", \"EN\": \"Black Blur Prelude\", \"JP\": \"ブラック・プレリュード\"}, \"prefab\": \"xinzexi_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 14}, \"ship_id\": \"10517\", \"ship_name\": \"New Jersey\", \"skin_code\": \"xinzexi_5\", \"skin_id\": \"105174\", \"skin_name\": \"Black Blur Prelude\"}",
+    "folder": "new_jersey_black_blur_prelude"
+  },
+  "xinzexi_3": {
+    "name": "New Jersey - Midsummer Leisure",
+    "sig": "{\"bg\": \"168\", \"display_name\": \"New Jersey - Midsummer Leisure\", \"folder\": \"new_jersey_midsummer_leisure\", \"raw_skin\": {\"bg\": \"168\", \"id\": \"105172\", \"names\": {\"CN\": \"盛夏的闲暇\", \"EN\": \"Midsummer Leisure\", \"JP\": \"盛夏のレジャータイム\"}, \"prefab\": \"xinzexi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"10517\", \"ship_name\": \"New Jersey\", \"skin_code\": \"xinzexi_3\", \"skin_id\": \"105172\", \"skin_name\": \"Midsummer Leisure\"}",
+    "folder": "new_jersey_midsummer_leisure"
+  },
+  "ninghai_4": {
+    "name": "Ning Hai - Dragon Sisters! -N",
+    "sig": "{\"bg\": \"120\", \"display_name\": \"Ning Hai - Dragon Sisters! -N\", \"folder\": \"ning_hai_dragon_sisters_n\", \"raw_skin\": {\"bg\": \"120\", \"id\": \"502023\", \"names\": {\"CN\": \"东煌姐妹！·N\", \"EN\": \"Dragon Sisters! -N\", \"JP\": \"東煌シスターズ！・N\"}, \"prefab\": \"ninghai_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 11}, \"ship_id\": \"50202\", \"ship_name\": \"Ning Hai\", \"skin_code\": \"ninghai_4\", \"skin_id\": \"502023\", \"skin_name\": \"Dragon Sisters! -N\"}",
+    "folder": "ning_hai_dragon_sisters_n"
+  },
+  "nuomandi_2": {
+    "name": "Normandie - Who Shall be Conquered Tonight?",
+    "sig": "{\"bg\": \"607\", \"display_name\": \"Normandie - Who Shall be Conquered Tonight?\", \"folder\": \"normandie_who_shall_be_conquered_tonight\", \"raw_skin\": {\"bg\": \"607\", \"id\": \"805041\", \"names\": {\"CN\": \"今夜，由谁征服？\", \"EN\": \"Who Shall be Conquered Tonight?\", \"JP\": \"ノルマンディー・コンクエスト\"}, \"prefab\": \"nuomandi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 16}, \"ship_id\": \"80504\", \"ship_name\": \"Normandie\", \"skin_code\": \"nuomandi_2\", \"skin_id\": \"805041\", \"skin_name\": \"Who Shall be Conquered Tonight?\"}",
+    "folder": "normandie_who_shall_be_conquered_tonight"
+  },
+  "beikaluolaina_2": {
+    "name": "North Carolina - The Heart's Desire",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"North Carolina - The Heart's Desire\", \"folder\": \"north_carolina_the_heart_s_desire\", \"raw_skin\": {\"bg\": \"145\", \"hx\": true, \"id\": \"105121\", \"names\": {\"CN\": \"秘密的换装练习？\", \"EN\": \"The Heart's Desire\", \"JP\": \"内なる力と正義\"}, \"prefab\": \"beikaluolaina_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"10512\", \"ship_name\": \"North Carolina\", \"skin_code\": \"beikaluolaina_2\", \"skin_id\": \"105121\", \"skin_name\": \"The Heart's Desire\"}",
+    "folder": "north_carolina_the_heart_s_desire"
+  },
+  "beianpudunii_2": {
+    "name": "Northampton II - Swimming Star",
+    "sig": "{\"bg\": \"133\", \"display_name\": \"Northampton II - Swimming Star\", \"folder\": \"northampton_ii_swimming_star\", \"raw_skin\": {\"bg\": \"133\", \"id\": \"103261\", \"names\": {\"CN\": \"竞泳之星\", \"EN\": \"Swimming Star\", \"JP\": \"スター・アクアティック\"}, \"prefab\": \"beianpudunii_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"10326\", \"ship_name\": \"Northampton II\", \"skin_code\": \"beianpudunii_2\", \"skin_id\": \"103261\", \"skin_name\": \"Swimming Star\"}",
+    "folder": "northampton_ii_swimming_star"
+  },
+  "nengdai_2": {
+    "name": "Noshiro - Uncharted Festival Grounds?",
+    "sig": "{\"bg\": \"126\", \"display_name\": \"Noshiro - Uncharted Festival Grounds?\", \"folder\": \"noshiro_uncharted_festival_grounds\", \"raw_skin\": {\"bg\": \"126\", \"id\": \"302211\", \"names\": {\"CN\": \"祭典的秘境?\", \"EN\": \"Uncharted Festival Grounds?\", \"JP\": \"祭りの秘境？\"}, \"prefab\": \"nengdai_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 2}, \"ship_id\": \"30221\", \"ship_name\": \"Noshiro\", \"skin_code\": \"nengdai_2\", \"skin_id\": \"302211\", \"skin_name\": \"Uncharted Festival Grounds?\"}",
+    "folder": "noshiro_uncharted_festival_grounds"
+  },
+  "nengdai_3": {
+    "name": "Noshiro - Unwinding in the Sunshine",
+    "sig": "{\"bg\": \"1101\", \"display_name\": \"Noshiro - Unwinding in the Sunshine\", \"folder\": \"noshiro_unwinding_in_the_sunshine\", \"raw_skin\": {\"bg\": \"1101\", \"id\": \"302216\", \"names\": {\"CN\": \"阳光·沙滩·假日\", \"EN\": \"Unwinding in the Sunshine\", \"JP\": \"レスト・イン・サンシャイン\"}, \"prefab\": \"nengdai_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"30221\", \"ship_name\": \"Noshiro\", \"skin_code\": \"nengdai_3\", \"skin_id\": \"302216\", \"skin_name\": \"Unwinding in the Sunshine\"}",
+    "folder": "noshiro_unwinding_in_the_sunshine"
+  },
+  "jinjiang_2": {
+    "name": "Oumi - A Failed Escape?",
+    "sig": "{\"bg\": \"172\", \"display_name\": \"Oumi - A Failed Escape?\", \"folder\": \"oumi_a_failed_escape\", \"raw_skin\": {\"bg\": \"172\", \"id\": \"305161\", \"names\": {\"CN\": \"逃脱失败……？\", \"EN\": \"A Failed Escape?\", \"JP\": \"脱出失敗…？\"}, \"prefab\": \"jinjiang_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 28}, \"ship_id\": \"30516\", \"ship_name\": \"Oumi\", \"skin_code\": \"jinjiang_2\", \"skin_id\": \"305161\", \"skin_name\": \"A Failed Escape?\"}",
+    "folder": "oumi_a_failed_escape"
+  },
+  "weizhang_3": {
+    "name": "Owari - My Wish is For Love",
+    "sig": "{\"bg\": \"156\", \"display_name\": \"Owari - My Wish is For Love\", \"folder\": \"owari_my_wish_is_for_love\", \"raw_skin\": {\"bg\": \"156\", \"id\": \"305132\", \"names\": {\"CN\": \"愿望为“爱”\", \"EN\": \"My Wish is For Love\", \"JP\": \"我が願いは愛情なり\"}, \"prefab\": \"weizhang_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 8}, \"ship_id\": \"30513\", \"ship_name\": \"Owari\", \"skin_code\": \"weizhang_3\", \"skin_id\": \"305132\", \"skin_name\": \"My Wish is For Love\"}",
+    "folder": "owari_my_wish_is_for_love"
+  },
+  "banerwei_3": {
+    "name": "Painlevé - Fresh and Fortunate",
+    "sig": "{\"bg\": \"133\", \"display_name\": \"Painlevé - Fresh and Fortunate\", \"folder\": \"painlev_fresh_and_fortunate\", \"raw_skin\": {\"bg\": \"133\", \"id\": \"807022\", \"names\": {\"CN\": \"清凉的甜蜜滋味\", \"EN\": \"Fresh and Fortunate\", \"JP\": \"フレーシュに幸あれ\"}, \"prefab\": \"banerwei_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"80702\", \"ship_name\": \"Painlevé\", \"skin_code\": \"banerwei_3\", \"skin_id\": \"807022\", \"skin_name\": \"Fresh and Fortunate\"}",
+    "folder": "painlev_fresh_and_fortunate"
+  },
+  "zhenzhuhao_2": {
+    "name": "Pearl - Fallen Angel in the Dark Castle",
+    "sig": "{\"bg\": \"156\", \"display_name\": \"Pearl - Fallen Angel in the Dark Castle\", \"folder\": \"pearl_fallen_angel_in_the_dark_castle\", \"raw_skin\": {\"bg\": \"156\", \"id\": \"9600141\", \"names\": {\"CN\": \"魔堡中的堕天使\", \"EN\": \"Fallen Angel in the Dark Castle\", \"JP\": \"魔城の堕天使\"}, \"prefab\": \"zhenzhuhao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 24}, \"ship_id\": \"960014\", \"ship_name\": \"Pearl\", \"skin_code\": \"zhenzhuhao_2\", \"skin_id\": \"9600141\", \"skin_name\": \"Fallen Angel in the Dark Castle\"}",
+    "folder": "pearl_fallen_angel_in_the_dark_castle"
+  },
+  "yingxianzuo_3": {
+    "name": "Perseus - Spring's Lackadaisical Leisure",
+    "sig": "{\"bg\": \"175\", \"display_name\": \"Perseus - Spring's Lackadaisical Leisure\", \"folder\": \"perseus_spring_s_lackadaisical_leisure\", \"raw_skin\": {\"bg\": \"175\", \"id\": \"206062\", \"names\": {\"CN\": \"慵懒的春光\", \"EN\": \"Spring's Lackadaisical Leisure\", \"JP\": \"春光のリラクゼーション\"}, \"prefab\": \"yingxianzuo_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"20606\", \"ship_name\": \"Perseus\", \"skin_code\": \"yingxianzuo_3\", \"skin_id\": \"206062\", \"skin_name\": \"Spring's Lackadaisical Leisure\"}",
+    "folder": "perseus_spring_s_lackadaisical_leisure"
+  },
+  "shitelasai_2": {
+    "name": "Peter Strasser - Chronos's Kalendae",
+    "sig": "{\"bg\": \"143\", \"display_name\": \"Peter Strasser - Chronos's Kalendae\", \"folder\": \"peter_strasser_chronos_s_kalendae\", \"raw_skin\": {\"bg\": \"143\", \"id\": \"407031\", \"names\": {\"CN\": \"节庆的Chronos\", \"EN\": \"Chronos's Kalendae\", \"JP\": \"シュヴァルツ・クロノシア\"}, \"prefab\": \"shitelasai_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 2}, \"ship_id\": \"40703\", \"ship_name\": \"Peter Strasser\", \"skin_code\": \"shitelasai_2\", \"skin_id\": \"407031\", \"skin_name\": \"Chronos's Kalendae\"}",
+    "folder": "peter_strasser_chronos_s_kalendae"
+  },
+  "pinghai_6": {
+    "name": "Ping Hai - Delicious Crimson",
+    "sig": "{\"bg\": \"135\", \"display_name\": \"Ping Hai - Delicious Crimson\", \"folder\": \"ping_hai_delicious_crimson\", \"raw_skin\": {\"bg\": \"135\", \"id\": \"502035\", \"names\": {\"CN\": \"甜蜜嫣红\", \"EN\": \"Delicious Crimson\", \"JP\": \"デリシャス・クリムゾン\"}, \"prefab\": \"pinghai_6\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 7}, \"ship_id\": \"50203\", \"ship_name\": \"Ping Hai\", \"skin_code\": \"pinghai_6\", \"skin_id\": \"502035\", \"skin_name\": \"Delicious Crimson\"}",
+    "folder": "ping_hai_delicious_crimson"
+  },
+  "pinghai_4": {
+    "name": "Ping Hai - Dragon Sisters! -P",
+    "sig": "{\"bg\": \"120\", \"display_name\": \"Ping Hai - Dragon Sisters! -P\", \"folder\": \"ping_hai_dragon_sisters_p\", \"raw_skin\": {\"bg\": \"120\", \"id\": \"502033\", \"names\": {\"CN\": \"东煌姐妹！·P\", \"EN\": \"Dragon Sisters! -P\", \"JP\": \"東煌シスターズ！・P\"}, \"prefab\": \"pinghai_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 11}, \"ship_id\": \"50203\", \"ship_name\": \"Ping Hai\", \"skin_code\": \"pinghai_4\", \"skin_id\": \"502033\", \"skin_name\": \"Dragon Sisters! -P\"}",
+    "folder": "ping_hai_dragon_sisters_p"
+  },
+  "pizibao_2": {
+    "name": "Pittsburgh - The Bartender's Gambit",
+    "sig": "{\"bg\": \"176\", \"display_name\": \"Pittsburgh - The Bartender's Gambit\", \"folder\": \"pittsburgh_the_bartender_s_gambit\", \"raw_skin\": {\"bg\": \"176\", \"id\": \"103281\", \"names\": {\"CN\": \"斟酒女郎的赌局\", \"EN\": \"The Bartender's Gambit\", \"JP\": \"ガールズ・カウンター\"}, \"prefab\": \"pizibao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 25}, \"ship_id\": \"10328\", \"ship_name\": \"Pittsburgh\", \"skin_code\": \"pizibao_2\", \"skin_id\": \"103281\", \"skin_name\": \"The Bartender's Gambit\"}",
+    "folder": "pittsburgh_the_bartender_s_gambit"
+  },
+  "pulimaosi_3": {
+    "name": "Plymouth - An Angelic Physical",
+    "sig": "{\"bg\": \"308\", \"display_name\": \"Plymouth - An Angelic Physical\", \"folder\": \"plymouth_an_angelic_physical\", \"raw_skin\": {\"bg\": \"308\", \"id\": \"299052\", \"names\": {\"CN\": \"纯白天使的全身检查\", \"EN\": \"An Angelic Physical\", \"JP\": \"白衣天使の全身検診\"}, \"prefab\": \"pulimaosi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 15}, \"ship_id\": \"29905\", \"ship_name\": \"Plymouth\", \"skin_code\": \"pulimaosi_3\", \"skin_id\": \"299052\", \"skin_name\": \"An Angelic Physical\"}",
+    "folder": "plymouth_an_angelic_physical"
+  },
+  "bola_2": {
+    "name": "Pola - Seaside Coincidence",
+    "sig": "{\"bg\": \"117\", \"display_name\": \"Pola - Seaside Coincidence\", \"folder\": \"pola_seaside_coincidence\", \"raw_skin\": {\"bg\": \"117\", \"id\": \"603031\", \"names\": {\"CN\": \"水边的事故？\", \"EN\": \"Seaside Coincidence\", \"JP\": \"水辺のハプニング？\"}, \"prefab\": \"bola_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"60303\", \"ship_name\": \"Pola\", \"skin_code\": \"bola_2\", \"skin_id\": \"603031\", \"skin_name\": \"Seaside Coincidence\"}",
+    "folder": "pola_seaside_coincidence"
+  },
+  "adaerbote_2": {
+    "name": "Prinz Adalbert - After-Hours Service",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Prinz Adalbert - After-Hours Service\", \"folder\": \"prinz_adalbert_after_hours_service\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"403101\", \"names\": {\"CN\": \"闭店后的特别时光\", \"EN\": \"After-Hours Service\", \"JP\": \"閉店後の特別サービス\"}, \"prefab\": \"adaerbote_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"40310\", \"ship_name\": \"Prinz Adalbert\", \"skin_code\": \"adaerbote_2\", \"skin_id\": \"403101\", \"skin_name\": \"After-Hours Service\"}",
+    "folder": "prinz_adalbert_after_hours_service"
+  },
+  "adaerbote_3": {
+    "name": "Prinz Adalbert - Bathroom Slip-Up",
+    "sig": "{\"bg\": \"109\", \"display_name\": \"Prinz Adalbert - Bathroom Slip-Up\", \"folder\": \"prinz_adalbert_bathroom_slip_up\", \"raw_skin\": {\"bg\": \"109\", \"id\": \"403102\", \"names\": {\"CN\": \"浴室中的小小意外\", \"EN\": \"Bathroom Slip-Up\", \"JP\": \"バスルーム・アクシデント\"}, \"prefab\": \"adaerbote_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 20}, \"ship_id\": \"40310\", \"ship_name\": \"Prinz Adalbert\", \"skin_code\": \"adaerbote_3\", \"skin_id\": \"403102\", \"skin_name\": \"Bathroom Slip-Up\"}",
+    "folder": "prinz_adalbert_bathroom_slip_up"
+  },
+  "ougen_8": {
+    "name": "Prinz Eugen - Between Tipsiness and a Wager",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Prinz Eugen - Between Tipsiness and a Wager\", \"folder\": \"prinz_eugen_between_tipsiness_and_a_wager\", \"raw_skin\": {\"bg\": \"145\", \"id\": \"403037\", \"names\": {\"CN\": \"微醺与试探的距离\", \"EN\": \"Between Tipsiness and a Wager\", \"JP\": \"ほろ酔いと駆け引きの間合い\"}, \"prefab\": \"ougen_8\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 16}, \"ship_id\": \"40303\", \"ship_name\": \"Prinz Eugen\", \"skin_code\": \"ougen_8\", \"skin_id\": \"403037\", \"skin_name\": \"Between Tipsiness and a Wager\"}",
+    "folder": "prinz_eugen_between_tipsiness_and_a_wager"
+  },
+  "ougen_5": {
+    "name": "Prinz Eugen - Final Lap",
+    "sig": "{\"bg\": \"132\", \"display_name\": \"Prinz Eugen - Final Lap\", \"folder\": \"prinz_eugen_final_lap\", \"raw_skin\": {\"bg\": \"132\", \"id\": \"403034\", \"names\": {\"CN\": \"Final Lap\", \"EN\": \"Final Lap\", \"JP\": \"ファイナル・ラップ\"}, \"prefab\": \"ougen_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 14}, \"ship_id\": \"40303\", \"ship_name\": \"Prinz Eugen\", \"skin_code\": \"ougen_5\", \"skin_id\": \"403034\", \"skin_name\": \"Final Lap\"}",
+    "folder": "prinz_eugen_final_lap"
+  },
+  "ougen_6": {
+    "name": "Prinz Eugen - Kindred Evening Spirits",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Prinz Eugen - Kindred Evening Spirits\", \"folder\": \"prinz_eugen_kindred_evening_spirits\", \"raw_skin\": {\"bg\": \"1102\", \"hx\": true, \"id\": \"403035\", \"names\": {\"CN\": \"沉醉于夜\", \"EN\": \"Kindred Evening Spirits\", \"JP\": \"この夜に酔いしれ\"}, \"prefab\": \"ougen_6\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"40303\", \"ship_name\": \"Prinz Eugen\", \"skin_code\": \"ougen_6\", \"skin_id\": \"403035\", \"skin_name\": \"Kindred Evening Spirits\"}",
+    "folder": "prinz_eugen_kindred_evening_spirits"
+  },
+  "haiyinlixi_2": {
+    "name": "Prinz Heinrich - Rabbit on Watch",
+    "sig": "{\"bg\": \"164\", \"display_name\": \"Prinz Heinrich - Rabbit on Watch\", \"folder\": \"prinz_heinrich_rabbit_on_watch\", \"raw_skin\": {\"bg\": \"164\", \"id\": \"403092\", \"names\": {\"CN\": \"泳池边的救生兔(?)\", \"EN\": \"Rabbit on Watch\", \"JP\": \"セーフティラビッツ\"}, \"prefab\": \"haiyinlixi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"40309\", \"ship_name\": \"Prinz Heinrich\", \"skin_code\": \"haiyinlixi_2\", \"skin_id\": \"403092\", \"skin_name\": \"Rabbit on Watch\"}",
+    "folder": "prinz_heinrich_rabbit_on_watch"
+  },
+  "lupuleixite_2": {
+    "name": "Prinz Rupprecht - The Gate Dragon's Advent",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Prinz Rupprecht - The Gate Dragon's Advent\", \"folder\": \"prinz_rupprecht_the_gate_dragon_s_advent\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"499071\", \"names\": {\"CN\": \"腾龙戏春？\", \"EN\": \"The Gate Dragon's Advent\", \"JP\": \"ドラゴンの龍門上り？\"}, \"prefab\": \"lupuleixite_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"49907\", \"ship_name\": \"Prinz Rupprecht\", \"skin_code\": \"lupuleixite_2\", \"skin_id\": \"499071\", \"skin_name\": \"The Gate Dragon's Advent\"}",
+    "folder": "prinz_rupprecht_the_gate_dragon_s_advent"
+  },
+  "anninvwang_2": {
+    "name": "Queen Anne's Revenge - Call of the Creeping Embrace",
+    "sig": "{\"bg\": \"525\", \"display_name\": \"Queen Anne's Revenge - Call of the Creeping Embrace\", \"folder\": \"queen_anne_s_revenge_call_of_the_creeping_embrace\", \"raw_skin\": {\"bg\": \"525\", \"id\": \"9600121\", \"names\": {\"CN\": \"隐秘之拥的呼唤\", \"EN\": \"Call of the Creeping Embrace\", \"JP\": \"這い寄る抱擁の呼び声\"}, \"prefab\": \"anninvwang_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 24}, \"ship_id\": \"960012\", \"ship_name\": \"Queen Anne's Revenge\", \"skin_code\": \"anninvwang_2\", \"skin_id\": \"9600121\", \"skin_name\": \"Call of the Creeping Embrace\"}",
+    "folder": "queen_anne_s_revenge_call_of_the_creeping_embrace"
+  },
+  "yilishabai_6": {
+    "name": "Queen Elizabeth - Yes, Your Maidness!",
+    "sig": "{\"bg\": \"150\", \"display_name\": \"Queen Elizabeth - Yes, Your Maidness!\", \"folder\": \"queen_elizabeth_yes_your_maidness\", \"raw_skin\": {\"bg\": \"150\", \"id\": \"205015\", \"names\": {\"CN\": \"Maid·My·Highness\", \"EN\": \"Yes, Your Maidness!\", \"JP\": \"メイド・マイ・ハイネス\"}, \"prefab\": \"yilishabai_6\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"20501\", \"ship_name\": \"Queen Elizabeth\", \"skin_code\": \"yilishabai_6\", \"skin_id\": \"205015\", \"skin_name\": \"Yes, Your Maidness!\"}",
+    "folder": "queen_elizabeth_yes_your_maidness"
+  },
+  "lafeier_2": {
+    "name": "Raffaello - Protector of Love and Beauty",
+    "sig": "{\"bg\": \"303\", \"display_name\": \"Raffaello - Protector of Love and Beauty\", \"folder\": \"raffaello_protector_of_love_and_beauty\", \"raw_skin\": {\"bg\": \"303\", \"id\": \"605081\", \"names\": {\"CN\": \"爱与美的秘密珍藏\", \"EN\": \"Protector of Love and Beauty\", \"JP\": \"愛と美のベスト・シークレット\"}, \"prefab\": \"lafeier_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 27}, \"ship_id\": \"60508\", \"ship_name\": \"Raffaello\", \"skin_code\": \"lafeier_2\", \"skin_id\": \"605081\", \"skin_name\": \"Protector of Love and Beauty\"}",
+    "folder": "raffaello_protector_of_love_and_beauty"
+  },
+  "leigensibao_2": {
+    "name": "Regensburg - Dark Dragon, Brilliant Beach",
+    "sig": "{\"bg\": \"168\", \"display_name\": \"Regensburg - Dark Dragon, Brilliant Beach\", \"folder\": \"regensburg_dark_dragon_brilliant_beach\", \"raw_skin\": {\"bg\": \"168\", \"id\": \"402101\", \"names\": {\"CN\": \"暗之龙，光之岸\", \"EN\": \"Dark Dragon, Brilliant Beach\", \"JP\": \"闇龍と光の海岸\"}, \"prefab\": \"leigensibao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"40210\", \"ship_name\": \"Regensburg\", \"skin_code\": \"leigensibao_2\", \"skin_id\": \"402101\", \"skin_name\": \"Dark Dragon, Brilliant Beach\"}",
+    "folder": "regensburg_dark_dragon_brilliant_beach"
+  },
+  "linuo_3": {
+    "name": "Reno - Reno Bunnino",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Reno - Reno Bunnino\", \"folder\": \"reno_reno_bunnino\", \"raw_skin\": {\"bg\": \"145\", \"hx\": true, \"id\": \"102263\", \"names\": {\"CN\": \"bunny·reno！\", \"EN\": \"Reno Bunnino\", \"JP\": \"バニーリノ！\"}, \"prefab\": \"linuo_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"10226\", \"ship_name\": \"Reno\", \"skin_code\": \"linuo_3\", \"skin_id\": \"102263\", \"skin_name\": \"Reno Bunnino\"}",
+    "folder": "reno_reno_bunnino"
+  },
+  "lisailiu_3": {
+    "name": "Richelieu - Evergreen Prophecy",
+    "sig": "{\"bg\": \"126\", \"display_name\": \"Richelieu - Evergreen Prophecy\", \"folder\": \"richelieu_evergreen_prophecy\", \"raw_skin\": {\"bg\": \"126\", \"id\": \"805012\", \"names\": {\"CN\": \"常緑Rêve prophétique\", \"EN\": \"Evergreen Prophecy\", \"JP\": \"常緑Rêve prophétique\"}, \"prefab\": \"lisailiu_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 2}, \"ship_id\": \"80501\", \"ship_name\": \"Richelieu\", \"skin_code\": \"lisailiu_3\", \"skin_id\": \"805012\", \"skin_name\": \"Evergreen Prophecy\"}",
+    "folder": "richelieu_evergreen_prophecy"
+  },
+  "lisailiu_2": {
+    "name": "Richelieu - Fleuron of the Waves",
+    "sig": "{\"bg\": \"133\", \"display_name\": \"Richelieu - Fleuron of the Waves\", \"folder\": \"richelieu_fleuron_of_the_waves\", \"raw_skin\": {\"bg\": \"133\", \"id\": \"805011\", \"names\": {\"CN\": \"潮风的Fleuron\", \"EN\": \"Fleuron of the Waves\", \"JP\": \"潮風のフルーロン\"}, \"prefab\": \"lisailiu_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"80501\", \"ship_name\": \"Richelieu\", \"skin_code\": \"lisailiu_2\", \"skin_id\": \"805011\", \"skin_name\": \"Fleuron of the Waves\"}",
+    "folder": "richelieu_fleuron_of_the_waves"
+  },
+  "luoma_2": {
+    "name": "Roma - White Heron of Darkest Night",
+    "sig": "{\"bg\": \"159\", \"display_name\": \"Roma - White Heron of Darkest Night\", \"folder\": \"roma_white_heron_of_darkest_night\", \"raw_skin\": {\"bg\": \"159\", \"id\": \"605031\", \"names\": {\"CN\": \"午夜的白天鹅\", \"EN\": \"White Heron of Darkest Night\", \"JP\": \"真夜中の白鳥\"}, \"prefab\": \"luoma_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 21}, \"ship_id\": \"60503\", \"ship_name\": \"Roma\", \"skin_code\": \"luoma_2\", \"skin_id\": \"605031\", \"skin_name\": \"White Heron of Darkest Night\"}",
+    "folder": "roma_white_heron_of_darkest_night"
+  },
+  "luoen_4": {
+    "name": "Roon - Viridescent Lullaby",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Roon - Viridescent Lullaby\", \"folder\": \"roon_viridescent_lullaby\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"499012\", \"names\": {\"CN\": \"苍翠的安眠曲\", \"EN\": \"Viridescent Lullaby\", \"JP\": \"緑と蒼の安らぎ\"}, \"prefab\": \"luoen_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"49901\", \"ship_name\": \"Roon\", \"skin_code\": \"luoen_4\", \"skin_id\": \"499012\", \"skin_name\": \"Viridescent Lullaby\"}",
+    "folder": "roon_viridescent_lullaby"
+  },
+  "longfeng_2": {
+    "name": "Ryuuhou - Firebird's New Year Dance",
+    "sig": "{\"bg\": \"126\", \"display_name\": \"Ryuuhou - Firebird's New Year Dance\", \"folder\": \"ryuuhou_firebird_s_new_year_dance\", \"raw_skin\": {\"bg\": \"126\", \"hx\": true, \"id\": \"306071\", \"names\": {\"CN\": \"凤舞新年\", \"EN\": \"Firebird's New Year Dance\", \"JP\": \"鳳舞う正月\"}, \"prefab\": \"longfeng_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 2}, \"ship_id\": \"30607\", \"ship_name\": \"Ryuuhou\", \"skin_code\": \"longfeng_2\", \"skin_id\": \"306071\", \"skin_name\": \"Firebird's New Year Dance\"}",
+    "folder": "ryuuhou_firebird_s_new_year_dance"
+  },
+  "luyijiushi_4": {
+    "name": "Saint Louis - Holiness to Haziness",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Saint Louis - Holiness to Haziness\", \"folder\": \"saint_louis_holiness_to_haziness\", \"raw_skin\": {\"bg\": \"145\", \"id\": \"899013\", \"names\": {\"CN\": \"微醺的静谧时光\", \"EN\": \"Holiness to Haziness\", \"JP\": \"聖謐の時間に微酔を\"}, \"prefab\": \"luyijiushi_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"89901\", \"ship_name\": \"Saint Louis\", \"skin_code\": \"luyijiushi_4\", \"skin_id\": \"899013\", \"skin_name\": \"Holiness to Haziness\"}",
+    "folder": "saint_louis_holiness_to_haziness"
+  },
+  "luyijiushi_2": {
+    "name": "Saint Louis - Holy Knight's Resplendence",
+    "sig": "{\"bg\": \"135\", \"display_name\": \"Saint Louis - Holy Knight's Resplendence\", \"folder\": \"saint_louis_holy_knight_s_resplendence\", \"raw_skin\": {\"bg\": \"135\", \"id\": \"899011\", \"names\": {\"CN\": \"华服的圣骑士\", \"EN\": \"Holy Knight's Resplendence\", \"JP\": \"華麗なる聖騎士\"}, \"prefab\": \"luyijiushi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 7}, \"ship_id\": \"89901\", \"ship_name\": \"Saint Louis\", \"skin_code\": \"luyijiushi_2\", \"skin_id\": \"899011\", \"skin_name\": \"Holy Knight's Resplendence\"}",
+    "folder": "saint_louis_holy_knight_s_resplendence"
+  },
+  "jiuyun_2": {
+    "name": "Sakawa - The Colors of Love",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Sakawa - The Colors of Love\", \"folder\": \"sakawa_the_colors_of_love\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"302231\", \"names\": {\"CN\": \"团子的诱惑\", \"EN\": \"The Colors of Love\", \"JP\": \"恋愛一色華乙女\"}, \"prefab\": \"jiuyun_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"30223\", \"ship_name\": \"Sakawa\", \"skin_code\": \"jiuyun_2\", \"skin_id\": \"302231\", \"skin_name\": \"The Colors of Love\"}",
+    "folder": "sakawa_the_colors_of_love"
+  },
+  "sailimiye_2": {
+    "name": "Selimiye - Seer in a Bind",
+    "sig": "{\"bg\": \"525\", \"display_name\": \"Selimiye - Seer in a Bind\", \"folder\": \"selimiye_seer_in_a_bind\", \"raw_skin\": {\"bg\": \"525\", \"id\": \"9600191\", \"names\": {\"CN\": \"自投罗网的预言家？\", \"EN\": \"Seer in a Bind\", \"JP\": \"予見者は網にずぼーんと\"}, \"prefab\": \"sailimiye_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 24}, \"ship_id\": \"960019\", \"ship_name\": \"Selimiye\", \"skin_code\": \"sailimiye_2\", \"skin_id\": \"9600191\", \"skin_name\": \"Seer in a Bind\"}",
+    "folder": "selimiye_seer_in_a_bind"
+  },
+  "daofeng_5": {
+    "name": "Shimakaze - The White Rabbit of Wonderland",
+    "sig": "{\"bg\": \"158\", \"display_name\": \"Shimakaze - The White Rabbit of Wonderland\", \"folder\": \"shimakaze_the_white_rabbit_of_wonderland\", \"raw_skin\": {\"bg\": \"158\", \"hx\": true, \"id\": \"301292\", \"names\": {\"CN\": \"不思议国度的白兔\", \"EN\": \"The White Rabbit of Wonderland\", \"JP\": \"不思議の国のホワイトラビット\"}, \"prefab\": \"daofeng_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 19}, \"ship_id\": \"30129\", \"ship_name\": \"Shimakaze\", \"skin_code\": \"daofeng_5\", \"skin_id\": \"301292\", \"skin_name\": \"The White Rabbit of Wonderland\"}",
+    "folder": "shimakaze_the_white_rabbit_of_wonderland"
+  },
+  "daofeng_4": {
+    "name": "Shimakaze - World's Speediest Bunny Waitress",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Shimakaze - World's Speediest Bunny Waitress\", \"folder\": \"shimakaze_world_s_speediest_bunny_waitress\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"301291\", \"names\": {\"CN\": \"最速兔兔的邀请函(?)\", \"EN\": \"World's Speediest Bunny Waitress\", \"JP\": \"最速バニーの招待？状\"}, \"prefab\": \"daofeng_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"30129\", \"ship_name\": \"Shimakaze\", \"skin_code\": \"daofeng_4\", \"skin_id\": \"301291\", \"skin_name\": \"World's Speediest Bunny Waitress\"}",
+    "folder": "shimakaze_world_s_speediest_bunny_waitress"
+  },
+  "siwanshi_3": {
+    "name": "Shimanto - The Relaxing Dragon God",
+    "sig": "{\"bg\": \"4_0\", \"display_name\": \"Shimanto - The Relaxing Dragon God\", \"folder\": \"shimanto_the_relaxing_dragon_god\", \"raw_skin\": {\"bg\": \"4_0\", \"changeSkin\": {\"asmr\": false, \"delayIn\": null, \"finishDelay\": 0.5, \"group\": \"39906\", \"hideShop\": false, \"index\": 1, \"kind\": \"change\", \"next\": \"399063\", \"partner\": {\"key\": \"399063\", \"viewer\": \"spine\"}, \"state\": 4, \"transition\": null}, \"id\": \"399062\", \"names\": {\"CN\": \"优哉游哉的龙神大人\", \"EN\": \"The Relaxing Dragon God\", \"JP\": \"のんびり龍神さま\"}, \"prefab\": \"siwanshi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"change\"], \"theme\": 6}, \"ship_id\": \"39906\", \"ship_name\": \"Shimanto\", \"skin_code\": \"siwanshi_3\", \"skin_id\": \"399062\", \"skin_name\": \"The Relaxing Dragon God\"}",
+    "folder": "shimanto_the_relaxing_dragon_god"
+  },
+  "xinnong_4": {
+    "name": "Shinano - Dreamy White Sands",
+    "sig": "{\"bg\": \"133\", \"display_name\": \"Shinano - Dreamy White Sands\", \"folder\": \"shinano_dreamy_white_sands\", \"raw_skin\": {\"bg\": \"133\", \"id\": \"307083\", \"names\": {\"CN\": \"白沙幽梦\", \"EN\": \"Dreamy White Sands\", \"JP\": \"雅夢の白浜\"}, \"prefab\": \"xinnong_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"30708\", \"ship_name\": \"Shinano\", \"skin_code\": \"xinnong_4\", \"skin_id\": \"307083\", \"skin_name\": \"Dreamy White Sands\"}",
+    "folder": "shinano_dreamy_white_sands"
+  },
+  "xinnong_6": {
+    "name": "Shinano - Embrace Upon A Melted Dream",
+    "sig": "{\"bg\": \"5\", \"display_name\": \"Shinano - Embrace Upon A Melted Dream\", \"folder\": \"shinano_embrace_upon_a_melted_dream\", \"raw_skin\": {\"bg\": \"5\", \"id\": \"307085\", \"names\": {\"CN\": \"相融一梦\", \"EN\": \"Embrace Upon A Melted Dream\", \"JP\": \"溶け合う夢に相擁す\"}, \"prefab\": \"xinnong_6\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\"], \"theme\": 3}, \"ship_id\": \"30708\", \"ship_name\": \"Shinano\", \"skin_code\": \"xinnong_6\", \"skin_id\": \"307085\", \"skin_name\": \"Embrace Upon A Melted Dream\"}",
+    "folder": "shinano_embrace_upon_a_melted_dream"
+  },
+  "xinnong_3": {
+    "name": "Shinano - Moonlit Chrome",
+    "sig": "{\"bg\": \"132\", \"display_name\": \"Shinano - Moonlit Chrome\", \"folder\": \"shinano_moonlit_chrome\", \"raw_skin\": {\"bg\": \"132\", \"hx\": true, \"id\": \"307082\", \"names\": {\"CN\": \"轰鸣的银轮\", \"EN\": \"Moonlit Chrome\", \"JP\": \"寝待の銀輿\"}, \"prefab\": \"xinnong_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 14}, \"ship_id\": \"30708\", \"ship_name\": \"Shinano\", \"skin_code\": \"xinnong_3\", \"skin_id\": \"307082\", \"skin_name\": \"Moonlit Chrome\"}",
+    "folder": "shinano_moonlit_chrome"
+  },
+  "xinnong_5": {
+    "name": "Shinano - Visions of Fantasy",
+    "sig": "{\"bg\": \"608\", \"display_name\": \"Shinano - Visions of Fantasy\", \"folder\": \"shinano_visions_of_fantasy\", \"raw_skin\": {\"bg\": \"608\", \"id\": \"307084\", \"names\": {\"CN\": \"幻梦奇术\", \"EN\": \"Visions of Fantasy\", \"JP\": \"幻夢の絡繰\"}, \"prefab\": \"xinnong_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"30708\", \"ship_name\": \"Shinano\", \"skin_code\": \"xinnong_5\", \"skin_id\": \"307084\", \"skin_name\": \"Visions of Fantasy\"}",
+    "folder": "shinano_visions_of_fantasy"
+  },
+  "xianghe_2": {
+    "name": "Shoukaku - The Crane that Dances With the Wind",
+    "sig": "{\"bg\": \"107\", \"display_name\": \"Shoukaku - The Crane that Dances With the Wind\", \"folder\": \"shoukaku_the_crane_that_dances_with_the_wind\", \"raw_skin\": {\"bg\": \"107\", \"id\": \"307051\", \"names\": {\"CN\": \"散花舞鹤\", \"EN\": \"The Crane that Dances With the Wind\", \"JP\": \"風と舞う鶴\"}, \"prefab\": \"xianghe_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"30705\", \"ship_name\": \"Shoukaku\", \"skin_code\": \"xianghe_2\", \"skin_id\": \"307051\", \"skin_name\": \"The Crane that Dances With the Wind\"}",
+    "folder": "shoukaku_the_crane_that_dances_with_the_wind"
+  },
+  "tianlangxing_5": {
+    "name": "Sirius - Rabbit of Paradise",
+    "sig": "{\"bg\": \"159\", \"display_name\": \"Sirius - Rabbit of Paradise\", \"folder\": \"sirius_rabbit_of_paradise\", \"raw_skin\": {\"bg\": \"159\", \"id\": \"202204\", \"names\": {\"CN\": \"至高乐园的白兔\", \"EN\": \"Rabbit of Paradise\", \"JP\": \"パラダイス・コニー\"}, \"prefab\": \"tianlangxing_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 26}, \"ship_id\": \"20220\", \"ship_name\": \"Sirius\", \"skin_code\": \"tianlangxing_5\", \"skin_id\": \"202204\", \"skin_name\": \"Rabbit of Paradise\"}",
+    "folder": "sirius_rabbit_of_paradise"
+  },
+  "tianlangxing_3": {
+    "name": "Sirius - Scorching-Hot Seirios",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Sirius - Scorching-Hot Seirios\", \"folder\": \"sirius_scorching_hot_seirios\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"202202\", \"names\": {\"CN\": \"盛夏的Seirios \", \"EN\": \"Scorching-Hot Seirios\", \"JP\": \"盛夏のセイリオス\"}, \"prefab\": \"tianlangxing_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"20220\", \"ship_name\": \"Sirius\", \"skin_code\": \"tianlangxing_3\", \"skin_id\": \"202202\", \"skin_name\": \"Scorching-Hot Seirios\"}",
+    "folder": "sirius_scorching_hot_seirios"
+  },
+  "suweiaitongmeng_2": {
+    "name": "Sovetsky Soyuz - Skyfall Agent",
+    "sig": "{\"bg\": \"154\", \"display_name\": \"Sovetsky Soyuz - Skyfall Agent\", \"folder\": \"sovetsky_soyuz_skyfall_agent\", \"raw_skin\": {\"bg\": \"154\", \"id\": \"705021\", \"names\": {\"CN\": \"天幕危机\", \"EN\": \"Skyfall Agent\", \"JP\": \"フォールスカイ・エージェント\"}, \"prefab\": \"suweiaitongmeng_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 12}, \"ship_id\": \"70502\", \"ship_name\": \"Sovetsky Soyuz\", \"skin_code\": \"suweiaitongmeng_2\", \"skin_id\": \"705021\", \"skin_name\": \"Skyfall Agent\"}",
+    "folder": "sovetsky_soyuz_skyfall_agent"
+  },
+  "suweiaitongmeng_3": {
+    "name": "Sovetsky Soyuz - Stringed Interrogation",
+    "sig": "{\"bg\": \"172\", \"display_name\": \"Sovetsky Soyuz - Stringed Interrogation\", \"folder\": \"sovetsky_soyuz_stringed_interrogation\", \"raw_skin\": {\"bg\": \"172\", \"changeSkin\": {\"asmr\": false, \"delayIn\": 9, \"finishDelay\": 0.5, \"group\": \"70502\", \"hideShop\": false, \"index\": 2, \"kind\": \"change\", \"next\": \"705023\", \"partner\": {\"key\": \"705023\", \"viewer\": \"spine\"}, \"state\": 4, \"transition\": \"changeBlack\"}, \"id\": \"705022\", \"names\": {\"CN\": \"缠丝审讯\", \"EN\": \"Stringed Interrogation\", \"JP\": \"ワイヤード・イントゥロゲイト\"}, \"prefab\": \"suweiaitongmeng_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"change\", \"live2d\", \"bg\"], \"theme\": 28}, \"ship_id\": \"70502\", \"ship_name\": \"Sovetsky Soyuz\", \"skin_code\": \"suweiaitongmeng_3\", \"skin_id\": \"705022\", \"skin_name\": \"Stringed Interrogation\"}",
+    "folder": "sovetsky_soyuz_stringed_interrogation"
+  },
+  "shengluyisi_5": {
+    "name": "St. Louis - An Afternoon on the Lido Deck",
+    "sig": "{\"bg\": \"539\", \"display_name\": \"St. Louis - An Afternoon on the Lido Deck\", \"folder\": \"st_louis_an_afternoon_on_the_lido_deck\", \"raw_skin\": {\"bg\": \"539\", \"id\": \"102134\", \"names\": {\"CN\": \"邮轮上的诱人午后\", \"EN\": \"An Afternoon on the Lido Deck\", \"JP\": \"プールデッキ・アフタヌーン\"}, \"prefab\": \"shengluyisi_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"10213\", \"ship_name\": \"St. Louis\", \"skin_code\": \"shengluyisi_5\", \"skin_id\": \"102134\", \"skin_name\": \"An Afternoon on the Lido Deck\"}",
+    "folder": "st_louis_an_afternoon_on_the_lido_deck"
+  },
+  "shengluyisi_2": {
+    "name": "St. Louis - Blue and White Pottery",
+    "sig": "{\"bg\": \"102\", \"display_name\": \"St. Louis - Blue and White Pottery\", \"folder\": \"st_louis_blue_and_white_pottery\", \"raw_skin\": {\"bg\": \"102\", \"hx\": true, \"id\": \"102131\", \"names\": {\"CN\": \"春之华\", \"EN\": \"Blue and White Pottery\", \"JP\": \"春の華\"}, \"prefab\": \"shengluyisi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"10213\", \"ship_name\": \"St. Louis\", \"skin_code\": \"shengluyisi_2\", \"skin_id\": \"102131\", \"skin_name\": \"Blue and White Pottery\"}",
+    "folder": "st_louis_blue_and_white_pottery"
+  },
+  "shengluyisi_4": {
+    "name": "St. Louis - Luxurious Wheels",
+    "sig": "{\"bg\": \"137\", \"display_name\": \"St. Louis - Luxurious Wheels\", \"folder\": \"st_louis_luxurious_wheels\", \"raw_skin\": {\"bg\": \"137\", \"id\": \"102133\", \"names\": {\"CN\": \"Luxury Handle\", \"EN\": \"Luxurious Wheels\", \"JP\": \"Luxury Handle\"}, \"prefab\": \"shengluyisi_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"10213\", \"ship_name\": \"St. Louis\", \"skin_code\": \"shengluyisi_4\", \"skin_id\": \"102133\", \"skin_name\": \"Luxurious Wheels\"}",
+    "folder": "st_louis_luxurious_wheels"
+  },
+  "shengluyisi_3": {
+    "name": "St. Louis - Spirits in the Snow",
+    "sig": "{\"bg\": \"101\", \"display_name\": \"St. Louis - Spirits in the Snow\", \"folder\": \"st_louis_spirits_in_the_snow\", \"raw_skin\": {\"bg\": \"101\", \"id\": \"102132\", \"names\": {\"CN\": \"雪下之饮\", \"EN\": \"Spirits in the Snow\", \"JP\": \"ティプシースノー\"}, \"prefab\": \"shengluyisi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 2}, \"ship_id\": \"10213\", \"ship_name\": \"St. Louis\", \"skin_code\": \"shengluyisi_3\", \"skin_id\": \"102132\", \"skin_name\": \"Spirits in the Snow\"}",
+    "folder": "st_louis_spirits_in_the_snow"
+  },
+  "sitelasibao_2": {
+    "name": "Strasbourg - Faerie of the Race Circuit",
+    "sig": "{\"bg\": \"186\", \"display_name\": \"Strasbourg - Faerie of the Race Circuit\", \"folder\": \"strasbourg_faerie_of_the_race_circuit\", \"raw_skin\": {\"bg\": \"186\", \"hx\": true, \"id\": \"904021\", \"names\": {\"CN\": \"赛场上的电子妖精\", \"EN\": \"Faerie of the Race Circuit\", \"JP\": \"謡精舞うサーキット\"}, \"prefab\": \"sitelasibao_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 14}, \"ship_id\": \"90402\", \"ship_name\": \"Strasbourg\", \"skin_code\": \"sitelasibao_2\", \"skin_id\": \"904021\", \"skin_name\": \"Faerie of the Race Circuit\"}",
+    "folder": "strasbourg_faerie_of_the_race_circuit"
+  },
+  "xukufu_3": {
+    "name": "Surcouf - Loisirs Balnéaires",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Surcouf - Loisirs Balnéaires\", \"folder\": \"surcouf_loisirs_baln_aires\", \"raw_skin\": {\"bg\": \"106\", \"hx\": true, \"id\": \"808012\", \"names\": {\"CN\": \"Loisirs balnéaires\", \"EN\": \"Loisirs Balnéaires\", \"JP\": \"Loisirs balnéaires\"}, \"prefab\": \"xukufu_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"80801\", \"ship_name\": \"Surcouf\", \"skin_code\": \"xukufu_3\", \"skin_id\": \"808012\", \"skin_name\": \"Loisirs Balnéaires\"}",
+    "folder": "surcouf_loisirs_baln_aires"
+  },
+  "xukufu_2": {
+    "name": "Surcouf - Shopping Time!",
+    "sig": "{\"bg\": \"118\", \"display_name\": \"Surcouf - Shopping Time!\", \"folder\": \"surcouf_shopping_time\", \"raw_skin\": {\"bg\": \"118\", \"id\": \"808011\", \"names\": {\"CN\": \"购物时光！\", \"EN\": \"Shopping Time!\", \"JP\": \"ショッピングデイズ\"}, \"prefab\": \"xukufu_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 9}, \"ship_id\": \"80801\", \"ship_name\": \"Surcouf\", \"skin_code\": \"xukufu_2\", \"skin_id\": \"808011\", \"skin_name\": \"Shopping Time!\"}",
+    "folder": "surcouf_shopping_time"
+  },
+  "junhe_5": {
+    "name": "Suruga - Hundred Flowers' Auspice",
+    "sig": "{\"bg\": \"126\", \"display_name\": \"Suruga - Hundred Flowers' Auspice\", \"folder\": \"suruga_hundred_flowers_auspice\", \"raw_skin\": {\"bg\": \"126\", \"id\": \"305141\", \"names\": {\"CN\": \"百花庆云\", \"EN\": \"Hundred Flowers' Auspice\", \"JP\": \"百花の慶雲\"}, \"prefab\": \"junhe_5\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 2}, \"ship_id\": \"30514\", \"ship_name\": \"Suruga\", \"skin_code\": \"junhe_5\", \"skin_id\": \"305141\", \"skin_name\": \"Hundred Flowers' Auspice\"}",
+    "folder": "suruga_hundred_flowers_auspice"
+  },
+  "junhe_4": {
+    "name": "Suruga - Uneventful Holiday Greetings",
+    "sig": "{\"bg\": \"151\", \"display_name\": \"Suruga - Uneventful Holiday Greetings\", \"folder\": \"suruga_uneventful_holiday_greetings\", \"raw_skin\": {\"bg\": \"151\", \"id\": \"305143\", \"names\": {\"CN\": \"“不情愿”的圣夜祭\", \"EN\": \"Uneventful Holiday Greetings\", \"JP\": \"望まぬ聖夜祭\"}, \"prefab\": \"junhe_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 1}, \"ship_id\": \"30514\", \"ship_name\": \"Suruga\", \"skin_code\": \"junhe_4\", \"skin_id\": \"305143\", \"skin_name\": \"Uneventful Holiday Greetings\"}",
+    "folder": "suruga_uneventful_holiday_greetings"
+  },
+  "taiyuan_2": {
+    "name": "Tai Yuan - The Golden Dragon's Festivities",
+    "sig": "{\"bg\": \"102\", \"display_name\": \"Tai Yuan - The Golden Dragon's Festivities\", \"folder\": \"tai_yuan_the_golden_dragon_s_festivities\", \"raw_skin\": {\"bg\": \"102\", \"id\": \"501041\", \"names\": {\"CN\": \"金蛇闹春\", \"EN\": \"The Golden Dragon's Festivities\", \"JP\": \"春騒ぎの玄亀\"}, \"prefab\": \"taiyuan_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"50104\", \"ship_name\": \"Tai Yuan\", \"skin_code\": \"taiyuan_2\", \"skin_id\": \"501041\", \"skin_name\": \"The Golden Dragon's Festivities\"}",
+    "folder": "tai_yuan_the_golden_dragon_s_festivities"
+  },
+  "dafeng_2": {
+    "name": "Taihou - Forbidden Fruit",
+    "sig": "{\"bg\": \"107\", \"display_name\": \"Taihou - Forbidden Fruit\", \"folder\": \"taihou_forbidden_fruit\", \"raw_skin\": {\"bg\": \"107\", \"hx\": true, \"id\": \"307071\", \"names\": {\"CN\": \"毒苹果\", \"EN\": \"Forbidden Fruit\", \"JP\": \"禁断の宴\"}, \"prefab\": \"dafeng_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"30707\", \"ship_name\": \"Taihou\", \"skin_code\": \"dafeng_2\", \"skin_id\": \"307071\", \"skin_name\": \"Forbidden Fruit\"}",
+    "folder": "taihou_forbidden_fruit"
+  },
+  "dafeng_7": {
+    "name": "Taihou - Fun on the Baize",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Taihou - Fun on the Baize\", \"folder\": \"taihou_fun_on_the_baize\", \"raw_skin\": {\"bg\": \"145\", \"id\": \"307076\", \"names\": {\"CN\": \"绮愿良宵\", \"EN\": \"Fun on the Baize\", \"JP\": \"羅紗遊情\"}, \"prefab\": \"dafeng_7\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"30707\", \"ship_name\": \"Taihou\", \"skin_code\": \"dafeng_7\", \"skin_id\": \"307076\", \"skin_name\": \"Fun on the Baize\"}",
+    "folder": "taihou_fun_on_the_baize"
+  },
+  "dafeng_4": {
+    "name": "Taihou - Phoenix's Spring Song",
+    "sig": "{\"bg\": \"128\", \"display_name\": \"Taihou - Phoenix's Spring Song\", \"folder\": \"taihou_phoenix_s_spring_song\", \"raw_skin\": {\"bg\": \"128\", \"id\": \"307072\", \"names\": {\"CN\": \"凤鸣春晓\", \"EN\": \"Phoenix's Spring Song\", \"JP\": \"春の暁に鳳歌う\"}, \"prefab\": \"dafeng_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"30707\", \"ship_name\": \"Taihou\", \"skin_code\": \"dafeng_4\", \"skin_id\": \"307072\", \"skin_name\": \"Phoenix's Spring Song\"}",
+    "folder": "taihou_phoenix_s_spring_song"
+  },
+  "dafeng_6": {
+    "name": "Taihou - Seaside Daydreams",
+    "sig": "{\"bg\": \"133\", \"display_name\": \"Taihou - Seaside Daydreams\", \"folder\": \"taihou_seaside_daydreams\", \"raw_skin\": {\"bg\": \"133\", \"id\": \"307075\", \"names\": {\"CN\": \"海滨的白日美梦\", \"EN\": \"Seaside Daydreams\", \"JP\": \"白浜のデイドリーム\"}, \"prefab\": \"dafeng_6\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"30707\", \"ship_name\": \"Taihou\", \"skin_code\": \"dafeng_6\", \"skin_id\": \"307075\", \"skin_name\": \"Seaside Daydreams\"}",
+    "folder": "taihou_seaside_daydreams"
+  },
+  "dafeng_3": {
+    "name": "Taihou - Sweet Time After School",
+    "sig": "{\"bg\": \"1101\", \"display_name\": \"Taihou - Sweet Time After School\", \"folder\": \"taihou_sweet_time_after_school\", \"raw_skin\": {\"bg\": \"1101\", \"id\": \"307074\", \"names\": {\"CN\": \"放学后的甜蜜时光\", \"EN\": \"Sweet Time After School\", \"JP\": \"下校後の甘い時間\"}, \"prefab\": \"dafeng_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 4}, \"ship_id\": \"30707\", \"ship_name\": \"Taihou\", \"skin_code\": \"dafeng_3\", \"skin_id\": \"307074\", \"skin_name\": \"Sweet Time After School\"}",
+    "folder": "taihou_sweet_time_after_school"
+  },
+  "gaoxiong_7": {
+    "name": "Takao - Inner Cultivation",
+    "sig": "{\"bg\": \"319\", \"display_name\": \"Takao - Inner Cultivation\", \"folder\": \"takao_inner_cultivation\", \"raw_skin\": {\"bg\": \"319\", \"id\": \"303117\", \"names\": {\"CN\": \"武者的“内在”修养\", \"EN\": \"Inner Cultivation\", \"JP\": \"武人の「心法」素養\"}, \"prefab\": \"gaoxiong_7\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 20}, \"ship_id\": \"30311\", \"ship_name\": \"Takao\", \"skin_code\": \"gaoxiong_7\", \"skin_id\": \"303117\", \"skin_name\": \"Inner Cultivation\"}",
+    "folder": "takao_inner_cultivation"
+  },
+  "tierbici_2": {
+    "name": "Tirpitz - Snow-Melting Summer",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Tirpitz - Snow-Melting Summer\", \"folder\": \"tirpitz_snow_melting_summer\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"405021\", \"names\": {\"CN\": \"冰雪消融的夏日\", \"EN\": \"Snow-Melting Summer\", \"JP\": \"氷溶ける夏\"}, \"prefab\": \"tierbici_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"40502\", \"ship_name\": \"Tirpitz\", \"skin_code\": \"tierbici_2\", \"skin_id\": \"405021\", \"skin_name\": \"Snow-Melting Summer\"}",
+    "folder": "tirpitz_snow_melting_summer"
+  },
+  "telafaerjia_2": {
+    "name": "Trafalgar - Sea Breeze, Moonlit Talks",
+    "sig": "{\"bg\": \"164\", \"display_name\": \"Trafalgar - Sea Breeze, Moonlit Talks\", \"folder\": \"trafalgar_sea_breeze_moonlit_talks\", \"raw_skin\": {\"bg\": \"164\", \"id\": \"201381\", \"names\": {\"CN\": \"海风与夜语\", \"EN\": \"Sea Breeze, Moonlit Talks\", \"JP\": \"高嶺と潮風\"}, \"prefab\": \"telafaerjia_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"20138\", \"ship_name\": \"Trafalgar\", \"skin_code\": \"telafaerjia_2\", \"skin_id\": \"201381\", \"skin_name\": \"Sea Breeze, Moonlit Talks\"}",
+    "folder": "trafalgar_sea_breeze_moonlit_talks"
+  },
+  "u2501_2": {
+    "name": "U-2501 - Treasure Behind the Water Curtain",
+    "sig": "{\"bg\": \"193\", \"display_name\": \"U-2501 - Treasure Behind the Water Curtain\", \"folder\": \"u_2501_treasure_behind_the_water_curtain\", \"raw_skin\": {\"bg\": \"193\", \"id\": \"408151\", \"names\": {\"CN\": \"水幕后的珍宝\", \"EN\": \"Treasure Behind the Water Curtain\", \"JP\": \"ウォーターカーテンのお宝\"}, \"prefab\": \"u2501_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"40815\", \"ship_name\": \"U-2501\", \"skin_code\": \"u2501_2\", \"skin_id\": \"408151\", \"skin_name\": \"Treasure Behind the Water Curtain\"}",
+    "folder": "u_2501_treasure_behind_the_water_curtain"
+  },
+  "wuerlixi_3": {
+    "name": "Ulrich von Hutten - Ignition Matrician",
+    "sig": "{\"bg\": \"132\", \"display_name\": \"Ulrich von Hutten - Ignition Matrician\", \"folder\": \"ulrich_von_hutten_ignition_matrician\", \"raw_skin\": {\"bg\": \"132\", \"id\": \"405032\", \"names\": {\"CN\": \"一骑绝尘\", \"EN\": \"Ignition Matrician\", \"JP\": \"孤高のイグニッションタイム\"}, \"prefab\": \"wuerlixi_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 14}, \"ship_id\": \"40503\", \"ship_name\": \"Ulrich von Hutten\", \"skin_code\": \"wuerlixi_3\", \"skin_id\": \"405032\", \"skin_name\": \"Ignition Matrician\"}",
+    "folder": "ulrich_von_hutten_ignition_matrician"
+  },
+  "wuerlixi_2": {
+    "name": "Ulrich von Hutten - Mayhem Maid",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Ulrich von Hutten - Mayhem Maid\", \"folder\": \"ulrich_von_hutten_mayhem_maid\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"405031\", \"names\": {\"CN\": \"Mädchen Trümmer\", \"EN\": \"Mayhem Maid\", \"JP\": \"メドヘン・トリュンマー\"}, \"prefab\": \"wuerlixi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"40503\", \"ship_name\": \"Ulrich von Hutten\", \"skin_code\": \"wuerlixi_2\", \"skin_id\": \"405031\", \"skin_name\": \"Mayhem Maid\"}",
+    "folder": "ulrich_von_hutten_mayhem_maid"
+  },
+  "dujiaoshou_6": {
+    "name": "Unicorn - Angelic Night",
+    "sig": "{\"bg\": \"120\", \"display_name\": \"Unicorn - Angelic Night\", \"folder\": \"unicorn_angelic_night\", \"raw_skin\": {\"bg\": \"120\", \"id\": \"206035\", \"names\": {\"CN\": \"天使的My Night\", \"EN\": \"Angelic Night\", \"JP\": \"天使のMy Night\"}, \"prefab\": \"dujiaoshou_6\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 11}, \"ship_id\": \"20603\", \"ship_name\": \"Unicorn\", \"skin_code\": \"dujiaoshou_6\", \"skin_id\": \"206035\", \"skin_name\": \"Angelic Night\"}",
+    "folder": "unicorn_angelic_night"
+  },
+  "dujiaoshou_4": {
+    "name": "Unicorn - Long-Awaited Date",
+    "sig": "{\"bg\": \"108\", \"display_name\": \"Unicorn - Long-Awaited Date\", \"folder\": \"unicorn_long_awaited_date\", \"raw_skin\": {\"bg\": \"108\", \"id\": \"206033\", \"names\": {\"CN\": \"憧憬的约会日\", \"EN\": \"Long-Awaited Date\", \"JP\": \"憧れの遊園地？\"}, \"prefab\": \"dujiaoshou_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 9}, \"ship_id\": \"20603\", \"ship_name\": \"Unicorn\", \"skin_code\": \"dujiaoshou_4\", \"skin_id\": \"206033\", \"skin_name\": \"Long-Awaited Date\"}",
+    "folder": "unicorn_long_awaited_date"
+  },
+  "yunxian_3": {
+    "name": "Unzen - Arcane Ninja Knowledge",
+    "sig": "{\"bg\": \"190\", \"display_name\": \"Unzen - Arcane Ninja Knowledge\", \"folder\": \"unzen_arcane_ninja_knowledge\", \"raw_skin\": {\"bg\": \"190\", \"id\": \"303192\", \"names\": {\"CN\": \"万船集怀\", \"EN\": \"Arcane Ninja Knowledge\", \"JP\": \"万船集懐\"}, \"prefab\": \"yunxian_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 28}, \"ship_id\": \"30319\", \"ship_name\": \"Unzen\", \"skin_code\": \"yunxian_3\", \"skin_id\": \"303192\", \"skin_name\": \"Arcane Ninja Knowledge\"}",
+    "folder": "unzen_arcane_ninja_knowledge"
+  },
+  "yunxian_2": {
+    "name": "Unzen - Sojourn Through Clear Seas",
+    "sig": "{\"bg\": \"168\", \"display_name\": \"Unzen - Sojourn Through Clear Seas\", \"folder\": \"unzen_sojourn_through_clear_seas\", \"raw_skin\": {\"bg\": \"168\", \"id\": \"303191\", \"names\": {\"CN\": \"嬉水碧海\", \"EN\": \"Sojourn Through Clear Seas\", \"JP\": \"晴海水遊\"}, \"prefab\": \"yunxian_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"30319\", \"ship_name\": \"Unzen\", \"skin_code\": \"yunxian_2\", \"skin_id\": \"303191\", \"skin_name\": \"Sojourn Through Clear Seas\"}",
+    "folder": "unzen_sojourn_through_clear_seas"
+  },
+  "waerpalaisuo_3": {
+    "name": "Valparaíso - Customer Hogger",
+    "sig": "{\"bg\": \"663\", \"display_name\": \"Valparaíso - Customer Hogger\", \"folder\": \"valpara_so_customer_hogger\", \"raw_skin\": {\"bg\": \"663\", \"id\": \"1299011\", \"names\": {\"CN\": \"独享偏爱\", \"EN\": \"Customer Hogger\", \"JP\": \"ヒイキは独り占め\"}, \"prefab\": \"waerpalaisuo_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d_plus\", \"bg\"], \"theme\": 17}, \"ship_id\": \"129901\", \"ship_name\": \"Valparaíso\", \"skin_code\": \"waerpalaisuo_3\", \"skin_id\": \"1299011\", \"skin_name\": \"Customer Hogger\"}",
+    "folder": "valpara_so_customer_hogger"
+  },
+  "xixuegui_4": {
+    "name": "Vampire - Night Princess's Regalia",
+    "sig": "{\"bg\": \"114\", \"display_name\": \"Vampire - Night Princess's Regalia\", \"folder\": \"vampire_night_princess_s_regalia\", \"raw_skin\": {\"bg\": \"114\", \"id\": \"201233\", \"names\": {\"CN\": \"夜姬的正装?\", \"EN\": \"Night Princess's Regalia\", \"JP\": \"夜姫の正装\"}, \"prefab\": \"xixuegui_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 10}, \"ship_id\": \"20123\", \"ship_name\": \"Vampire\", \"skin_code\": \"xixuegui_4\", \"skin_id\": \"201233\", \"skin_name\": \"Night Princess's Regalia\"}",
+    "folder": "vampire_night_princess_s_regalia"
+  },
+  "qianwei_2": {
+    "name": "Vanguard - Half-Hearted Masquerade",
+    "sig": "{\"bg\": \"150\", \"display_name\": \"Vanguard - Half-Hearted Masquerade\", \"folder\": \"vanguard_half_hearted_masquerade\", \"raw_skin\": {\"bg\": \"150\", \"id\": \"205131\", \"names\": {\"CN\": \"摇摆不定的伪装\", \"EN\": \"Half-Hearted Masquerade\", \"JP\": \"どっちつかずマスカレード\"}, \"prefab\": \"qianwei_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"20513\", \"ship_name\": \"Vanguard\", \"skin_code\": \"qianwei_2\", \"skin_id\": \"205131\", \"skin_name\": \"Half-Hearted Masquerade\"}",
+    "folder": "vanguard_half_hearted_masquerade"
+  },
+  "weineituo_2": {
+    "name": "Vittorio Veneto - The Flower of La Spezia",
+    "sig": "{\"bg\": \"1101\", \"display_name\": \"Vittorio Veneto - The Flower of La Spezia\", \"folder\": \"vittorio_veneto_the_flower_of_la_spezia\", \"raw_skin\": {\"bg\": \"1101\", \"id\": \"605011\", \"names\": {\"CN\": \"拉斯佩齐亚之花\", \"EN\": \"The Flower of La Spezia\", \"JP\": \"ラスペツィアの花\"}, \"prefab\": \"weineituo_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"60501\", \"ship_name\": \"Vittorio Veneto\", \"skin_code\": \"weineituo_2\", \"skin_id\": \"605011\", \"skin_name\": \"The Flower of La Spezia\"}",
+    "folder": "vittorio_veneto_the_flower_of_la_spezia"
+  },
+  "dulianglai_2": {
+    "name": "Watarase - Garments of Everlasting Magic",
+    "sig": "{\"bg\": \"182\", \"display_name\": \"Watarase - Garments of Everlasting Magic\", \"folder\": \"watarase_garments_of_everlasting_magic\", \"raw_skin\": {\"bg\": \"182\", \"id\": \"302251\", \"names\": {\"CN\": \"不会消失的换装魔法\", \"EN\": \"Garments of Everlasting Magic\", \"JP\": \"灰かぶりの奇術衣裳\"}, \"prefab\": \"dulianglai_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 7}, \"ship_id\": \"30225\", \"ship_name\": \"Watarase\", \"skin_code\": \"dulianglai_2\", \"skin_id\": \"302251\", \"skin_name\": \"Garments of Everlasting Magic\"}",
+    "folder": "watarase_garments_of_everlasting_magic"
+  },
+  "weixi_2": {
+    "name": "Weser - Urbane Onyx",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Weser - Urbane Onyx\", \"folder\": \"weser_urbane_onyx\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"406012\", \"names\": {\"CN\": \"黯调铅华\", \"EN\": \"Urbane Onyx\", \"JP\": \"黒曜に輝くブラックダイヤ\"}, \"prefab\": \"weixi_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 7}, \"ship_id\": \"40601\", \"ship_name\": \"Weser\", \"skin_code\": \"weixi_2\", \"skin_id\": \"406012\", \"skin_name\": \"Urbane Onyx\"}",
+    "folder": "weser_urbane_onyx"
+  },
+  "yingrui_3": {
+    "name": "Ying Swei - Frolicking Flowers, Verse I",
+    "sig": "{\"bg\": \"1101\", \"display_name\": \"Ying Swei - Frolicking Flowers, Verse I\", \"folder\": \"ying_swei_frolicking_flowers_verse_i\", \"raw_skin\": {\"bg\": \"1101\", \"id\": \"502042\", \"names\": {\"CN\": \"松戏梅·其上\", \"EN\": \"Frolicking Flowers, Verse I\", \"JP\": \"戯れる松梅・上\"}, \"prefab\": \"yingrui_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"50204\", \"ship_name\": \"Ying Swei\", \"skin_code\": \"yingrui_3\", \"skin_id\": \"502042\", \"skin_name\": \"Frolicking Flowers, Verse I\"}",
+    "folder": "ying_swei_frolicking_flowers_verse_i"
+  },
+  "yuekechengii_3": {
+    "name": "Yorktown II - An Evening's Companionship",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Yorktown II - An Evening's Companionship\", \"folder\": \"yorktown_ii_an_evening_s_companionship\", \"raw_skin\": {\"bg\": \"145\", \"changeSkin\": {\"asmr\": false, \"delayIn\": null, \"finishDelay\": 0.5, \"group\": \"10710\", \"hideShop\": true, \"index\": 2, \"kind\": \"change\", \"next\": \"107103\", \"partner\": {\"key\": \"107103\", \"viewer\": \"spine\"}, \"state\": 4, \"transition\": \"yuekechengII4\"}, \"id\": \"107102\", \"names\": {\"CN\": \"交错的温柔时光\", \"EN\": \"An Evening's Companionship\", \"JP\": \"温もり交わる宵の時\"}, \"prefab\": \"yuekechengii_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"change\", \"live2d\", \"bg\"], \"theme\": 16}, \"ship_id\": \"10710\", \"ship_name\": \"Yorktown II\", \"skin_code\": \"yuekechengii_3\", \"skin_id\": \"107102\", \"skin_name\": \"An Evening's Companionship\"}",
+    "folder": "yorktown_ii_an_evening_s_companionship"
+  },
+  "xuefeng": {
+    "name": "Yukikaze - Default",
+    "sig": "{\"bg\": \"4\", \"display_name\": \"Yukikaze - Default\", \"folder\": \"yukikaze_default\", \"raw_skin\": {\"bg\": \"4\", \"id\": \"301160\", \"names\": {\"CN\": \"{namecode:22}\", \"EN\": \"Yukikaze\", \"JP\": \"雪風\"}, \"prefab\": \"xuefeng\", \"servers\": [\"EN\", \"CN\", \"JP\"]}, \"ship_id\": \"30116\", \"ship_name\": \"Yukikaze\", \"skin_code\": \"xuefeng\", \"skin_id\": \"301160\", \"skin_name\": \"Default\"}",
+    "folder": "yukikaze_default"
+  },
+  "xuefeng_3": {
+    "name": "Yukikaze - Winter's Snowy Wind",
+    "sig": "{\"bg\": \"127\", \"display_name\": \"Yukikaze - Winter's Snowy Wind\", \"folder\": \"yukikaze_winter_s_snowy_wind\", \"raw_skin\": {\"bg\": \"127\", \"id\": \"301162\", \"names\": {\"CN\": \"冬之雪风\", \"EN\": \"Winter's Snowy Wind\", \"JP\": \"冬のユキカゼ\"}, \"prefab\": \"xuefeng_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 3}, \"ship_id\": \"30116\", \"ship_name\": \"Yukikaze\", \"skin_code\": \"xuefeng_3\", \"skin_id\": \"301162\", \"skin_name\": \"Winter's Snowy Wind\"}",
+    "folder": "yukikaze_winter_s_snowy_wind"
+  },
+  "z13_2": {
+    "name": "Z13 - Strategic Date Solution",
+    "sig": "{\"bg\": \"185\", \"display_name\": \"Z13 - Strategic Date Solution\", \"folder\": \"z13_strategic_date_solution\", \"raw_skin\": {\"bg\": \"185\", \"id\": \"401131\", \"names\": {\"CN\": \"战略性约会进行时 \", \"EN\": \"Strategic Date Solution\", \"JP\": \"戦略的デートソリューリョン\"}, \"prefab\": \"z13_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 23}, \"ship_id\": \"40113\", \"ship_name\": \"Z13\", \"skin_code\": \"z13_2\", \"skin_id\": \"401131\", \"skin_name\": \"Strategic Date Solution\"}",
+    "folder": "z13_strategic_date_solution"
+  },
+  "z23": {
+    "name": "Z23 - Default",
+    "sig": "{\"bg\": \"3\", \"display_name\": \"Z23 - Default\", \"folder\": \"z23_default\", \"raw_skin\": {\"bg\": \"3\", \"hx\": true, \"id\": \"401230\", \"names\": {\"CN\": \"{namecode:408}\", \"EN\": \"Z23\", \"JP\": \"Z23\"}, \"prefab\": \"z23\", \"servers\": [\"EN\", \"CN\", \"JP\"]}, \"ship_id\": \"40123\", \"ship_name\": \"Z23\", \"skin_code\": \"z23\", \"skin_id\": \"401230\", \"skin_name\": \"Default\"}",
+    "folder": "z23_default"
+  },
+  "z46_3": {
+    "name": "Z46 - Girls' Relay",
+    "sig": "{\"bg\": \"112\", \"display_name\": \"Z46 - Girls' Relay\", \"folder\": \"z46_girls_relay\", \"raw_skin\": {\"bg\": \"112\", \"id\": \"401462\", \"names\": {\"CN\": \"少女的借物竞赛\", \"EN\": \"Girls' Relay\", \"JP\": \"スカベンジハントレス\"}, \"prefab\": \"z46_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 13}, \"ship_id\": \"40146\", \"ship_name\": \"Z46\", \"skin_code\": \"z46_3\", \"skin_id\": \"401462\", \"skin_name\": \"Girls' Relay\"}",
+    "folder": "z46_girls_relay"
+  },
+  "z46_2": {
+    "name": "Z46 - Her First Summer",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Z46 - Her First Summer\", \"folder\": \"z46_her_first_summer\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"401461\", \"names\": {\"CN\": \"夏之初体验\", \"EN\": \"Her First Summer\", \"JP\": \"ファーストサマー\"}, \"prefab\": \"z46_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"40146\", \"ship_name\": \"Z46\", \"skin_code\": \"z46_2\", \"skin_id\": \"401461\", \"skin_name\": \"Her First Summer\"}",
+    "folder": "z46_her_first_summer"
+  },
+  "z46_4": {
+    "name": "Z46 - Star-Lit★Chocolate",
+    "sig": "{\"bg\": \"120\", \"display_name\": \"Z46 - Star-Lit★Chocolate\", \"folder\": \"z46_star_lit_chocolate\", \"raw_skin\": {\"bg\": \"120\", \"id\": \"401463\", \"names\": {\"CN\": \"未知的闪亮舞台\", \"EN\": \"Star-Lit★Chocolate\", \"JP\": \"Schokolade★Schicksal\"}, \"prefab\": \"z46_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"dtbg\"], \"theme\": 11}, \"ship_id\": \"40146\", \"ship_name\": \"Z46\", \"skin_code\": \"z46_4\", \"skin_id\": \"401463\", \"skin_name\": \"Star-Lit★Chocolate\"}",
+    "folder": "z46_star_lit_chocolate"
+  },
+  "zhala_2": {
+    "name": "Zara - Poolside Coincidence",
+    "sig": "{\"bg\": \"117\", \"display_name\": \"Zara - Poolside Coincidence\", \"folder\": \"zara_poolside_coincidence\", \"raw_skin\": {\"bg\": \"117\", \"id\": \"603021\", \"names\": {\"CN\": \"泳池边的“偶遇”\", \"EN\": \"Poolside Coincidence\", \"JP\": \"水辺の出逢い\"}, \"prefab\": \"zhala_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"60302\", \"ship_name\": \"Zara\", \"skin_code\": \"zhala_2\", \"skin_id\": \"603021\", \"skin_name\": \"Poolside Coincidence\"}",
+    "folder": "zara_poolside_coincidence"
+  },
+  "aijier_3": {
+    "name": "Ägir - Golden Dragon Among Auspicious Clouds",
+    "sig": "{\"bg\": \"157\", \"display_name\": \"Ägir - Golden Dragon Among Auspicious Clouds\", \"folder\": \"gir_golden_dragon_among_auspicious_clouds\", \"raw_skin\": {\"bg\": \"157\", \"hx\": true, \"id\": \"499052\", \"names\": {\"CN\": \"金龙腾祥云\", \"EN\": \"Golden Dragon Among Auspicious Clouds\", \"JP\": \"祥雲に昇る金龍\"}, \"prefab\": \"aijier_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 3}, \"ship_id\": \"49905\", \"ship_name\": \"Ägir\", \"skin_code\": \"aijier_3\", \"skin_id\": \"499052\", \"skin_name\": \"Golden Dragon Among Auspicious Clouds\"}",
+    "folder": "gir_golden_dragon_among_auspicious_clouds"
+  },
+  "aijier_2": {
+    "name": "Ägir - Iron Blood's Dragon Maid",
+    "sig": "{\"bg\": \"1102\", \"display_name\": \"Ägir - Iron Blood's Dragon Maid\", \"folder\": \"gir_iron_blood_s_dragon_maid\", \"raw_skin\": {\"bg\": \"1102\", \"id\": \"499051\", \"names\": {\"CN\": \"港区的龙女仆\", \"EN\": \"Iron Blood's Dragon Maid\", \"JP\": \"鉄血母港のメイドラッへ\"}, \"prefab\": \"aijier_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"49905\", \"ship_name\": \"Ägir\", \"skin_code\": \"aijier_2\", \"skin_id\": \"499051\", \"skin_name\": \"Iron Blood's Dragon Maid\"}",
+    "folder": "gir_iron_blood_s_dragon_maid"
+  },
+  "aijier_4": {
+    "name": "Ägir - One-on-One Leisure Time",
+    "sig": "{\"bg\": \"145\", \"display_name\": \"Ägir - One-on-One Leisure Time\", \"folder\": \"gir_one_on_one_leisure_time\", \"raw_skin\": {\"bg\": \"145\", \"id\": \"499053\", \"names\": {\"CN\": \"私密闲暇时\", \"EN\": \"One-on-One Leisure Time\", \"JP\": \"閑暇の魔に憩いの時間を\"}, \"prefab\": \"aijier_4\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 20}, \"ship_id\": \"49905\", \"ship_name\": \"Ägir\", \"skin_code\": \"aijier_4\", \"skin_id\": \"499053\", \"skin_name\": \"One-on-One Leisure Time\"}",
+    "folder": "gir_one_on_one_leisure_time"
+  },
+  "aimierbeierding_2": {
+    "name": "Émile Bertin - Côte d'Azur",
+    "sig": "{\"bg\": \"106\", \"display_name\": \"Émile Bertin - Côte d'Azur\", \"folder\": \"mile_bertin_c_te_d_azur\", \"raw_skin\": {\"bg\": \"106\", \"id\": \"802011\", \"names\": {\"CN\": \"蓝色海岸\", \"EN\": \"Côte d'Azur\", \"JP\": \"コート・ダジュール\"}, \"prefab\": \"aimierbeierding_2\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 6}, \"ship_id\": \"80201\", \"ship_name\": \"Émile Bertin\", \"skin_code\": \"aimierbeierding_2\", \"skin_id\": \"802011\", \"skin_name\": \"Côte d'Azur\"}",
+    "folder": "mile_bertin_c_te_d_azur"
+  },
+  "aimierbeierding_3": {
+    "name": "Émile Bertin - Maid Fantastique",
+    "sig": "{\"bg\": \"104\", \"display_name\": \"Émile Bertin - Maid Fantastique\", \"folder\": \"mile_bertin_maid_fantastique\", \"raw_skin\": {\"bg\": \"104\", \"hx\": true, \"id\": \"802012\", \"names\": {\"CN\": \"「女仆」浪漫\", \"EN\": \"Maid Fantastique\", \"JP\": \"Fantastiqueメイド\"}, \"prefab\": \"aimierbeierding_3\", \"servers\": [\"EN\", \"CN\", \"JP\"], \"tags\": [\"live2d\", \"bg\"], \"theme\": 17}, \"ship_id\": \"80201\", \"ship_name\": \"Émile Bertin\", \"skin_code\": \"aimierbeierding_3\", \"skin_id\": \"802012\", \"skin_name\": \"Maid Fantastique\"}",
+    "folder": "mile_bertin_maid_fantastique"
+  }
+}

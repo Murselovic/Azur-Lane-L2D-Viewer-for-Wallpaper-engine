@@ -878,7 +878,7 @@ class Viewer {
 			if (!c) return;
 
 			const lookCb = document.getElementById('lookAtPointerCheckbox');
-			const lookEnabled = !lookCb || lookCb.checked;
+			const lookEnabled = !!(lookCb && lookCb.checked);
 			const dt = Math.min(0.05, (this.app.ticker.deltaMS || 16.6) / 1000);
 			const targetX = lookEnabled ? this.focusTarget.x : 0;
 			const targetY = lookEnabled ? this.focusTarget.y : 0;
@@ -953,7 +953,7 @@ this.nagamiController.endWarmup();
 			this.nagamiController.update(this.app.ticker.deltaMS, window.innerHeight);
 
 			const lookCb = document.getElementById('lookAtPointerCheckbox');
-			const lookEnabled = !lookCb || lookCb.checked;
+			const lookEnabled = !!(lookCb && lookCb.checked);
 			const core = model.internalModel && model.internalModel.coreModel;
 			if (lookEnabled && core) {
 				const paraRange = this.currentStates && this.currentStates.paraRange;
@@ -1226,8 +1226,8 @@ this.nagamiController.endWarmup();
             if (!this.app || !this.app.view) return { x: clientX, y: clientY };
             const rect = this.app.view.getBoundingClientRect();
             return {
-                x: (clientX - rect.left) * (this.app.screen.width / Math.max(rect.width, 1)),
-                y: (clientY - rect.top) * (this.app.screen.height / Math.max(rect.height, 1))
+                x: clientX - rect.left,
+                y: clientY - rect.top
             };
         };
 
@@ -1512,4 +1512,48 @@ if (typeof backgroundData !== "undefined" && backgroundData.length > 0) {
 function reloadAnimation() {
     location.reload();
 }
+// Persist PLAYBACK toggle states in localStorage
+(function () {
+    const ids = [
+        'lookAtPointerCheckbox',
+        'idleChatterCheckbox',
+        'modelPositionCheckbox',
+        'backgroundPositionCheckbox',
+        'disableInteractions',
+        'showHitboxesCheckbox',
+        'oathModeCheckbox',
+        'showSubtitlesCheckbox'
+    ];
+    const prefix = 'viewerToggle:';
 
+    function initPlaybackToggles() {
+        ids.forEach(function (id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            try {
+                const saved = localStorage.getItem(prefix + id);
+                if (saved === 'true' || saved === 'false') {
+                    const shouldCheck = saved === 'true';
+                    if (el.checked !== shouldCheck) {
+                        el.checked = shouldCheck;
+                        el.dispatchEvent(new Event('change', { bubbles: true }));
+                    }
+                }
+            } catch (e) {}
+
+            el.addEventListener('change', function () {
+                try {
+                    localStorage.setItem(prefix + id, String(el.checked));
+                } catch (e) {}
+            });
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function () {
+            setTimeout(initPlaybackToggles, 0);
+        });
+    } else {
+        setTimeout(initPlaybackToggles, 0);
+    }
+})();

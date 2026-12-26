@@ -145,9 +145,8 @@ def discover_new_skins():
     mapping = None
     ts = int(time.time())
     for url in [
-        f"{DATA_BASE}/live2d/EN/l2d_mapping.json?v={ts}",
         f"{DATA_BASE}/live2d/JP/l2d_mapping.json?v={ts}",
-        f"{DATA_BASE}/live2d/CN/l2d_mapping.json?v={ts}"
+        f"{DATA_BASE}/live2d/EN/l2d_mapping.json?v={ts}",
     ]:
         try:
             mapping = fetch_json(url)
@@ -162,9 +161,8 @@ def discover_new_skins():
         return {}
     states_map = {}
     for url in [
-        f"{DATA_BASE}/live2d/EN/index.json?v={ts}",
         f"{DATA_BASE}/live2d/JP/index.json?v={ts}",
-        f"{DATA_BASE}/live2d/CN/index.json?v={ts}"
+        f"{DATA_BASE}/live2d/EN/index.json?v={ts}",
     ]:
         try:
             idx_data = fetch_json(url)
@@ -276,9 +274,8 @@ def sync_skin_assets(folder, meta_info):
     model_base_url = None
     local_model3 = os.path.join(skin_dir, f"{folder}.model3.json")
     prefixes = [
-        f"{ASSETS_BASE}/EN/live2d/{skin_code}",
         f"{ASSETS_BASE}/JP/live2d/{skin_code}",
-        f"{ASSETS_BASE}/CN/live2d/{skin_code}",
+        f"{ASSETS_BASE}/EN/live2d/{skin_code}",
         f"{ASSETS_BASE}/live2d/{skin_code}"
     ]
     model_candidates = [skin_code, skin_code.lower()]
@@ -301,9 +298,8 @@ def sync_skin_assets(folder, meta_info):
     local_model3 = os.path.join(skin_dir, f"{folder}.model3.json")
     for cand in model_candidates:
         for prefix in (
-            f"{ASSETS_BASE}/EN/live2d/{cand}",
             f"{ASSETS_BASE}/JP/live2d/{cand}",
-            f"{ASSETS_BASE}/CN/live2d/{cand}",
+            f"{ASSETS_BASE}/EN/live2d/{cand}",
             f"{ASSETS_BASE}/live2d/{cand}",
         ):
             if download_file(f"{prefix}/{cand}.model3.json", local_model3):
@@ -348,16 +344,13 @@ def sync_skin_assets(folder, meta_info):
     states_path = os.path.join(skin_dir, "states.json")
     if not os.path.exists(states_path) or os.path.getsize(states_path) < 200:
         state_urls = [
-            f"{DATA_BASE}/live2d/EN/skins/{skin_code}.json",
             f"{DATA_BASE}/live2d/JP/skins/{skin_code}.json",
-            f"{DATA_BASE}/live2d/CN/skins/{skin_code}.json",
+            f"{DATA_BASE}/live2d/EN/skins/{skin_code}.json",
             f"{DATA_BASE}/live2d/skins/{skin_code}.json",
-            f"{DATA_BASE}/live2d/EN/{skin_code}.json",
-            f"{DATA_BASE}/l2d/EN/{skin_code}.json",
             f"{DATA_BASE}/live2d/JP/{skin_code}.json",
             f"{DATA_BASE}/l2d/JP/{skin_code}.json",
-            f"{DATA_BASE}/live2d/CN/{skin_code}.json",
-            f"{DATA_BASE}/l2d/CN/{skin_code}.json",
+            f"{DATA_BASE}/live2d/EN/{skin_code}.json",
+            f"{DATA_BASE}/l2d/EN/{skin_code}.json",
             f"{DATA_BASE}/live2d/{skin_code}.json",
             f"{DATA_BASE}/l2d/{skin_code}.json",
             f"{DATA_BASE}/{skin_code}.json",
@@ -386,9 +379,8 @@ def sync_skin_assets(folder, meta_info):
     ]))
     found_icon = False
     for icon_prefix in [
-        f"{ASSETS_BASE}/EN/shipyardicon",
         f"{ASSETS_BASE}/JP/shipyardicon",
-        f"{ASSETS_BASE}/CN/shipyardicon",
+        f"{ASSETS_BASE}/EN/shipyardicon",
         f"{ASSETS_BASE}/shipyardicon",
         f"{ASSETS_BASE}/EN/paintingface",
         f"{ASSETS_BASE}/EN/squareicon",
@@ -427,9 +419,8 @@ def sync_skin_assets(folder, meta_info):
         found_bg = False
         for cand in [x for c in bg_candidates for x in (c, chr(115)+chr(116)+chr(97)+chr(114)+chr(95)+chr(108)+chr(101)+chr(118)+chr(101)+chr(108)+chr(95)+chr(98)+chr(103)+chr(95)+str(c))]:
             for bg_prefix in [
-                f"{ASSETS_BASE}/EN/bg",
                 f"{ASSETS_BASE}/JP/bg",
-                f"{ASSETS_BASE}/CN/bg",
+                f"{ASSETS_BASE}/EN/bg",
                 f"{ASSETS_BASE}/bg",
                 f"{ASSETS_BASE}/EN/background",
                 f"{ASSETS_BASE}/background"
@@ -466,9 +457,9 @@ def sync_skin_assets(folder, meta_info):
     voice_json = None
     voice_candidates = []
     if skin_id:
-        voice_candidates.extend([f"{DATA_BASE}/voices/EN/{skin_id}.json", f"{DATA_BASE}/live2d/EN/{skin_id}.json"])
+        voice_candidates.extend([f"{DATA_BASE}/voices/EN/{skin_id}.json", f"{DATA_BASE}/live2d/EN/{skin_id}.json", f"{DATA_BASE}/voices/JP/{skin_id}.json", f"{DATA_BASE}/live2d/JP/{skin_id}.json"])
     if ship_id:
-        voice_candidates.extend([f"{DATA_BASE}/voices/EN/{ship_id}.json", f"{DATA_BASE}/live2d/EN/{ship_id}.json"])
+        voice_candidates.extend([f"{DATA_BASE}/voices/EN/{ship_id}.json", f"{DATA_BASE}/live2d/EN/{ship_id}.json", f"{DATA_BASE}/voices/JP/{ship_id}.json", f"{DATA_BASE}/live2d/JP/{ship_id}.json"])
     voice_candidates.extend([f"{DATA_BASE}/voices/EN/{skin_code}.json"])
 
     for v_url in voice_candidates:
@@ -492,9 +483,8 @@ def sync_skin_assets(folder, meta_info):
                     subtitles[raw_key] = text
 
                 audio_urls = [
-                    f"{ASSETS_BASE}/EN/voicelines/{cue}.ogg",
                     f"{ASSETS_BASE}/JP/voicelines/{cue}.ogg",
-                    f"{ASSETS_BASE}/CN/voicelines/{cue}.ogg",
+                    f"{ASSETS_BASE}/EN/voicelines/{cue}.ogg",
                     f"{ASSETS_BASE}/voicelines/{cue}.ogg",
                     f"{ASSETS_BASE}/EN/voices/{skin_code}/{cue}.ogg",
                     f"{ASSETS_BASE}/EN/voices/{ship_id}/{cue}.ogg",
@@ -622,15 +612,115 @@ def apply_changelog_updates():
     with open(state_file, "w", encoding="utf-8") as f:
         f.write(str(latest_run))
 
+def reset_folder_for_resync(folder):
+    sdir = os.path.join(ASSETS_DIR, folder)
+    if not os.path.isdir(sdir):
+        return False
+    for fn in (".oath_synced_v2", ".no_bg", "states.json", f"{folder}.model3.json", f"{folder}.animator.json"):
+        fp = os.path.join(sdir, fn)
+        if os.path.exists(fp):
+            try:
+                os.remove(fp)
+            except OSError:
+                pass
+    return True
+
+
+def apply_catalog_diff_updates():
+    try:
+        import get_skin as gs
+        catalog = gs.load_catalog() or []
+    except Exception:
+        return
+
+    current_skins = {}
+    for entry in catalog:
+        if not isinstance(entry, dict):
+            continue
+        code = str(entry.get("skin_code") or "").strip().lower()
+        if not code:
+            continue
+        current_skins[code] = {
+            "name": str(entry.get("display_name") or code),
+            "sig": json.dumps(entry, sort_keys=True, ensure_ascii=False),
+            "folder": str(entry.get("folder") or "")
+        }
+
+    cache_path = os.path.join(BASE_DIR, "lib", "nagami-engine", "live2d_index_cache.json")
+    old_skins = {}
+    if os.path.exists(cache_path):
+        try:
+            with open(cache_path, "r", encoding="utf-8") as f:
+                raw_old = json.load(f)
+            old_skins = {str(k).strip().lower(): v for k, v in raw_old.items()}
+        except Exception:
+            old_skins = {}
+
+    if old_skins and current_skins:
+        code_to_folder = {}
+        for folder in os.listdir(ASSETS_DIR):
+            mp = os.path.join(ASSETS_DIR, folder, "meta.json")
+            if os.path.exists(mp):
+                try:
+                    with open(mp, "r", encoding="utf-8") as f:
+                        sc = str(json.load(f).get("skinCode") or "").strip().lower()
+                    if sc:
+                        code_to_folder[sc] = folder
+                except Exception:
+                    pass
+
+        for code, info in current_skins.items():
+            if code in old_skins and old_skins[code].get("sig") != info["sig"]:
+                target_folder = code_to_folder.get(code) or info.get("folder")
+                if target_folder and os.path.isdir(os.path.join(ASSETS_DIR, target_folder)):
+                    if reset_folder_for_resync(target_folder):
+                        print(f"[Catalog Diff] Reset patched skin for update: {info['name']} ({target_folder})")
+
+    if current_skins:
+        try:
+            os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+            with open(cache_path, "w", encoding="utf-8") as f:
+                json.dump(current_skins, f, indent=2, ensure_ascii=False)
+        except Exception:
+            pass
+
+
 if __name__ == "__main__":
-    print("=== Starting Azur Lane Live2D & Oath Updater ===")
+    import sys
+    raw_args = sys.argv[1:]
+    force_mode = "--force" in raw_args
+    no_engine = "--no-engine" in raw_args
+    filter_terms = [a.lower() for a in raw_args if not a.startswith("--")]
+
+    print("=== Starting Azur Lane Live2D, Engine & Oath Updater ===")
+
+    if not no_engine:
+        try:
+            import update_engine
+            update_engine.sync_engine()
+        except Exception as e:
+            print(f"[Engine] Warning during engine sync: {e}")
+
     apply_changelog_updates()
+    apply_catalog_diff_updates()
     discovered = discover_new_skins()
 
     all_folders = [
         d for d in sorted(os.listdir(ASSETS_DIR))
         if os.path.isdir(os.path.join(ASSETS_DIR, d)) and d != "bg"
     ]
+
+    if filter_terms:
+        all_folders = [
+            d for d in all_folders
+            if any(term in d.lower() for term in filter_terms)
+        ]
+        print(f"[Filter] Matched {len(all_folders)} folder(s) for: {', '.join(filter_terms)}")
+
+    if force_mode:
+        print(f"[Force Mode] Resetting {len(all_folders)} skin(s) for full re-sync...")
+        for folder in all_folders:
+            reset_folder_for_resync(folder)
 
     def process_folder(folder):
         meta_path = os.path.join(ASSETS_DIR, folder, "meta.json")

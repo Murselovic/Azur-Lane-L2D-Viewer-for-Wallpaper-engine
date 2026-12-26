@@ -159,12 +159,38 @@ def sync_engine():
     with open(MANIFEST_PATH, "w", encoding="utf-8") as f:
         json.dump(new_manifest, f, indent=2)
 
-    # Identify entry node (54.*.js) from manifest and export as engine-entry.js
-    viewer_node = next((f for f in new_manifest if re.match(r"^54\.[A-Za-z0-9_-]+\.js$", f)), None)
-    entry_lines = [
-        'import * as Live2DCore from "./B2Sngxgx.js";',
-        'import * as Live2DTransform from "./DeSwLLh1.js";'
-    ]
+    # Identify viewer node and Live2D core/transform chunks dynamically by content
+    viewer_node = None
+    core_filename = None
+    trans_filename = None
+    trans_import_alias = None
+
+    for fname in new_manifest:
+        fpath = os.path.join(OUT_DIR, fname)
+        if not os.path.exists(fpath):
+            continue
+        with open(fpath, "r", encoding="utf-8", errors="ignore") as f:
+            txt = f.read()
+        if re.match(r"^\d+\.[A-Za-z0-9_-]+\.js$", fname) and ("newMainOffset" in txt or "live2d-viewer" in txt):
+            viewer_node = fname
+        if "Live2DModel.registerTicker" in txt and "CubismConfig.setOpacityFromMotion" in txt:
+            core_filename = fname
+            # Find the small transform chunk imported as {r as <alias>}
+            for m_imp in re.finditer(r'import\s*\{([^}]*)\}\s*from\s*["\']\./([A-Za-z0-9_-]+\.js)["\']', txt):
+                specifiers, imp_file = m_imp.group(1), m_imp.group(2)
+                m_r = re.search(r'\br\s+as\s+([A-Za-z0-9_$]+)', specifiers)
+                if m_r:
+                    cand_path = os.path.join(OUT_DIR, imp_file)
+                    if os.path.exists(cand_path) and os.path.getsize(cand_path) < 10000:
+                        trans_filename = imp_file
+                        trans_import_alias = m_r.group(1)
+                        break
+
+    entry_lines = []
+    if core_filename:
+        entry_lines.append(f'import * as Live2DCore from "./{core_filename}";')
+    if trans_filename and os.path.exists(os.path.join(OUT_DIR, trans_filename)):
+        entry_lines.append(f'import * as Live2DTransform from "./{trans_filename}";')
     if viewer_node:
         entry_lines.append(f'import * as ViewerNode from "./{viewer_node}";')
     else:
@@ -176,36 +202,124 @@ def sync_engine():
     with open(os.path.join(OUT_DIR, "engine-entry.js"), "w", encoding="utf-8") as f:
         f.write("\n".join(entry_lines) + "\n")
 
-    # Also build a classic offline bundle without ES modules for Wallpaper Engine (file://)
-    core_path = os.path.join(OUT_DIR, "B2Sngxgx.js")
-    trans_path = os.path.join(OUT_DIR, "DeSwLLh1.js")
-    if os.path.exists(core_path) and os.path.exists(trans_path):
+    # Build classic offline bundle without ES modules for Wallpaper Engine (file://)
+    core_path = os.path.join(OUT_DIR, core_filename) if core_filename else ""
+    trans_path = os.path.join(OUT_DIR, trans_filename) if trans_filename else ""
+
+    if core_path and os.path.exists(core_path) and trans_path and os.path.exists(trans_path):
         with open(trans_path, "r", encoding="utf-8", errors="ignore") as f:
             trans_code = f.read()
         with open(core_path, "r", encoding="utf-8", errors="ignore") as f:
             core_code = f.read()
 
-        # Strip import and export statements for classic <script> tag usage
-        trans_clean = re.sub(r'^import\s+.*?;', '', trans_code, flags=re.MULTILINE)
-        trans_clean = re.sub(r'export\s*\{[^}]+\}\s*;?', '', trans_clean)
+        # Resolve minified export identifiers dynamically from export{...}
+        trans_exports = {}
+        m_texp = re.search(r'export\s*\{([^}]+)\}', trans_code)
+        if m_texp:
+            for item in m_texp.group(1).split(","):
+                parts = [p.strip() for p in item.split(" as ")]
+                if len(parts) == 2:
+                    trans_exports[parts[1]] = parts[0]
 
-        core_clean = re.sub(r'import\s*\{[^}]*\}\s*from\s*["\'][^"\']+["\']\s*;?', '', core_code)
-        core_clean = re.sub(r'export\s*\{[^}]+\}\s*;?', '', core_clean)
-        core_clean = core_clean.replace("import.meta.url", "window.location.href")
+        core_locals = []
+        m_cexp = re.search(r'export\s*\{([^}]+)\}', core_code)
+        if m_cexp:
+            for item in m_cexp.group(1).split(","):
+                parts = [p.strip() for p in item.split(" as ")]
+                core_locals.append(parts[0])
 
-        bundle = (
-            "(function(){\n"
-            + "const _trans = (function(){\n" + trans_clean + "\nreturn { c: D, r: U };\n})();\n"
-            + "const gt = _trans.r;\n"
-            + core_clean + "\n"
-            + "window.NagamiCore = { Controller: Ee, createTransform: _trans.c, parseAnimator: xe, getClipEventTime: Ce, parseClipEvent: Re };\n"
-            + "})();\n"
-        )
-        with open(os.path.join(OUT_DIR, "nagami-bundle.js"), "w", encoding="utf-8") as f:
-            f.write(bundle)
-        print("  [Bundle] Created offline bundle lib/nagami-engine/nagami-bundle.js.")
+        # Identify each core symbol by its unique code signature
+        sym = {}
+        for name in core_locals:
+            esc = re.escape(name)
+            m_cls = re.search(rf'class\s+{esc}\b\{{.{{0,400}}', core_code)
+            if m_cls and "idleGroup" in m_cls.group(0):
+                sym["Controller"] = name
+                continue
+            m_fn = re.search(rf'function\s+{esc}\b\([^)]*\)\{{.{{0,400}}', core_code)
+            if m_fn:
+                body = m_fn.group(0)
+                if "OnAnimEvent" in body:
+                    sym["getClipEventTime"] = name
+                elif "bgmsingle" in body:
+                    sym["parseClipEvent"] = name
+                elif "anyState" in body or "await" in body and ".json()" in body and "Live2D model request failed" not in body:
+                    sym["parseAnimator"] = name
 
+        required = ("Controller", "parseAnimator", "getClipEventTime", "parseClipEvent")
+        if all(k in sym for k in required) and "c" in trans_exports and "r" in trans_exports:
+            trans_clean = re.sub(r'^import\s+.*?;', '', trans_code, flags=re.MULTILINE)
+            trans_clean = re.sub(r'export\s*\{[^}]+\}\s*;?', '', trans_clean)
+
+            core_clean = re.sub(r'import\s*\{[^}]*\}\s*from\s*["\'][^"\']+["\']\s*;?', '', core_code)
+            core_clean = re.sub(r'export\s*\{[^}]+\}\s*;?', '', core_clean)
+            core_clean = core_clean.replace("import.meta.url", "window.location.href")
+
+            alias_line = f"const {trans_import_alias} = _trans.r;\n" if trans_import_alias else ""
+            bundle = (
+                "(function(){\n"
+                + f"const _trans = (function(){{\n{trans_clean}\nreturn {{ c: {trans_exports['c']}, r: {trans_exports['r']} }};\n}})();\n"
+                + alias_line
+                + core_clean + "\n"
+                + f"window.NagamiCore = {{ Controller: {sym['Controller']}, createTransform: _trans.c, parseAnimator: {sym['parseAnimator']}, getClipEventTime: {sym['getClipEventTime']}, parseClipEvent: {sym['parseClipEvent']} }};\n"
+                + "})();\n"
+            )
+            with open(os.path.join(OUT_DIR, "nagami-bundle.js"), "w", encoding="utf-8") as f:
+                f.write(bundle)
+            print(f"  [Bundle] Auto-built nagami-bundle.js from {core_filename} + {trans_filename} ({sym}).")
+        else:
+            print(f"  [Warning] Could not resolve all symbols ({sym}, trans={trans_exports}) - kept existing nagami-bundle.js.")
+    else:
+        print("  [Warning] Could not locate Live2D core/transform chunks for nagami-bundle.js.")
     print(f"\n[Done] New: {stats['new']} | Updated: {stats['updated']} | Unchanged: {stats['unchanged']} (Total: {len(new_manifest)} files)")
+
+    # Check Live2D catalog via get_skin.load_catalog()
+    try:
+        import get_skin as gs
+        catalog = gs.load_catalog() or []
+        current_skins = {}
+        for entry in catalog:
+            if not isinstance(entry, dict):
+                continue
+            code = entry.get("skin_code") or entry.get("folder") or entry.get("display_name")
+            if not code:
+                continue
+            name = entry.get("display_name") or str(code)
+            sig = json.dumps(entry, sort_keys=True, ensure_ascii=False)
+            current_skins[str(code)] = {"name": str(name), "sig": sig, "folder": entry.get("folder", "")}
+
+        cache_path = os.path.join(OUT_DIR, "live2d_index_cache.json")
+        old_skins = {}
+        if os.path.exists(cache_path):
+            with open(cache_path, "r", encoding="utf-8") as f:
+                old_skins = json.load(f)
+
+        if old_skins and current_skins:
+            added = [f"{v['name']} [{k}]" for k, v in current_skins.items() if k not in old_skins]
+            patched = [
+                (k, v["name"], v.get("folder", "")) for k, v in current_skins.items()
+                if k in old_skins and old_skins[k].get("sig") != v["sig"]
+            ]
+
+            print("\n=== Live2D Patch Notes / Skin Changes ===")
+            if added:
+                print(f"  [+] Neu ({len(added)}): " + ", ".join(added[:10]) + (" ..." if len(added) > 10 else ""))
+            if patched:
+                print(f"  [*] Gefixt/Aktualisiert ({len(patched)}):")
+                for code, name, folder in patched:
+                    local_tag = " [LOKAL INSTALLIERT!]" if folder and os.path.isdir(os.path.join("assets", folder)) else ""
+                    print(f"      - {name} [{code}]{local_tag} -> py get_skin.py --force \"{code}\"")
+            if not added and not patched:
+                print("  Keine neuen oder geänderten Live2D-Skins seit dem letzten Check.")
+        elif current_skins:
+            print(f"\n[Changelog] Live2D-Katalog-Baseline gespeichert ({len(current_skins)} Skins). Ab dem nächsten Lauf werden neue/gefixte Skins hier angezeigt.")
+
+        if current_skins:
+            with open(cache_path, "w", encoding="utf-8") as f:
+                json.dump(current_skins, f, indent=2, ensure_ascii=False)
+    except Exception as e:
+        print(f"\n[Changelog] Konnte Live2D-Katalog nicht abrufen: {e}")
+    print("[Info] Patch Notes & Status: Announcements / Data Status auf azurlane.nagami.moe")
 
 if __name__ == "__main__":
     sync_engine()
