@@ -450,7 +450,14 @@ def sync_engine():
             print(f"\n[Changelog] Live2D-Katalog-Baseline gespeichert ({len(current_skins)} Skins). Ab dem nächsten Lauf werden neue/gefixte Skins hier angezeigt.")
 
         if current_skins:
-            with open(cache_path, "w", encoding="utf-8") as f:
+            out_js = out_js.replace("const xn=bn(Zn);", "const xn=Zn;")
+    out_js = out_js.replace("ri=Gn(ti)", "ri=ti")
+    out_js = out_js.replace('typeof ze=="object"&&ze', 'typeof globalThis=="object"&&globalThis')
+    out_js = out_js.replace('typeof ze<"u"&&P===ze', 'typeof globalThis<"u"&&P===globalThis')
+    out_js = out_js.replace("const __sp_mod_BOOhcajt_js = (function() {", "const __sp_mod_BOOhcajt_js = (function() {\nconst le=__sp_mod_DQj8ujLe_js.s,fe=__sp_mod_DQj8ujLe_js.B,Xn=__sp_mod_DQj8ujLe_js.M;\n")
+    out_js = out_js.replace("const Gs = __sp_mod_DQj8ujLe_js.l;", "const Gs = window.PIXI.extensions || { add() {} };")
+    out_js = out_js.replace("window.PIXI.a2", "window.PIXI.Texture")
+    with open(cache_path, "w", encoding="utf-8") as f:
                 json.dump(current_skins, f, indent=2, ensure_ascii=False)
     except Exception as e:
         print(f"\n[Changelog] Konnte Live2D-Katalog nicht abrufen: {e}")
