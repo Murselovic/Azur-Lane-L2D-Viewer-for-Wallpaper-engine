@@ -863,6 +863,25 @@ def rebuild_extra_skins_js():
         entries[folder] = {"folder": folder, "displayName": meta.get("displayName") or folder, "mode": mode, "hasLive2D": hl, "hasSpine": hs, "hasStatic": hp, "bg": meta.get("bg") or ""}
     open(os.path.join(BASE_DIR, "js", "extraSkinsData.js"), "w", encoding="utf-8").write("const extraSkinsData = " + json.dumps(entries, indent=2, ensure_ascii=False) + ";\n")
     print(f"[Extra Skins] Updated js/extraSkinsData.js ({len(entries)} entries)")
+    cd_path = os.path.join(BASE_DIR, "js", "charData.js")
+    cd = {}
+    if os.path.exists(cd_path):
+        raw_cd = open(cd_path, encoding="utf-8").read()
+        m_cd = re.search(r"const\s+charData\s*=\s*(\{.*\});", raw_cd, re.S)
+        if m_cd:
+            try:
+                cd = json.loads(m_cd.group(1))
+            except Exception:
+                cd = {}
+    valid_folders = set(entries.keys())
+    cd = {k: v for k, v in cd.items() if v in valid_folders}
+    for fld, info in entries.items():
+        dn = info.get("displayName") or fld
+        if dn not in cd:
+            cd[dn] = fld
+    cd = dict(sorted(cd.items(), key=lambda kv: kv[0].lower()))
+    open(cd_path, "w", encoding="utf-8").write("const charData = " + json.dumps(cd, indent=2, ensure_ascii=False) + ";\n")
+    print(f"[charData] Synced js/charData.js ({len(cd)} entries)")
 
 
 def ask_skin_types(args):
