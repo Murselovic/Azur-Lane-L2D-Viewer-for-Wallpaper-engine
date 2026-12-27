@@ -65,7 +65,7 @@
     const meta = getSkinMeta(folder);
     const map = {
       live2d: { txt: 'L2D', bg: '#0284c7' },
-      spine:  { txt: 'DYN', bg: '#9333ea' },
+      spine:   { txt: 'DYN', bg: '#9333ea' }, dynamic: { txt: 'DYN', bg: '#9333ea' },
       static: { txt: 'STATIC', bg: '#475569' },
       dual:   { txt: 'DUAL', bg: '#059669' }
     };
