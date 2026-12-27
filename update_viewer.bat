@@ -20,7 +20,7 @@ if exist ".git" (
 )
 
 echo [ZIP] Downloading latest viewer files from GitHub...
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; $zip=Join-Path $env:TEMP 'azl_viewer_update.zip'; $tmp=Join-Path $env:TEMP 'azl_viewer_update_dir'; if(Test-Path $tmp){Remove-Item $tmp -Recurse -Force}; Invoke-WebRequest 'https://https://github.comMurselovic/Azur-Lane-L2D-Viewer-for-Wallpaper-engine/archive/refs/heads/main.zip' -OutFile $zip; Expand-Archive -Path $zip -DestinationPath $tmp -Force; $src=(Get-ChildItem $tmp -Directory | Select-Object -First 1).FullName; Get-ChildItem $src -Force | Where-Object { $_.Name -ne 'assets' -and $_.Name -ne '.git' } | Copy-Item -Destination '.' -Recurse -Force; Remove-Item $zip -Force -ErrorAction SilentlyContinue; Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue;"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; $zip=Join-Path $env:TEMP 'azl_viewer_update.zip'; $tmp=Join-Path $env:TEMP 'azl_viewer_update_dir'; if(Test-Path $tmp){Remove-Item $tmp -Recurse -Force}; Invoke-WebRequest 'https://github.comMurselovic/Azur-Lane-L2D-Viewer-for-Wallpaper-engine/archive/refs/heads/main.zip' -OutFile $zip; Expand-Archive -Path $zip -DestinationPath $tmp -Force; $src=(Get-ChildItem $tmp -Directory | Select-Object -First 1).FullName; Get-ChildItem $src -Force | Where-Object { $_.Name -ne 'assets' -and $_.Name -ne '.git' } | Copy-Item -Destination '.' -Recurse -Force; Remove-Item $zip -Force -ErrorAction SilentlyContinue; Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue;"
 
 if %errorlevel% neq 0 (
     echo.
