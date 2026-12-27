@@ -12,6 +12,11 @@ A local interactive **Live2D, Dynamic (Spine 3.8–4.3), Static, and Dual-Form**
 
 > **Troubleshooting:** If voice audio is silent in Wallpaper Engine, open display settings (*Choose Display*) and make sure the active monitor is not muted.
 
+## Updating the Viewer (Existing Users)
+
+- Double-click `update_viewer.bat` (or run `git pull`) to update all viewer scripts and offline engine bundles from GitHub without touching your downloaded `assets/` folder.
+- Afterward, run `update.bat` (or `py get_all_skins.py`) if you want to download newly added Dynamic, Static, or Dual-Form skins.
+
 ## 1. Project and Folder Structure
 
 - `index.html`: Base layout, `#charModal` selector with `#skinTypeFilterRow` type bar, alphabet bar, 4-column `.selectCharacter` grid, and playback/scale controls.

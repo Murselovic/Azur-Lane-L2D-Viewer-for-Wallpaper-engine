@@ -18,6 +18,11 @@ Search & Download a Single Skin
 -------------------------------
 Run: py get_skin.py (searches Live2D, Dynamic, Static, and Dual-Form for any ship)
 
+Update Viewer Code (Keep Downloaded Skins)
+------------------------------------------
+Double-click update_viewer.bat (or run: git pull) to update the viewer
+from GitHub without deleting your existing assets\ folder.
+
 Notes Before Publishing
 -----------------------
 - Do not include old .bak* backup files or an old assets\.last_changelog_run if shipping with empty assets\.
