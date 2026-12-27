@@ -232,7 +232,7 @@
       const folder = inp ? inp.value : '';
       if (!folder) return;
       const meta = getSkinMeta(folder);
-      let favList = []; try { favList = JSON.parse(localStorage.getItem('favoriteSkins') || '[]'); } catch (_) {} const typeOk = activeFilter === 'fav' ? favList.includes(folder) : (activeFilter === 'all' || (meta.mode === activeFilter || ((activeFilter === 'spine' || activeFilter === 'dynamic') && meta.hasSpine)));
+      let favList = []; try { favList = JSON.parse(localStorage.getItem('favoriteSkins') || '[]'); } catch (_) {} const typeOk = activeFilter === 'fav' ? favList.includes(folder) : (activeFilter === 'all' || (meta.mode === activeFilter || ((activeFilter === 'spine' || activeFilter === 'dynamic') && (meta.mode === 'dynamic' || (meta.mode === 'spine' || meta.mode === 'dynamic')))));
 
       const ship = (wrap.dataset.ship || '').trim();
       const searchTxt = (wrap.dataset.search || ship).toLowerCase();
