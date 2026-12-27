@@ -578,7 +578,7 @@ const extraSkinsData = {
   "dyn_2b_b_rief_respite": {
     "folder": "dyn_2b_b_rief_respite",
     "displayName": "2B - [B]rief respite",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -587,7 +587,7 @@ const extraSkinsData = {
   "dyn_a2_fruit_of_tempt_a_tion": {
     "folder": "dyn_a2_fruit_of_tempt_a_tion",
     "displayName": "A2 - fruit of tempt[A]tion",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -596,7 +596,7 @@ const extraSkinsData = {
   "dyn_admiral_nakhimov_admiral_nakhimov": {
     "folder": "dyn_admiral_nakhimov_admiral_nakhimov",
     "displayName": "Admiral Nakhimov - Admiral Nakhimov",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -605,7 +605,7 @@ const extraSkinsData = {
   "dyn_admiral_nakhimov_cheerleading_mechanic": {
     "folder": "dyn_admiral_nakhimov_cheerleading_mechanic",
     "displayName": "Admiral Nakhimov - Cheerleading Mechanic?",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -614,7 +614,7 @@ const extraSkinsData = {
   "dyn_adventure_master_of_the_safe_house": {
     "folder": "dyn_adventure_master_of_the_safe_house",
     "displayName": "Adventure - Master of the Safe House",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -623,7 +623,7 @@ const extraSkinsData = {
   "dyn_alabama_through_your_lens_my_everything": {
     "folder": "dyn_alabama_through_your_lens_my_everything",
     "displayName": "Alabama - Through Your Lens, My Everything",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -632,7 +632,7 @@ const extraSkinsData = {
   "dyn_albion_a_fairy_tale_breakfast": {
     "folder": "dyn_albion_a_fairy_tale_breakfast",
     "displayName": "Albion - A Fairy-Tale Breakfast",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -641,7 +641,7 @@ const extraSkinsData = {
   "dyn_alsace_alsace": {
     "folder": "dyn_alsace_alsace",
     "displayName": "Alsace - Alsace",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -650,7 +650,7 @@ const extraSkinsData = {
   "dyn_alvitr_muspel_s_torrid_secrets": {
     "folder": "dyn_alvitr_muspel_s_torrid_secrets",
     "displayName": "Alvitr - Muspel's Torrid Secrets",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -659,7 +659,7 @@ const extraSkinsData = {
   "dyn_amagi_cv_amagi_cv": {
     "folder": "dyn_amagi_cv_amagi_cv",
     "displayName": "Amagi(CV) - Amagi(CV)",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -668,7 +668,7 @@ const extraSkinsData = {
   "dyn_amatsukaze_the_fox_spirit_descends_on_heavenly_winds": {
     "folder": "dyn_amatsukaze_the_fox_spirit_descends_on_heavenly_winds",
     "displayName": "Amatsukaze - The Fox Spirit Descends On Heavenly Winds",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -677,7 +677,7 @@ const extraSkinsData = {
   "dyn_amity_friendly_franken": {
     "folder": "dyn_amity_friendly_franken",
     "displayName": "Amity - Friendly Franken",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -686,7 +686,7 @@ const extraSkinsData = {
   "dyn_arkhangelsk_supporting_sorceress": {
     "folder": "dyn_arkhangelsk_supporting_sorceress",
     "displayName": "Arkhangelsk - Supporting Sorceress",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -695,7 +695,7 @@ const extraSkinsData = {
   "dyn_arromanches_acrobatic_archery": {
     "folder": "dyn_arromanches_acrobatic_archery",
     "displayName": "Arromanches - Acrobatic Archery",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -704,7 +704,7 @@ const extraSkinsData = {
   "dyn_atago_full_moon_s_feral_wolf": {
     "folder": "dyn_atago_full_moon_s_feral_wolf",
     "displayName": "Atago - Full Moon's Feral Wolf",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -713,7 +713,7 @@ const extraSkinsData = {
   "dyn_august_von_parseval_the_unhulde_s_midday_respite": {
     "folder": "dyn_august_von_parseval_the_unhulde_s_midday_respite",
     "displayName": "August von Parseval - The Unhulde's Midday Respite",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -722,7 +722,7 @@ const extraSkinsData = {
   "dyn_ayase_a_glimpse_of_the_moon_rabbit": {
     "folder": "dyn_ayase_a_glimpse_of_the_moon_rabbit",
     "displayName": "Ayase - A Glimpse of the Moon Rabbit",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -731,7 +731,7 @@ const extraSkinsData = {
   "dyn_azuchi_azuchi": {
     "folder": "dyn_azuchi_azuchi",
     "displayName": "Azuchi - Azuchi",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -740,7 +740,7 @@ const extraSkinsData = {
   "dyn_azuchi_testing_courage_in_crimson": {
     "folder": "dyn_azuchi_testing_courage_in_crimson",
     "displayName": "Azuchi - Testing Courage in Crimson",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -749,7 +749,7 @@ const extraSkinsData = {
   "dyn_azuma_azuma": {
     "folder": "dyn_azuma_azuma",
     "displayName": "Azuma - Azuma",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -758,7 +758,7 @@ const extraSkinsData = {
   "dyn_belfast_belfast_retrofit": {
     "folder": "dyn_belfast_belfast_retrofit",
     "displayName": "Belfast - Belfast (Retrofit)",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -767,7 +767,7 @@ const extraSkinsData = {
   "dyn_belfast_blissful_service": {
     "folder": "dyn_belfast_blissful_service",
     "displayName": "Belfast - Blissful Service",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -776,7 +776,7 @@ const extraSkinsData = {
   "dyn_bismarck_zwei_bathed_in_brightness_and_spirit": {
     "folder": "dyn_bismarck_zwei_bathed_in_brightness_and_spirit",
     "displayName": "Bismarck Zwei - Bathed in Brightness and Spirit",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -785,7 +785,7 @@ const extraSkinsData = {
   "dyn_bismarck_zwei_bismarck_zwei": {
     "folder": "dyn_bismarck_zwei_bismarck_zwei",
     "displayName": "Bismarck Zwei - Bismarck Zwei",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -794,7 +794,7 @@ const extraSkinsData = {
   "dyn_bismarck_zwei_crystal_clear_holiday": {
     "folder": "dyn_bismarck_zwei_crystal_clear_holiday",
     "displayName": "Bismarck Zwei - Crystal-Clear Holiday",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -803,7 +803,7 @@ const extraSkinsData = {
   "dyn_black_rock_shooter_goddess_in_black": {
     "folder": "dyn_black_rock_shooter_goddess_in_black",
     "displayName": "BLACK★ROCK SHOOTER - Goddess in Black",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -812,7 +812,7 @@ const extraSkinsData = {
   "dyn_bogatyr_emotional_data_maintenance": {
     "folder": "dyn_bogatyr_emotional_data_maintenance",
     "displayName": "Bogatyr - Emotional Data Maintenance",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -821,7 +821,7 @@ const extraSkinsData = {
   "dyn_bremerton_pillowed_counseling": {
     "folder": "dyn_bremerton_pillowed_counseling",
     "displayName": "Bremerton - Pillowed Counseling",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -830,7 +830,7 @@ const extraSkinsData = {
   "dyn_brest_brest": {
     "folder": "dyn_brest_brest",
     "displayName": "Brest - Brest",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -839,7 +839,7 @@ const extraSkinsData = {
   "dyn_chao_ho_azure_ripples_shimmering_sun": {
     "folder": "dyn_chao_ho_azure_ripples_shimmering_sun",
     "displayName": "Chao Ho - Azure Ripples, Shimmering Sun",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -848,7 +848,7 @@ const extraSkinsData = {
   "dyn_chien_wu_all_nighter_masterpiece": {
     "folder": "dyn_chien_wu_all_nighter_masterpiece",
     "displayName": "Chien Wu - All-Nighter Masterpiece",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -857,7 +857,7 @@ const extraSkinsData = {
   "dyn_chien_wu_dressed_for_just_tonight": {
     "folder": "dyn_chien_wu_dressed_for_just_tonight",
     "displayName": "Chien Wu - Dressed for Just Tonight",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -866,7 +866,7 @@ const extraSkinsData = {
   "dyn_choukai_steal_your_heart": {
     "folder": "dyn_choukai_steal_your_heart",
     "displayName": "Choukai - Steal Your Heart",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -875,7 +875,7 @@ const extraSkinsData = {
   "dyn_cleopatra_trial_of_refreshing_blessings": {
     "folder": "dyn_cleopatra_trial_of_refreshing_blessings",
     "displayName": "Cleopatra - Trial of Refreshing Blessings",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -884,7 +884,7 @@ const extraSkinsData = {
   "dyn_closeness_on_a_holiday_closeness_on_a_holiday": {
     "folder": "dyn_closeness_on_a_holiday_closeness_on_a_holiday",
     "displayName": "Closeness on a Holiday - Closeness on a Holiday",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -893,7 +893,7 @@ const extraSkinsData = {
   "dyn_constellation_galaxy_s_finest": {
     "folder": "dyn_constellation_galaxy_s_finest",
     "displayName": "Constellation - Galaxy's Finest",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -902,7 +902,7 @@ const extraSkinsData = {
   "dyn_daisen_bunny_priestess_in_prayer": {
     "folder": "dyn_daisen_bunny_priestess_in_prayer",
     "displayName": "Daisen - Bunny Priestess in Prayer",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -911,7 +911,7 @@ const extraSkinsData = {
   "dyn_data_set_my_countless_selves_data_set_my_countless_selves": {
     "folder": "dyn_data_set_my_countless_selves_data_set_my_countless_selves",
     "displayName": "Data Set: My Countless Selves - Data Set: My Countless Selves",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -920,7 +920,7 @@ const extraSkinsData = {
   "dyn_de_zeven_provinci_n_archangel_of_wings_impure": {
     "folder": "dyn_de_zeven_provinci_n_archangel_of_wings_impure",
     "displayName": "De Zeven Provinciën - Archangel of Wings Impure",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -929,7 +929,7 @@ const extraSkinsData = {
   "dyn_dead_master_warrior_s_respite": {
     "folder": "dyn_dead_master_warrior_s_respite",
     "displayName": "DEAD MASTER - Warrior's Respite",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -938,7 +938,7 @@ const extraSkinsData = {
   "dyn_dido_white_winged_prayer": {
     "folder": "dyn_dido_white_winged_prayer",
     "displayName": "Dido - White-Winged Prayer",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -947,7 +947,7 @@ const extraSkinsData = {
   "dyn_drake_drake": {
     "folder": "dyn_drake_drake",
     "displayName": "Drake - Drake",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -956,7 +956,7 @@ const extraSkinsData = {
   "dyn_duguay_trouin_covetous_bathgoer": {
     "folder": "dyn_duguay_trouin_covetous_bathgoer",
     "displayName": "Duguay-Trouin - Covetous Bathgoer",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -965,7 +965,7 @@ const extraSkinsData = {
   "dyn_duisburg_endurance_training_gone_wrong": {
     "folder": "dyn_duisburg_endurance_training_gone_wrong",
     "displayName": "Duisburg - Endurance Training (Gone Wrong)",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -974,7 +974,7 @@ const extraSkinsData = {
   "dyn_duke_of_york_femme_fatale_s_bewitching_veil": {
     "folder": "dyn_duke_of_york_femme_fatale_s_bewitching_veil",
     "displayName": "Duke of York - Femme Fatale's Bewitching Veil",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -983,7 +983,7 @@ const extraSkinsData = {
   "dyn_duke_of_york_the_chic_counselor": {
     "folder": "dyn_duke_of_york_the_chic_counselor",
     "displayName": "Duke of York - The Chic Counselor",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -992,7 +992,7 @@ const extraSkinsData = {
   "dyn_eldridge_eldridge_retrofit": {
     "folder": "dyn_eldridge_eldridge_retrofit",
     "displayName": "Eldridge - Eldridge (Retrofit)",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1001,7 +1001,7 @@ const extraSkinsData = {
   "dyn_elise_one_divine_afternoon": {
     "folder": "dyn_elise_one_divine_afternoon",
     "displayName": "Elise - One Divine Afternoon",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1010,7 +1010,7 @@ const extraSkinsData = {
   "dyn_emden_duet_of_guiding_stars": {
     "folder": "dyn_emden_duet_of_guiding_stars",
     "displayName": "Emden - Duet of Guiding Stars",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1019,7 +1019,7 @@ const extraSkinsData = {
   "dyn_emden_waterside_whispers_at_dusk": {
     "folder": "dyn_emden_waterside_whispers_at_dusk",
     "displayName": "Emden - Waterside Whispers at Dusk",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1028,7 +1028,7 @@ const extraSkinsData = {
   "dyn_essex_crossbones_especial": {
     "folder": "dyn_essex_crossbones_especial",
     "displayName": "Essex - Crossbones Especial",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1037,7 +1037,7 @@ const extraSkinsData = {
   "dyn_essex_essex_retrofit": {
     "folder": "dyn_essex_essex_retrofit",
     "displayName": "Essex - Essex (Retrofit)",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1046,7 +1046,7 @@ const extraSkinsData = {
   "dyn_essex_start_line_splash": {
     "folder": "dyn_essex_start_line_splash",
     "displayName": "Essex - Start Line Splash",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1055,7 +1055,7 @@ const extraSkinsData = {
   "dyn_essex_telepathy_training": {
     "folder": "dyn_essex_telepathy_training",
     "displayName": "Essex - Telepathy Training",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1064,7 +1064,7 @@ const extraSkinsData = {
   "dyn_evertsen_basking_by_the_window": {
     "folder": "dyn_evertsen_basking_by_the_window",
     "displayName": "Evertsen - Basking by the Window",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1073,7 +1073,7 @@ const extraSkinsData = {
   "dyn_fargo_dairy_in_the_dreary_sun": {
     "folder": "dyn_fargo_dairy_in_the_dreary_sun",
     "displayName": "Fargo - Dairy in the Dreary Sun",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1082,7 +1082,7 @@ const extraSkinsData = {
   "dyn_formidable_rockin_encore": {
     "folder": "dyn_formidable_rockin_encore",
     "displayName": "Formidable - Rockin' Encore",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1091,7 +1091,7 @@ const extraSkinsData = {
   "dyn_francesco_caracciolo_confession_under_the_spotlight": {
     "folder": "dyn_francesco_caracciolo_confession_under_the_spotlight",
     "displayName": "Francesco Caracciolo - Confession Under the Spotlight",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1100,7 +1100,7 @@ const extraSkinsData = {
   "dyn_franklin_heart_throbbing_records": {
     "folder": "dyn_franklin_heart_throbbing_records",
     "displayName": "Franklin - Heart-Throbbing Records",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1109,7 +1109,7 @@ const extraSkinsData = {
   "dyn_friedrich_der_gro_e_boudoir_s_lingering_flame": {
     "folder": "dyn_friedrich_der_gro_e_boudoir_s_lingering_flame",
     "displayName": "Friedrich der Große - Boudoir's Lingering Flame",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1118,7 +1118,7 @@ const extraSkinsData = {
   "dyn_friedrich_der_gro_e_friedrich_der_gro_e": {
     "folder": "dyn_friedrich_der_gro_e_friedrich_der_gro_e",
     "displayName": "Friedrich der Große - Friedrich der Große",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1127,7 +1127,7 @@ const extraSkinsData = {
   "dyn_fritz_rumey_fritz_rumey": {
     "folder": "dyn_fritz_rumey_fritz_rumey",
     "displayName": "Fritz Rumey - Fritz Rumey",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1136,7 +1136,7 @@ const extraSkinsData = {
   "dyn_fritz_rumey_verabredung_in_the_night_breeze": {
     "folder": "dyn_fritz_rumey_verabredung_in_the_night_breeze",
     "displayName": "Fritz Rumey - Verabredung in the Night Breeze",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1145,7 +1145,7 @@ const extraSkinsData = {
   "dyn_g_tz_von_berlichingen_g_tz_von_berlichingen": {
     "folder": "dyn_g_tz_von_berlichingen_g_tz_von_berlichingen",
     "displayName": "Götz von Berlichingen - Götz von Berlichingen",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1154,7 +1154,7 @@ const extraSkinsData = {
   "dyn_gallant_express_ive_delivery": {
     "folder": "dyn_gallant_express_ive_delivery",
     "displayName": "Gallant - Express-ive Delivery",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1163,7 +1163,7 @@ const extraSkinsData = {
   "dyn_ganj_i_sawai_mermaid_in_distress": {
     "folder": "dyn_ganj_i_sawai_mermaid_in_distress",
     "displayName": "Ganj-i-Sawai - Mermaid in Distress",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1172,7 +1172,7 @@ const extraSkinsData = {
   "dyn_georges_leygues_hopping_to_the_brink": {
     "folder": "dyn_georges_leygues_hopping_to_the_brink",
     "displayName": "Georges Leygues - Hopping to the Brink",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1181,7 +1181,7 @@ const extraSkinsData = {
   "dyn_gir_gir": {
     "folder": "dyn_gir_gir",
     "displayName": "Ägir - Ägir",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1190,7 +1190,7 @@ const extraSkinsData = {
   "dyn_gloucester_violet_enrapturement": {
     "folder": "dyn_gloucester_violet_enrapturement",
     "displayName": "Gloucester - Violet Enrapturement",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1199,7 +1199,7 @@ const extraSkinsData = {
   "dyn_golden_hind_the_pale_phantom_s_smile": {
     "folder": "dyn_golden_hind_the_pale_phantom_s_smile",
     "displayName": "Golden Hind - The Pale Phantom's Smile",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1208,7 +1208,7 @@ const extraSkinsData = {
   "dyn_gorizia_the_spy_who_crushed_on_me": {
     "folder": "dyn_gorizia_the_spy_who_crushed_on_me",
     "displayName": "Gorizia - The Spy Who Crushed on Me",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1217,7 +1217,7 @@ const extraSkinsData = {
   "dyn_gouden_leeuw_gouden_leeuw": {
     "folder": "dyn_gouden_leeuw_gouden_leeuw",
     "displayName": "Gouden Leeuw - Gouden Leeuw",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1226,7 +1226,7 @@ const extraSkinsData = {
   "dyn_guam_guam": {
     "folder": "dyn_guam_guam",
     "displayName": "Guam - Guam",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1235,7 +1235,7 @@ const extraSkinsData = {
   "dyn_guichen_milk_and_kisses": {
     "folder": "dyn_guichen_milk_and_kisses",
     "displayName": "Guichen - Milk and Kisses",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1244,7 +1244,7 @@ const extraSkinsData = {
   "dyn_guichen_milk_kiss": {
     "folder": "dyn_guichen_milk_kiss",
     "displayName": "Guichen - Milk&Kiss",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1253,7 +1253,7 @@ const extraSkinsData = {
   "dyn_hai_chou_aroma_of_awakening": {
     "folder": "dyn_hai_chou_aroma_of_awakening",
     "displayName": "Hai Chou - Aroma of Awakening",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1262,7 +1262,7 @@ const extraSkinsData = {
   "dyn_hakuhou_hakuhou": {
     "folder": "dyn_hakuhou_hakuhou",
     "displayName": "Hakuhou - Hakuhou",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1271,7 +1271,7 @@ const extraSkinsData = {
   "dyn_hakuryuu_hakuryuu": {
     "folder": "dyn_hakuryuu_hakuryuu",
     "displayName": "Hakuryuu - Hakuryuu",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1280,7 +1280,7 @@ const extraSkinsData = {
   "dyn_halford_a_special_day_with_the_bunny_lord": {
     "folder": "dyn_halford_a_special_day_with_the_bunny_lord",
     "displayName": "Halford - A Special Day with the Bunny Lord",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1289,7 +1289,7 @@ const extraSkinsData = {
   "dyn_harbin_set_sail_for_summer_treasure": {
     "folder": "dyn_harbin_set_sail_for_summer_treasure",
     "displayName": "Harbin - Set Sail for Summer Treasure",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1298,7 +1298,7 @@ const extraSkinsData = {
   "dyn_helena_basking_in_the_cypress_warmth": {
     "folder": "dyn_helena_basking_in_the_cypress_warmth",
     "displayName": "Helena - Basking in the Cypress' Warmth",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1307,7 +1307,7 @@ const extraSkinsData = {
   "dyn_hestia_godly_vacation": {
     "folder": "dyn_hestia_godly_vacation",
     "displayName": "Hestia - Godly Vacation!",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1316,7 +1316,7 @@ const extraSkinsData = {
   "dyn_hindenburg_hindenburg": {
     "folder": "dyn_hindenburg_hindenburg",
     "displayName": "Hindenburg - Hindenburg",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1325,7 +1325,7 @@ const extraSkinsData = {
   "dyn_hood_elegance_meant_for_one": {
     "folder": "dyn_hood_elegance_meant_for_one",
     "displayName": "Hood - Elegance Meant for One",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1334,7 +1334,7 @@ const extraSkinsData = {
   "dyn_hornet_ii_racing_across_the_waves": {
     "folder": "dyn_hornet_ii_racing_across_the_waves",
     "displayName": "Hornet II - Racing Across the Waves!",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1343,7 +1343,7 @@ const extraSkinsData = {
   "dyn_hu_pen_prancing_tiger_welcomes_the_spring": {
     "folder": "dyn_hu_pen_prancing_tiger_welcomes_the_spring",
     "displayName": "Hu Pen - Prancing Tiger Welcomes the Spring",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1352,7 +1352,7 @@ const extraSkinsData = {
   "dyn_huan_ch_ang_dance_beneath_the_moonlight": {
     "folder": "dyn_huan_ch_ang_dance_beneath_the_moonlight",
     "displayName": "Huan Ch'ang - Dance Beneath the Moonlight",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1361,7 +1361,7 @@ const extraSkinsData = {
   "dyn_hwah_jah_the_festive_undead": {
     "folder": "dyn_hwah_jah_the_festive_undead",
     "displayName": "Hwah Jah - The Festive Undead",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1370,7 +1370,7 @@ const extraSkinsData = {
   "dyn_i_14_thousand_faced_nothingness": {
     "folder": "dyn_i_14_thousand_faced_nothingness",
     "displayName": "I-14 - Thousand-Faced Nothingness",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1379,7 +1379,7 @@ const extraSkinsData = {
   "dyn_i_404_dance_of_crimson_strings": {
     "folder": "dyn_i_404_dance_of_crimson_strings",
     "displayName": "I-404 - Dance of Crimson Strings",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1388,7 +1388,7 @@ const extraSkinsData = {
   "dyn_i_404_i_404": {
     "folder": "dyn_i_404_i_404",
     "displayName": "I-404 - I-404",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1397,7 +1397,7 @@ const extraSkinsData = {
   "dyn_ibuki_traces_of_summery_love": {
     "folder": "dyn_ibuki_traces_of_summery_love",
     "displayName": "Ibuki - Traces of Summery Love",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1406,7 +1406,7 @@ const extraSkinsData = {
   "dyn_illustrious_sweet_afternoon_teatime": {
     "folder": "dyn_illustrious_sweet_afternoon_teatime",
     "displayName": "Illustrious - Sweet Afternoon Teatime",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1415,7 +1415,7 @@ const extraSkinsData = {
   "dyn_imp_of_the_bathtub_imp_of_the_bathtub": {
     "folder": "dyn_imp_of_the_bathtub_imp_of_the_bathtub",
     "displayName": "Imp of the Bathtub - Imp of the Bathtub",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1424,7 +1424,7 @@ const extraSkinsData = {
   "dyn_implacable_implacable": {
     "folder": "dyn_implacable_implacable",
     "displayName": "Implacable - Implacable",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1433,7 +1433,7 @@ const extraSkinsData = {
   "dyn_implacable_shepherd_of_the_lost": {
     "folder": "dyn_implacable_shepherd_of_the_lost",
     "displayName": "Implacable - Shepherd of the \"Lost\"",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1442,7 +1442,7 @@ const extraSkinsData = {
   "dyn_indiana_high_noon_arrest": {
     "folder": "dyn_indiana_high_noon_arrest",
     "displayName": "Indiana - High Noon Arrest",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1451,7 +1451,7 @@ const extraSkinsData = {
   "dyn_isla_von_duerer_open_air_vacationeer": {
     "folder": "dyn_isla_von_duerer_open_air_vacationeer",
     "displayName": "Isla von Duerer - Open-Air Vacationeer",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1460,7 +1460,7 @@ const extraSkinsData = {
   "dyn_izumo_tail_stirred_cocktail": {
     "folder": "dyn_izumo_tail_stirred_cocktail",
     "displayName": "Izumo - Tail-Stirred Cocktail",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1469,7 +1469,7 @@ const extraSkinsData = {
   "dyn_j_rnbar_inn_fallen_angel_astray": {
     "folder": "dyn_j_rnbar_inn_fallen_angel_astray",
     "displayName": "Járnbarðinn - Fallen Angel Astray",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1478,7 +1478,7 @@ const extraSkinsData = {
   "dyn_janus_fear_of_changing_clothes": {
     "folder": "dyn_janus_fear_of_changing_clothes",
     "displayName": "Janus - Fear of Changing... Clothes",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1487,7 +1487,7 @@ const extraSkinsData = {
   "dyn_jeanne_d_arc_sacramental_magic_performance": {
     "folder": "dyn_jeanne_d_arc_sacramental_magic_performance",
     "displayName": "Jeanne d'Arc - Sacramental Magic \"Performance\"",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1496,7 +1496,7 @@ const extraSkinsData = {
   "dyn_joffre_sublime_elysium": {
     "folder": "dyn_joffre_sublime_elysium",
     "displayName": "Joffre - Sublime Elysium",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1505,7 +1505,7 @@ const extraSkinsData = {
   "dyn_kaguya_yamai_yuzuru_yamai_blue_ocean_rendezvous": {
     "folder": "dyn_kaguya_yamai_yuzuru_yamai_blue_ocean_rendezvous",
     "displayName": "Kaguya Yamai・Yuzuru Yamai - Blue Ocean Rendezvous",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1514,7 +1514,7 @@ const extraSkinsData = {
   "dyn_kala_ideas_chief_turned_chef": {
     "folder": "dyn_kala_ideas_chief_turned_chef",
     "displayName": "Kala Ideas - Chief Turned Chef",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1523,7 +1523,7 @@ const extraSkinsData = {
   "dyn_kansas_late_night_leisure": {
     "folder": "dyn_kansas_late_night_leisure",
     "displayName": "Kansas - Late-Night Leisure",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1532,7 +1532,7 @@ const extraSkinsData = {
   "dyn_kashino_fresh_and_sweet": {
     "folder": "dyn_kashino_fresh_and_sweet",
     "displayName": "Kashino - Fresh and Sweet",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1541,7 +1541,7 @@ const extraSkinsData = {
   "dyn_kazagumo_placid_waves_passionate_heart": {
     "folder": "dyn_kazagumo_placid_waves_passionate_heart",
     "displayName": "Kazagumo - Placid Waves, Passionate Heart",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1550,7 +1550,7 @@ const extraSkinsData = {
   "dyn_kazan_the_warm_morning_sunshine": {
     "folder": "dyn_kazan_the_warm_morning_sunshine",
     "displayName": "Kazan - The Warm Morning Sunshine",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1559,7 +1559,7 @@ const extraSkinsData = {
   "dyn_kearsarge_kearsarge": {
     "folder": "dyn_kearsarge_kearsarge",
     "displayName": "Kearsarge - Kearsarge",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1568,7 +1568,7 @@ const extraSkinsData = {
   "dyn_kearsarge_springtime_monitoring": {
     "folder": "dyn_kearsarge_springtime_monitoring",
     "displayName": "Kearsarge - Springtime Monitoring",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1577,7 +1577,7 @@ const extraSkinsData = {
   "dyn_kersaint_a_saint_s_mercy_can_do_no_wrong": {
     "folder": "dyn_kersaint_a_saint_s_mercy_can_do_no_wrong",
     "displayName": "Kersaint - A Saint's Mercy Can Do No Wrong",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1586,7 +1586,7 @@ const extraSkinsData = {
   "dyn_kersaint_reverent_runner": {
     "folder": "dyn_kersaint_reverent_runner",
     "displayName": "Kersaint - Reverent Runner",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1595,7 +1595,7 @@ const extraSkinsData = {
   "dyn_kongou_troubled_seas": {
     "folder": "dyn_kongou_troubled_seas",
     "displayName": "Kongou - Troubled Seas",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1604,7 +1604,7 @@ const extraSkinsData = {
   "dyn_kotori_itsuka_waterside_goddess": {
     "folder": "dyn_kotori_itsuka_waterside_goddess",
     "displayName": "Kotori Itsuka - Waterside Goddess",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1613,7 +1613,7 @@ const extraSkinsData = {
   "dyn_krasny_kavkaz_playing_blind": {
     "folder": "dyn_krasny_kavkaz_playing_blind",
     "displayName": "Krasny Kavkaz - Playing Blind ♥",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1622,7 +1622,7 @@ const extraSkinsData = {
   "dyn_kronshtadt_animal_agent": {
     "folder": "dyn_kronshtadt_animal_agent",
     "displayName": "Kronshtadt - Animal Agent",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1631,7 +1631,7 @@ const extraSkinsData = {
   "dyn_kronshtadt_kronshtadt": {
     "folder": "dyn_kronshtadt_kronshtadt",
     "displayName": "Kronshtadt - Kronshtadt",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1640,7 +1640,7 @@ const extraSkinsData = {
   "dyn_kurumi_tokisaki_twin_rose": {
     "folder": "dyn_kurumi_tokisaki_twin_rose",
     "displayName": "Kurumi Tokisaki - Twin Rose",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1649,7 +1649,7 @@ const extraSkinsData = {
   "dyn_l_intr_pide_blazing_dash": {
     "folder": "dyn_l_intr_pide_blazing_dash",
     "displayName": "L'Intrépide - Blazing Dash!",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1658,7 +1658,7 @@ const extraSkinsData = {
   "dyn_laffey_ii_lady_laffey_s_languid_tour": {
     "folder": "dyn_laffey_ii_lady_laffey_s_languid_tour",
     "displayName": "Laffey II - Lady Laffey's Languid Tour",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1667,7 +1667,7 @@ const extraSkinsData = {
   "dyn_laffey_ii_laffey_ii": {
     "folder": "dyn_laffey_ii_laffey_ii",
     "displayName": "Laffey II - Laffey II",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1676,7 +1676,7 @@ const extraSkinsData = {
   "dyn_laffey_lazy_days": {
     "folder": "dyn_laffey_lazy_days",
     "displayName": "Laffey - Lazy Days",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1685,7 +1685,7 @@ const extraSkinsData = {
   "dyn_le_fantasque_fantastic_cinderella": {
     "folder": "dyn_le_fantasque_fantastic_cinderella",
     "displayName": "Le Fantasque - Fantastic Cinderella",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1694,7 +1694,7 @@ const extraSkinsData = {
   "dyn_le_fantasque_le_fantasque": {
     "folder": "dyn_le_fantasque_le_fantasque",
     "displayName": "Le Fantasque - Le Fantasque",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1703,7 +1703,7 @@ const extraSkinsData = {
   "dyn_lenja_summer_vacation_time": {
     "folder": "dyn_lenja_summer_vacation_time",
     "displayName": "Lenja - Summer Vacation Time",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1712,7 +1712,7 @@ const extraSkinsData = {
   "dyn_lexington_ii_lexington_ii": {
     "folder": "dyn_lexington_ii_lexington_ii",
     "displayName": "Lexington II - Lexington II",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1721,7 +1721,7 @@ const extraSkinsData = {
   "dyn_liliel_angel_paratroopers_ririsa_both_in_heart_and_mind": {
     "folder": "dyn_liliel_angel_paratroopers_ririsa_both_in_heart_and_mind",
     "displayName": "Liliel Angel Paratroopers/Ririsa - Both in Heart and Mind",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1730,7 +1730,7 @@ const extraSkinsData = {
   "dyn_lion_lion": {
     "folder": "dyn_lion_lion",
     "displayName": "Lion - Lion",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1739,7 +1739,7 @@ const extraSkinsData = {
   "dyn_london_the_sterling_secretary": {
     "folder": "dyn_london_the_sterling_secretary",
     "displayName": "London - The Sterling Secretary",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1748,7 +1748,7 @@ const extraSkinsData = {
   "dyn_louisville_an_order_of_dreams": {
     "folder": "dyn_louisville_an_order_of_dreams",
     "displayName": "Louisville - An Order of Dreams",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1757,7 +1757,7 @@ const extraSkinsData = {
   "dyn_luna_venus_of_the_beach": {
     "folder": "dyn_luna_venus_of_the_beach",
     "displayName": "Luna - Venus of the Beach",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1766,7 +1766,7 @@ const extraSkinsData = {
   "dyn_lyme_corrupting_trap": {
     "folder": "dyn_lyme_corrupting_trap",
     "displayName": "Lyme - Corrupting Trap",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1775,7 +1775,7 @@ const extraSkinsData = {
   "dyn_maggiore_baracca_the_god_craves_punishment": {
     "folder": "dyn_maggiore_baracca_the_god_craves_punishment",
     "displayName": "Maggiore Baracca - The God Craves Punishment",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1784,7 +1784,7 @@ const extraSkinsData = {
   "dyn_marblehead_not_so_serendipitous_rain": {
     "folder": "dyn_marblehead_not_so_serendipitous_rain",
     "displayName": "Marblehead - Not-So-Serendipitous Rain",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1793,7 +1793,7 @@ const extraSkinsData = {
   "dyn_marco_polo_ambitious_showcase": {
     "folder": "dyn_marco_polo_ambitious_showcase",
     "displayName": "Marco Polo - Ambitious Showcase",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1802,7 +1802,7 @@ const extraSkinsData = {
   "dyn_marseillaise_fighting_angel_s_regimen": {
     "folder": "dyn_marseillaise_fighting_angel_s_regimen",
     "displayName": "Marseillaise - Fighting Angel's Regimen",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1811,7 +1811,7 @@ const extraSkinsData = {
   "dyn_max_immelmann_max_immelmann": {
     "folder": "dyn_max_immelmann_max_immelmann",
     "displayName": "Max Immelmann - Max Immelmann",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1820,7 +1820,7 @@ const extraSkinsData = {
   "dyn_mecklenburg_mecklenburg": {
     "folder": "dyn_mecklenburg_mecklenburg",
     "displayName": "Mecklenburg - Mecklenburg",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1829,7 +1829,7 @@ const extraSkinsData = {
   "dyn_miriella_angel_paratroopers_mikari_for_my_lucky_star": {
     "folder": "dyn_miriella_angel_paratroopers_mikari_for_my_lucky_star",
     "displayName": "Miriella Angel Paratroopers/Mikari - For My Lucky Star",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1838,7 +1838,7 @@ const extraSkinsData = {
   "dyn_misaki_blooms_in_the_night_sky": {
     "folder": "dyn_misaki_blooms_in_the_night_sky",
     "displayName": "Misaki - Blooms in the Night Sky",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1847,7 +1847,7 @@ const extraSkinsData = {
   "dyn_mogador_diving_for_desire": {
     "folder": "dyn_mogador_diving_for_desire",
     "displayName": "Mogador - Diving for Desire",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1856,7 +1856,7 @@ const extraSkinsData = {
   "dyn_mogador_mogador": {
     "folder": "dyn_mogador_mogador",
     "displayName": "Mogador - Mogador",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1865,7 +1865,7 @@ const extraSkinsData = {
   "dyn_morrison_technology_or_ninjutsu": {
     "folder": "dyn_morrison_technology_or_ninjutsu",
     "displayName": "Morrison - Technology or Ninjutsu?",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1874,7 +1874,7 @@ const extraSkinsData = {
   "dyn_moskva_awaiting_the_next_move": {
     "folder": "dyn_moskva_awaiting_the_next_move",
     "displayName": "Moskva - Awaiting the Next Move",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1883,7 +1883,7 @@ const extraSkinsData = {
   "dyn_moskva_moskva": {
     "folder": "dyn_moskva_moskva",
     "displayName": "Moskva - Moskva",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1892,7 +1892,7 @@ const extraSkinsData = {
   "dyn_murmansk_chamber_of_fragrance": {
     "folder": "dyn_murmansk_chamber_of_fragrance",
     "displayName": "Murmansk - Chamber of Fragrance",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1901,7 +1901,7 @@ const extraSkinsData = {
   "dyn_musashi_musashi": {
     "folder": "dyn_musashi_musashi",
     "displayName": "Musashi - Musashi",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1910,7 +1910,7 @@ const extraSkinsData = {
   "dyn_nagato_guardian_fox_s_blessed_bonds": {
     "folder": "dyn_nagato_guardian_fox_s_blessed_bonds",
     "displayName": "Nagato - Guardian Fox's Blessed Bonds",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1919,7 +1919,7 @@ const extraSkinsData = {
   "dyn_napoli_napoli": {
     "folder": "dyn_napoli_napoli",
     "displayName": "Napoli - Napoli",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1928,7 +1928,7 @@ const extraSkinsData = {
   "dyn_new_jersey_dancing_in_the_moonlight": {
     "folder": "dyn_new_jersey_dancing_in_the_moonlight",
     "displayName": "New Jersey - Dancing in the Moonlight",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1937,7 +1937,7 @@ const extraSkinsData = {
   "dyn_new_jersey_new_jersey": {
     "folder": "dyn_new_jersey_new_jersey",
     "displayName": "New Jersey - New Jersey",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1946,7 +1946,7 @@ const extraSkinsData = {
   "dyn_new_orleans_intimate_midnight_shift": {
     "folder": "dyn_new_orleans_intimate_midnight_shift",
     "displayName": "New Orleans - Intimate Midnight Shift",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1955,7 +1955,7 @@ const extraSkinsData = {
   "dyn_nina_friede_caf_diner_mode": {
     "folder": "dyn_nina_friede_caf_diner_mode",
     "displayName": "Nina Friede - Café & Diner Mode",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1964,7 +1964,7 @@ const extraSkinsData = {
   "dyn_normandie_normandie": {
     "folder": "dyn_normandie_normandie",
     "displayName": "Normandie - Normandie",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1973,7 +1973,7 @@ const extraSkinsData = {
   "dyn_north_carolina_unique_sunshine": {
     "folder": "dyn_north_carolina_unique_sunshine",
     "displayName": "North Carolina - Unique Sunshine",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1982,7 +1982,7 @@ const extraSkinsData = {
   "dyn_noshiro_a_dip_in_the_moonlight": {
     "folder": "dyn_noshiro_a_dip_in_the_moonlight",
     "displayName": "Noshiro - A Dip in the Moonlight",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -1991,7 +1991,7 @@ const extraSkinsData = {
   "dyn_origami_tobiichi_the_spirit_of_allure": {
     "folder": "dyn_origami_tobiichi_the_spirit_of_allure",
     "displayName": "Origami Tobiichi - The Spirit of Allure",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2000,7 +2000,7 @@ const extraSkinsData = {
   "dyn_otto_von_alvensleben_the_clumsy_maid_is_in_a_bind": {
     "folder": "dyn_otto_von_alvensleben_the_clumsy_maid_is_in_a_bind",
     "displayName": "Otto von Alvensleben - The Clumsy Maid is in a Bind!",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2009,7 +2009,7 @@ const extraSkinsData = {
   "dyn_owari_shimmering_forsythia": {
     "folder": "dyn_owari_shimmering_forsythia",
     "displayName": "Owari - Shimmering Forsythia",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2018,7 +2018,7 @@ const extraSkinsData = {
   "dyn_painlev_angel_in_white_beneath_clear_skies": {
     "folder": "dyn_painlev_angel_in_white_beneath_clear_skies",
     "displayName": "Painlevé - Angel in White Beneath Clear Skies",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2027,7 +2027,7 @@ const extraSkinsData = {
   "dyn_painlev_team_stretching": {
     "folder": "dyn_painlev_team_stretching",
     "displayName": "Painlevé - Team Stretching",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2036,7 +2036,7 @@ const extraSkinsData = {
   "dyn_pasadena_surprising_game": {
     "folder": "dyn_pasadena_surprising_game",
     "displayName": "Pasadena - Surprising Game",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2045,7 +2045,7 @@ const extraSkinsData = {
   "dyn_patty_fluffy_wuffy_paradise": {
     "folder": "dyn_patty_fluffy_wuffy_paradise",
     "displayName": "Patty - Fluffy-Wuffy Paradise",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2054,7 +2054,7 @@ const extraSkinsData = {
   "dyn_plymouth_plymouth": {
     "folder": "dyn_plymouth_plymouth",
     "displayName": "Plymouth - Plymouth",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2063,7 +2063,7 @@ const extraSkinsData = {
   "dyn_prinz_adalbert_the_black_and_white_magician": {
     "folder": "dyn_prinz_adalbert_the_black_and_white_magician",
     "displayName": "Prinz Adalbert - The Black-and-White Magician",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2072,7 +2072,7 @@ const extraSkinsData = {
   "dyn_prinz_eugen_brilliant_touchdown": {
     "folder": "dyn_prinz_eugen_brilliant_touchdown",
     "displayName": "Prinz Eugen - Brilliant Touchdown",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2081,7 +2081,7 @@ const extraSkinsData = {
   "dyn_prinz_moritz_the_genie_s_game": {
     "folder": "dyn_prinz_moritz_the_genie_s_game",
     "displayName": "Prinz Moritz - The Genie's Game",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2090,7 +2090,7 @@ const extraSkinsData = {
   "dyn_queen_anne_s_revenge_seductive_wings_of_dark_depravity": {
     "folder": "dyn_queen_anne_s_revenge_seductive_wings_of_dark_depravity",
     "displayName": "Queen Anne's Revenge - Seductive Wings of Dark Depravity",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2099,7 +2099,7 @@ const extraSkinsData = {
   "dyn_raffaello_magical_combo_masterpiece": {
     "folder": "dyn_raffaello_magical_combo_masterpiece",
     "displayName": "Raffaello - Magical Combo Masterpiece",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2108,7 +2108,7 @@ const extraSkinsData = {
   "dyn_raffaello_raffaello": {
     "folder": "dyn_raffaello_raffaello",
     "displayName": "Raffaello - Raffaello",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2117,7 +2117,7 @@ const extraSkinsData = {
   "dyn_reisalin_stout_new_culinary_horizons": {
     "folder": "dyn_reisalin_stout_new_culinary_horizons",
     "displayName": "Reisalin Stout - New Culinary Horizons",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2126,7 +2126,7 @@ const extraSkinsData = {
   "dyn_royal_fortune_eyes_on_the_prize": {
     "folder": "dyn_royal_fortune_eyes_on_the_prize",
     "displayName": "Royal Fortune - Eyes on the Prize",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2135,7 +2135,7 @@ const extraSkinsData = {
   "dyn_ryu_lion_night_at_the_pub": {
     "folder": "dyn_ryu_lion_night_at_the_pub",
     "displayName": "Ryu Lion - Night at the Pub",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2144,7 +2144,7 @@ const extraSkinsData = {
   "dyn_san_diego_san_diego_retrofit": {
     "folder": "dyn_san_diego_san_diego_retrofit",
     "displayName": "San Diego - San Diego (Retrofit)",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2153,7 +2153,7 @@ const extraSkinsData = {
   "dyn_scylla_a_maid_s_judgment": {
     "folder": "dyn_scylla_a_maid_s_judgment",
     "displayName": "Scylla - A Maid's Judgment",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2162,7 +2162,7 @@ const extraSkinsData = {
   "dyn_shandy_an_enchanting_sip": {
     "folder": "dyn_shandy_an_enchanting_sip",
     "displayName": "Shandy - An Enchanting Sip",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2171,7 +2171,7 @@ const extraSkinsData = {
   "dyn_shimakaze_shimakaze": {
     "folder": "dyn_shimakaze_shimakaze",
     "displayName": "Shimakaze - Shimakaze",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2180,7 +2180,7 @@ const extraSkinsData = {
   "dyn_shimakaze_summoned_by_angel_of_love": {
     "folder": "dyn_shimakaze_summoned_by_angel_of_love",
     "displayName": "Shimakaze - Summoned by Angel of Love",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2189,7 +2189,7 @@ const extraSkinsData = {
   "dyn_shimanto_the_relaxing_dragon_god": {
     "folder": "dyn_shimanto_the_relaxing_dragon_god",
     "displayName": "Shimanto - The Relaxing Dragon God",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2198,7 +2198,7 @@ const extraSkinsData = {
   "dyn_shinano_shinano": {
     "folder": "dyn_shinano_shinano",
     "displayName": "Shinano  - Shinano ",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2207,7 +2207,7 @@ const extraSkinsData = {
   "dyn_shizuku_frolicking_in_the_tide": {
     "folder": "dyn_shizuku_frolicking_in_the_tide",
     "displayName": "Shizuku - Frolicking in the Tide",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2216,7 +2216,7 @@ const extraSkinsData = {
   "dyn_shoukaku_the_crane_s_gratitude": {
     "folder": "dyn_shoukaku_the_crane_s_gratitude",
     "displayName": "Shoukaku - The Crane's Gratitude",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2225,7 +2225,7 @@ const extraSkinsData = {
   "dyn_sinop_rippling_delusions": {
     "folder": "dyn_sinop_rippling_delusions",
     "displayName": "Sinop - Rippling Delusions",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2234,7 +2234,7 @@ const extraSkinsData = {
   "dyn_sovetsky_soyuz_sovetsky_soyuz": {
     "folder": "dyn_sovetsky_soyuz_sovetsky_soyuz",
     "displayName": "Sovetsky Soyuz - Sovetsky Soyuz",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2243,7 +2243,7 @@ const extraSkinsData = {
   "dyn_sovetsky_soyuz_stringed_interrogation": {
     "folder": "dyn_sovetsky_soyuz_stringed_interrogation",
     "displayName": "Sovetsky Soyuz - Stringed Interrogation",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2252,7 +2252,7 @@ const extraSkinsData = {
   "dyn_specialized_bulin_custom_mkiii_specialized_bulin_custom_mkiii": {
     "folder": "dyn_specialized_bulin_custom_mkiii_specialized_bulin_custom_mkiii",
     "displayName": "Specialized Bulin Custom MKIII - Specialized Bulin Custom MKIII",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2261,7 +2261,7 @@ const extraSkinsData = {
   "dyn_superb_superb_dentistry": {
     "folder": "dyn_superb_superb_dentistry",
     "displayName": "Superb - Superb Dentistry",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2270,7 +2270,7 @@ const extraSkinsData = {
   "dyn_takao_divine_exorcist_s_blade": {
     "folder": "dyn_takao_divine_exorcist_s_blade",
     "displayName": "Takao - Divine Exorcist's Blade",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2279,7 +2279,7 @@ const extraSkinsData = {
   "dyn_tallinn_night_of_full_moon_and_overflowing_love": {
     "folder": "dyn_tallinn_night_of_full_moon_and_overflowing_love",
     "displayName": "Tallinn - Night of Full Moon and Overflowing Love",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2288,7 +2288,7 @@ const extraSkinsData = {
   "dyn_tashkent_the_sprite_s_snapshot": {
     "folder": "dyn_tashkent_the_sprite_s_snapshot",
     "displayName": "Tashkent - The Sprite's Snapshot",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2297,7 +2297,7 @@ const extraSkinsData = {
   "dyn_tiger_maiden_of_the_stars": {
     "folder": "dyn_tiger_maiden_of_the_stars",
     "displayName": "Tiger - Maiden of the Stars",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2306,7 +2306,7 @@ const extraSkinsData = {
   "dyn_tiger_tiger": {
     "folder": "dyn_tiger_tiger",
     "displayName": "Tiger - Tiger",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2315,7 +2315,7 @@ const extraSkinsData = {
   "dyn_tohka_yatogami_break_time": {
     "folder": "dyn_tohka_yatogami_break_time",
     "displayName": "Tohka Yatogami - Break Time",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2324,7 +2324,7 @@ const extraSkinsData = {
   "dyn_tosa_a_glimpse_of_greatness": {
     "folder": "dyn_tosa_a_glimpse_of_greatness",
     "displayName": "Tosa - A Glimpse of Greatness",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2333,7 +2333,7 @@ const extraSkinsData = {
   "dyn_trafalgar_trafalgar": {
     "folder": "dyn_trafalgar_trafalgar",
     "displayName": "Trafalgar - Trafalgar",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2342,7 +2342,7 @@ const extraSkinsData = {
   "dyn_trieste_amore_termico": {
     "folder": "dyn_trieste_amore_termico",
     "displayName": "Trieste - Amore Termico",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2351,7 +2351,7 @@ const extraSkinsData = {
   "dyn_trinidad_trapper_in_the_changing_room": {
     "folder": "dyn_trinidad_trapper_in_the_changing_room",
     "displayName": "Trinidad - Trapper in the Changing Room",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2360,7 +2360,7 @@ const extraSkinsData = {
   "dyn_tsukushi_dream_machine": {
     "folder": "dyn_tsukushi_dream_machine",
     "displayName": "Tsukushi - Dream Machine",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2369,7 +2369,7 @@ const extraSkinsData = {
   "dyn_u_2501_u_2501": {
     "folder": "dyn_u_2501_u_2501",
     "displayName": "U-2501 - U-2501",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2378,7 +2378,7 @@ const extraSkinsData = {
   "dyn_u_96_wolfen_dolly": {
     "folder": "dyn_u_96_wolfen_dolly",
     "displayName": "U-96 - Wolfen Dolly",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2387,7 +2387,7 @@ const extraSkinsData = {
   "dyn_ulrich_von_hutten_ulrich_von_hutten": {
     "folder": "dyn_ulrich_von_hutten_ulrich_von_hutten",
     "displayName": "Ulrich von Hutten - Ulrich von Hutten",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2396,7 +2396,7 @@ const extraSkinsData = {
   "dyn_ulrich_von_hutten_what_comes_after_the_bell": {
     "folder": "dyn_ulrich_von_hutten_what_comes_after_the_bell",
     "displayName": "Ulrich von Hutten - What Comes After the Bell",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2405,7 +2405,7 @@ const extraSkinsData = {
   "dyn_unryuu_mirage_in_the_night": {
     "folder": "dyn_unryuu_mirage_in_the_night",
     "displayName": "Unryuu - Mirage in the Night",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2414,7 +2414,7 @@ const extraSkinsData = {
   "dyn_unzen_unzen": {
     "folder": "dyn_unzen_unzen",
     "displayName": "Unzen - Unzen",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2423,7 +2423,7 @@ const extraSkinsData = {
   "dyn_valpara_so_valpara_so": {
     "folder": "dyn_valpara_so_valpara_so",
     "displayName": "Valparaíso - Valparaíso",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2432,7 +2432,7 @@ const extraSkinsData = {
   "dyn_vanguard_vanguard": {
     "folder": "dyn_vanguard_vanguard",
     "displayName": "Vanguard - Vanguard",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2441,7 +2441,7 @@ const extraSkinsData = {
   "dyn_vicksburg_dazzling_diva_of_the_raceway": {
     "folder": "dyn_vicksburg_dazzling_diva_of_the_raceway",
     "displayName": "Vicksburg - Dazzling Diva of the Raceway",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2450,7 +2450,7 @@ const extraSkinsData = {
   "dyn_voroshilov_devoted_as_the_warm_snow": {
     "folder": "dyn_voroshilov_devoted_as_the_warm_snow",
     "displayName": "Voroshilov - Devoted as the Warm Snow",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2459,7 +2459,7 @@ const extraSkinsData = {
   "dyn_voroshilov_the_nurse_s_special_rehearsal": {
     "folder": "dyn_voroshilov_the_nurse_s_special_rehearsal",
     "displayName": "Voroshilov - The Nurse's Special Rehearsal",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2468,7 +2468,7 @@ const extraSkinsData = {
   "dyn_warspite_warspite_retrofit": {
     "folder": "dyn_warspite_warspite_retrofit",
     "displayName": "Warspite - Warspite (Retrofit)",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2477,7 +2477,7 @@ const extraSkinsData = {
   "dyn_washington_making_the_rounds": {
     "folder": "dyn_washington_making_the_rounds",
     "displayName": "Washington - Making the Rounds",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2486,7 +2486,7 @@ const extraSkinsData = {
   "dyn_whydah_lazy_pirate_angel": {
     "folder": "dyn_whydah_lazy_pirate_angel",
     "displayName": "Whydah - Lazy Pirate Angel",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2495,7 +2495,7 @@ const extraSkinsData = {
   "dyn_william_d_porter_the_daredevil_s_maidly_service": {
     "folder": "dyn_william_d_porter_the_daredevil_s_maidly_service",
     "displayName": "William D. Porter - The Daredevil's Maidly Service",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2504,7 +2504,7 @@ const extraSkinsData = {
   "dyn_william_d_porter_william_d_porter": {
     "folder": "dyn_william_d_porter_william_d_porter",
     "displayName": "William D. Porter - William D. Porter",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2513,7 +2513,7 @@ const extraSkinsData = {
   "dyn_yat_sen_paragon_of_celestial_grace": {
     "folder": "dyn_yat_sen_paragon_of_celestial_grace",
     "displayName": "Yat Sen - Paragon of Celestial Grace",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2522,7 +2522,7 @@ const extraSkinsData = {
   "dyn_yat_sen_pristine_waves_embrace_the_wind": {
     "folder": "dyn_yat_sen_pristine_waves_embrace_the_wind",
     "displayName": "Yat Sen - Pristine Waves Embrace the Wind",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2531,7 +2531,7 @@ const extraSkinsData = {
   "dyn_ying_swei_blue_waves_limpid_summer": {
     "folder": "dyn_ying_swei_blue_waves_limpid_summer",
     "displayName": "Ying Swei - Blue Waves, Limpid Summer",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2540,7 +2540,7 @@ const extraSkinsData = {
   "dyn_yorck_late_night_companion": {
     "folder": "dyn_yorck_late_night_companion",
     "displayName": "Yorck - Late-Night Companion",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2549,7 +2549,7 @@ const extraSkinsData = {
   "dyn_yorck_phantasmagoric_night_dancer": {
     "folder": "dyn_yorck_phantasmagoric_night_dancer",
     "displayName": "Yorck - Phantasmagoric Night Dancer",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2558,7 +2558,7 @@ const extraSkinsData = {
   "dyn_yorktown_ii_an_evening_s_companionship": {
     "folder": "dyn_yorktown_ii_an_evening_s_companionship",
     "displayName": "Yorktown II - An Evening's Companionship",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2567,7 +2567,7 @@ const extraSkinsData = {
   "dyn_yorktown_ii_bright_sky_mermaid": {
     "folder": "dyn_yorktown_ii_bright_sky_mermaid",
     "displayName": "Yorktown II - Bright-Sky Mermaid",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2576,7 +2576,7 @@ const extraSkinsData = {
   "dyn_yorktown_ii_peaceful_sleep_tranquil_dreams": {
     "folder": "dyn_yorktown_ii_peaceful_sleep_tranquil_dreams",
     "displayName": "Yorktown II - Peaceful Sleep, Tranquil Dreams",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2585,7 +2585,7 @@ const extraSkinsData = {
   "dyn_yorktown_ii_yorktown_ii": {
     "folder": "dyn_yorktown_ii_yorktown_ii",
     "displayName": "Yorktown II - Yorktown II",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2594,7 +2594,7 @@ const extraSkinsData = {
   "dyn_yoshino_secret_base": {
     "folder": "dyn_yoshino_secret_base",
     "displayName": "Yoshino - Secret Base",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2603,7 +2603,7 @@ const extraSkinsData = {
   "dyn_yukino_charming_beast": {
     "folder": "dyn_yukino_charming_beast",
     "displayName": "Yukino - Charming Beast",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2612,7 +2612,7 @@ const extraSkinsData = {
   "dyn_yumia_liessfeldt_everyone_s_favorite_patissier": {
     "folder": "dyn_yumia_liessfeldt_everyone_s_favorite_patissier",
     "displayName": "Yumia Liessfeldt - Everyone's Favorite Patissier",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2621,7 +2621,7 @@ const extraSkinsData = {
   "dyn_yuudachi_yuudachi_retrofit": {
     "folder": "dyn_yuudachi_yuudachi_retrofit",
     "displayName": "Yuudachi - Yuudachi (Retrofit)",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2630,7 +2630,7 @@ const extraSkinsData = {
   "dyn_z15_dancing_diver": {
     "folder": "dyn_z15_dancing_diver",
     "displayName": "Z15 - Dancing Diver",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2639,7 +2639,7 @@ const extraSkinsData = {
   "dyn_z52_the_rapid_rabbit": {
     "folder": "dyn_z52_the_rapid_rabbit",
     "displayName": "Z52 - The Rapid Rabbit",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
@@ -2648,7 +2648,7 @@ const extraSkinsData = {
   "dyn_z52_z52": {
     "folder": "dyn_z52_z52",
     "displayName": "Z52 - Z52",
-    "mode": "dual",
+    "mode": "dynamic",
     "hasLive2D": false,
     "hasSpine": true,
     "hasStatic": true,
