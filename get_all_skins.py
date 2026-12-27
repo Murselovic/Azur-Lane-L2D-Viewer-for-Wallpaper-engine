@@ -859,7 +859,7 @@ def rebuild_extra_skins_js():
         meta = json.load(open(mp, encoding="utf-8")) if os.path.exists(mp) else {}
         hl, hs, hp = os.path.exists(os.path.join(sdir, f"{folder}.model3.json")), os.path.exists(os.path.join(sdir, "spine_bundle.js")), os.path.exists(os.path.join(sdir, "painting.png"))
         if not (hl or hs or hp): continue
-        mode = "dual" if ((hl or hs) and hp) else ("live2d" if hl else ("spine" if hs else "static"))
+        mode = "dual" if (hl and hs) else ("live2d" if hl else ("dynamic" if hs else "static"))
         entries[folder] = {"folder": folder, "displayName": meta.get("displayName") or folder, "mode": mode, "hasLive2D": hl, "hasSpine": hs, "hasStatic": hp, "bg": meta.get("bg") or ""}
     open(os.path.join(BASE_DIR, "js", "extraSkinsData.js"), "w", encoding="utf-8").write("const extraSkinsData = " + json.dumps(entries, indent=2, ensure_ascii=False) + ";\n")
     print(f"[Extra Skins] Updated js/extraSkinsData.js ({len(entries)} entries)")
