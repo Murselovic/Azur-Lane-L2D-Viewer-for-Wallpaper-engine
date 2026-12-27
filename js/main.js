@@ -1,4 +1,5 @@
 window.PIXI = PIXI;
+if (PIXI.live2d && PIXI.live2d.SoundManager) { PIXI.live2d.SoundManager.play = () => {}; PIXI.live2d.SoundManager.volume = 0; }
 
 if (!PIXI.utils.url) PIXI.utils.url = {};
 if (!PIXI.utils.url.resolve) {
@@ -807,19 +808,7 @@ class Viewer {
             if (openBtn && entry) openBtn.textContent = entry[0];
         }
 
-        const exts = ['png', 'jpg', 'jpeg', 'webp'];
-        const tryLoadBg = (idx) => {
-            if (idx >= exts.length) return;
-            const fileName = value + "." + exts[idx];
-            const img = new Image();
-            img.onload = () => {
-                selectBG(fileName);
-                localStorage.setItem('selectedBg', fileName);
-            };
-            img.onerror = () => tryLoadBg(idx + 1);
-            img.src = "./assets/bg/" + fileName;
-        };
-        tryLoadBg(0);
+
 
         this.currentSubtitles = {};
         fetch("./assets/" + value + "/subtitles.json")
@@ -956,6 +945,8 @@ class Viewer {
                     interactions: !(document.getElementById('disableInteractions')?.checked),
                     censored: false,
                     animator: animatorData,
+                    onSound: () => {},
+                    playSound: () => {},
                     onActionChange: (action) => {
                         this.lastPlayedMotion = action.toLowerCase();
                     },
@@ -988,12 +979,15 @@ this.nagamiController.endWarmup();
 		this.app.ticker.add(this._nagamiTicker);
             }
         } catch (err) {
-            console.error("Fehler beim Laden des Live2D-Modells:", err);
+            console.error("Error loading Live2D model:", err);
         }
     }
 
     populateAnimationsList(model) {
+        const oldAioPane = document.getElementById('aioAnimationsPane');
+        if (oldAioPane) oldAioPane.remove();
         if (!this.selectAnimation) return;
+        this.selectAnimation.style.display = '';
         this.selectAnimation.innerHTML = '';
 
         const definitions = model.internalModel.motionManager.definitions || {};
@@ -1376,6 +1370,11 @@ this.nagamiController.endWarmup();
     }
 
     async startAnimation(motionGroup) {
+        const now = Date.now();
+        if (this._lastAnimAt && (now - this._lastAnimAt) < 150) {
+            return;
+        }
+        this._lastAnimAt = now;
         const oathCb = document.getElementById('oathModeCheckbox');
         const isOath = oathCb && oathCb.checked;
 
@@ -1412,7 +1411,7 @@ this.nagamiController.endWarmup();
                 if (poseIdx !== null) {
                     this.nagamiController.changeIdleIndex(poseIdx === 0 ? "idle" : `idle${poseIdx}`);
                 }
-                await this.nagamiController.trigger(exactGroup, { force: true });
+                this.nagamiController.trigger(exactGroup, { force: true }).catch(() => {});
             }
         } else {
             if (lowGroup.startsWith('idle')) {
@@ -1455,22 +1454,52 @@ this.nagamiController.endWarmup();
 
         if (this.currentCharFolder && this.voiceVolume > 0) {
 
+            this._voiceSeq = (this._voiceSeq || 0) + 1;
+            const seq = this._voiceSeq;
+            if (this.currentAudio) {
+                try { this.currentAudio.pause(); this.currentAudio.src = ""; } catch (_) {}
+                this.currentAudio = null;
+            }
+            document.querySelectorAll('.quote-card.playing').forEach(el => {
+                if (el !== activeCard) {
+                    el.classList.remove('playing');
+                    const b = el.querySelector('.quote-progress');
+                    if (b) b.style.width = '0%';
+                }
+            });
+
             const tryAudioQueue = (list) => {
+                if (seq !== this._voiceSeq) return;
                 if (!list.length) {
-                    if (activeCard) {
-                        setTimeout(() => activeCard.classList.remove('playing'), 1500);
+                    if (activeCard && seq === this._voiceSeq) {
+                        setTimeout(() => { if (seq === this._voiceSeq) activeCard.classList.remove('playing'); }, 1500);
                     }
                     return;
                 }
                 const nextName = list[0];
                 const audio = new Audio("./assets/" + this.currentCharFolder + "/sounds/" + nextName + ".ogg");
                 audio.volume = this.voiceVolume;
+                this.currentAudio = audio;
 
                 audio.addEventListener('timeupdate', () => {
+                    if (seq !== this._voiceSeq) return;
                     if (activeCard && audio.duration > 0) {
                         const pct = Math.min(100, (audio.currentTime / audio.duration) * 100);
                         const bar = activeCard.querySelector('.quote-progress');
                         if (bar) bar.style.width = pct + '%';
+                    }
+                });
+
+                audio.addEventListener('loadedmetadata', () => {
+                    if (seq !== this._voiceSeq) return;
+                    if (Number.isFinite(audio.duration) && audio.duration > 0) {
+                        clearTimeout(this.subtitleTimeout);
+                        const sb = document.getElementById("l2d-subtitle");
+                        if (sb && sb.style.opacity === "1") {
+                            this.subtitleTimeout = setTimeout(() => {
+                                if (seq === this._voiceSeq) sb.style.opacity = "0";
+                            }, Math.max(3000, audio.duration * 1000 + 800));
+                        }
                     }
                 });
 
@@ -1480,14 +1509,28 @@ this.nagamiController.endWarmup();
                         const bar = activeCard.querySelector('.quote-progress');
                         if (bar) bar.style.width = '0%';
                     }
+                    if (seq === this._voiceSeq) {
+                        clearTimeout(this.subtitleTimeout);
+                        const sb = document.getElementById("l2d-subtitle");
+                        if (sb) {
+                            this.subtitleTimeout = setTimeout(() => {
+                                if (seq === this._voiceSeq) sb.style.opacity = "0";
+                            }, 800);
+                        }
+                    }
+                };
+                let advanced = false;
+                const advance = () => {
+                    if (advanced) return;
+                    advanced = true;
+                    if (seq === this._voiceSeq) tryAudioQueue(list.slice(1));
                 };
                 audio.addEventListener('ended', clearPlayingState);
-                audio.addEventListener('error', () => tryAudioQueue(list.slice(1)));
+                audio.addEventListener('error', advance);
 
                 audio.play().catch(() => {
-                    tryAudioQueue(list.slice(1));
+                    advance();
                 });
-                this.currentAudio = audio;
             };
             tryAudioQueue(candidates);
         }
@@ -1519,7 +1562,8 @@ this.nagamiController.endWarmup();
             if (textEl) textEl.textContent = text;
             else subBox.textContent = text;
             subBox.style.opacity = "1";
-            this.subtitleTimeout = setTimeout(() => { subBox.style.opacity = "0"; }, 5500);
+            const fallbackMs = Math.max(4000, text.length * 65);
+            this.subtitleTimeout = setTimeout(() => { subBox.style.opacity = "0"; }, fallbackMs);
         } else {
             subBox.style.opacity = "0";
         }

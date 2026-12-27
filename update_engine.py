@@ -1,4 +1,4 @@
-import os
+﻿import os
 import re
 import json
 import time
@@ -55,7 +55,7 @@ def sha256_bytes(data):
 
 def discover_entry_nodes():
     """Automatically locates the current Live2D viewer node via HTML -> app.*.js."""
-    html = fetch_html(f"{VIEWER_URL}?v={int(time.time())}")
+    html = fetch_html(f"{VIEWER_URL}?v={int(time.time())}") + "\n" + fetch_html(f"{SITE_URL}/spine-viewer?v={int(time.time())}") + "\n" + fetch_html(f"{SITE_URL}/sprite-viewer?v={int(time.time())}")
     if not html:
         print("[Error] Could not load HTML from /live2d-viewer.")
         return []
@@ -78,7 +78,7 @@ def discover_entry_nodes():
         for nf in sorted(set(node_files)):
             node_rel = f"_app/immutable/nodes/{nf}"
             node_data = fetch_bytes(f"{SITE_URL}/{node_rel}")
-            if (node_data and b"newMainOffset" in node_data) or (node_data and b"live2d-viewer" in node_data):
+            if node_data and (b"newMainOffset" in node_data or b"live2d-viewer" in node_data or b"Dynamic Skin Viewer" in node_data or b"Sprite Viewer" in node_data):
                 found.add(node_rel)
 
     if not found:
@@ -87,8 +87,8 @@ def discover_entry_nodes():
     return sorted(found)
 
 
-def build_nagami_spine_bundle(new_manifest):
-    if os.path.exists(os.path.join(OUT_DIR, 'nagami-spine-bundle.js')):
+def build_nagami_spine_bundle(new_manifest, force_rebuild=False):
+    if not force_rebuild and os.path.exists(os.path.join(OUT_DIR, 'nagami-spine-bundle.js')):
         return True
     spine_chunk = None
     for fname in sorted(os.listdir(OUT_DIR)):
@@ -107,7 +107,7 @@ def build_nagami_spine_bundle(new_manifest):
             pass
 
     if not spine_chunk:
-        print("[Spine Bundle] Kein Spine-Runtime-Chunk gefunden.")
+        print("[Spine Bundle] No Spine runtime chunk found.")
         return False
 
     chunk_cache = {}
@@ -163,7 +163,7 @@ def build_nagami_spine_bundle(new_manifest):
 
     body = import_re.sub(repl_import, src)
 
-    # Unter-Chunks einbetten (ohne deren eigene Imports, falls sie nur kleine Utility-Module sind)
+    # Embed sub-chunks (excluding their own imports if they are small utility modules)
     dep_blocks = []
     for dep_fn, mod_var in needed_chunks.items():
         dep_src = read_chunk(dep_fn)
@@ -185,10 +185,10 @@ def build_nagami_spine_bundle(new_manifest):
             dep_body = dep_src + "\nreturn {};"
         dep_blocks.append(f"const {mod_var} = (function() {{\n{dep_body}\n}})();")
 
-    # Export-Block am Ende von spine_chunk in window.NagamiSpine umwandeln
+    # Convert export block at the end of spine_chunk into window.NagamiSpine
     main_exp_m = re.search(r'export\s*\{([^}]+)\}\s*;?\s*$', body)
     if not main_exp_m:
-        print(f"[Spine Bundle] Konnte export-Block in {spine_chunk} nicht parsen.")
+        print(f"[Spine Bundle] Could not parse export block in {spine_chunk}.")
         return False
 
     main_exports = []
@@ -233,7 +233,7 @@ def sync_engine():
 
     entry_paths = discover_entry_nodes()
     if not entry_paths:
-        print("[Warning] No entry chunks found in HTML – check your internet connection or URL.")
+        print("[Warning] No entry chunks found in HTML â€“ check your internet connection or URL.")
         return
 
     visited = set()
@@ -406,7 +406,7 @@ def sync_engine():
             print(f"  [Warning] Could not resolve all symbols ({sym}, trans={trans_exports}) - kept existing nagami-bundle.js.")
     else:
         print("  [Warning] Could not locate Live2D core/transform chunks for nagami-bundle.js.")
-    build_nagami_spine_bundle(new_manifest)
+    build_nagami_spine_bundle(new_manifest, force_rebuild=(stats['new'] > 0 or stats['updated'] > 0))
 
     print(f"\n[Done] New: {stats['new']} | Updated: {stats['updated']} | Unchanged: {stats['unchanged']} (Total: {len(new_manifest)} files)")
 
@@ -440,30 +440,24 @@ def sync_engine():
 
             print("\n=== Live2D Patch Notes / Skin Changes ===")
             if added:
-                print(f"  [+] Neu ({len(added)}): " + ", ".join(added[:10]) + (" ..." if len(added) > 10 else ""))
+                print(f"  [+] New ({len(added)}): " + ", ".join(added[:10]) + (" ..." if len(added) > 10 else ""))
             if patched:
-                print(f"  [*] Gefixt/Aktualisiert ({len(patched)}):")
+                print(f"  [*] Fixed/Updated ({len(patched)}):")
                 for code, name, folder in patched:
-                    local_tag = " [LOKAL INSTALLIERT!]" if folder and os.path.isdir(os.path.join("assets", folder)) else ""
+                    local_tag = " [INSTALLED LOCALLY!]" if folder and os.path.isdir(os.path.join("assets", folder)) else ""
                     print(f"      - {name} [{code}]{local_tag} -> py get_skin.py --force \"{code}\"")
             if not added and not patched:
-                print("  Keine neuen oder geänderten Live2D-Skins seit dem letzten Check.")
+                print("  Keine neuen oder geÃ¤nderten Live2D-Skins seit dem letzten Check.")
         elif current_skins:
-            print(f"\n[Changelog] Live2D-Katalog-Baseline gespeichert ({len(current_skins)} Skins). Ab dem nächsten Lauf werden neue/gefixte Skins hier angezeigt.")
+            print(f"\n[Changelog] Live2D-Katalog-Baseline gespeichert ({len(current_skins)} Skins). Ab dem nÃ¤chsten Lauf werden neue/gefixte Skins hier angezeigt.")
 
-        if current_skins:
-            out_js = out_js.replace("const xn=bn(Zn);", "const xn=Zn;")
-    out_js = out_js.replace("ri=Gn(ti)", "ri=ti")
-    out_js = out_js.replace('typeof ze=="object"&&ze', 'typeof globalThis=="object"&&globalThis')
-    out_js = out_js.replace('typeof ze<"u"&&P===ze', 'typeof globalThis<"u"&&P===globalThis')
-    out_js = out_js.replace("const __sp_mod_BOOhcajt_js = (function() {", "const __sp_mod_BOOhcajt_js = (function() {\nconst le=__sp_mod_DQj8ujLe_js.s,fe=__sp_mod_DQj8ujLe_js.B,Xn=__sp_mod_DQj8ujLe_js.M;\n")
-    out_js = out_js.replace("const Gs = __sp_mod_DQj8ujLe_js.l;", "const Gs = window.PIXI.extensions || { add() {} };")
-    out_js = out_js.replace("window.PIXI.a2", "window.PIXI.Texture")
-    with open(cache_path, "w", encoding="utf-8") as f:
+            with open(cache_path, "w", encoding="utf-8") as f:
                 json.dump(current_skins, f, indent=2, ensure_ascii=False)
     except Exception as e:
-        print(f"\n[Changelog] Konnte Live2D-Katalog nicht abrufen: {e}")
+        print(f"\n[Changelog] Could not fetch Live2D catalog: {e}")
     print("[Info] Patch Notes & Status: Announcements / Data Status auf azurlane.nagami.moe")
 
 if __name__ == "__main__":
     sync_engine()
+
+

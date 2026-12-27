@@ -1,4 +1,4 @@
-import os
+﻿import os
 import re
 import json
 import time
@@ -38,9 +38,9 @@ VOICE_MAP = {
     "main_2_ex": ["main_2_ex"],
     "main_3": ["main_3"],
     "main_3_ex": ["main_3_ex"],
-    "touch_body": ["touch_1", "touch_body"],
+    "touch_body": ["touch", "touch_1", "touch_body"],
     "touch_body_ex": ["touch_1_ex", "touch_body_ex"],
-    "touch_special": ["touch_2", "touch_special"],
+    "touch_special": ["touch2", "touch_2", "touch_special"],
     "touch_special_ex": ["touch_2_ex", "touch_special_ex"],
     "touch_head": ["touch_head", "headtouch"],
     "touch_head_ex": ["touch_head_ex", "headtouch_ex"],
@@ -203,14 +203,14 @@ def load_catalog():
 
     catalog_list.sort(key=lambda x: x["display_name"].lower())
     return catalog_list
-def download_single_skin(item):
+def download_single_skin(item, force=False):
     folder = item["folder"]
     skin_code = item["skin_code"]
     ship_id = item["ship_id"]
     skin_id = item["skin_id"]
     bg_name = item["bg"]
 
-    if is_skin_complete(folder):
+    if not force and is_skin_complete(folder):
         print("Skin already downloaded!")
         return False
 
@@ -459,7 +459,7 @@ def main():
     cli_query = " ".join(args).strip() if args else None
 
     if force_mode:
-        print("[Force Mode] Bestehende Skins werden bei Auswahl neu heruntergeladen.")
+        print("[Force Mode] Existing skins will be re-downloaded when selected.")
 
     catalog = load_catalog()
     if not catalog:
@@ -478,7 +478,7 @@ def main():
         import get_all_skins as ses
         q_low = query.lower()
 
-        # 1. Live2D-Treffer aus bestehendem Katalog
+        # 1. Live2D matches from existing catalog
         by_norm = {}
         def _nk(s): return re.sub(r"[^a-z0-9]+", "", str(s or "").lower())
 
@@ -495,7 +495,7 @@ def main():
                     "static_ship": None,
                 }
 
-        # 2. Dynamic/Spine-Treffer aus spine/index.json (JP-Server)
+        # 2. Dynamic/Spine matches from spine/index.json (JP server)
         sp_idx = fetch_json(f"{DATA_BASE}/spine/index.json") or {}
         sp_raw = sp_idx.get("skins") or {}
         sp_list = sp_raw.values() if isinstance(sp_raw, dict) else sp_raw
@@ -523,18 +523,25 @@ def main():
                         "static_ship": None,
                     }
 
-        # 3. Static-Treffer aus ships/index.json (JP-Server)
-        sh_idx = fetch_json(f"{DATA_BASE}/ships/index.json") or {}
-        for sh in (sh_idx.get("ships") or []):
+        # 3. Static matches from paintingface/index.json (JP server)
+        sh_idx = fetch_json(f"{DATA_BASE}/paintingface/index.json") or {}
+        for sh in (sh_idx.get("entries") or []):
             if not isinstance(sh, dict) or "JP" not in (sh.get("servers") or []):
                 continue
-            ship_en = (sh.get("names") or {}).get("EN") or (sh.get("names") or {}).get("JP") or sh.get("painting") or ""
-            disp = f"{ship_en} - Default"
+            ship_names = sh.get("shipName") or sh.get("names") or {}
+            skin_names = sh.get("skinName") or {}
+            ship_en = (ship_names.get("EN") or ship_names.get("JP") or sh.get("painting") or "").strip()
+            raw_sk = (skin_names.get("EN") or skin_names.get("JP") or "").strip()
+            gid = str(sh.get("groupId") or "").strip()
+            sid = str(sh.get("skinId") or "").strip()
+            is_def = (not raw_sk) or (raw_sk.lower() == ship_en.lower()) or (gid and sid == f"{gid}0")
+            sk_en = "Default" if is_def else raw_sk
+            disp = f"{ship_en} - {sk_en}"
             asset = str(sh.get("painting") or "")
             if q_low in disp.lower() or q_low in asset.lower():
                 k = _nk(disp)
                 if k not in by_norm:
-                    fld = f"static_{ses.slugify_extra(ship_en, 'default', sh.get('groupId') or asset)}"
+                    fld = f"static_{ses.slugify_extra(ship_en, sk_en, sid or asset)}"
                     by_norm[k] = {
                         "kind": "static",
                         "display_name": disp,
@@ -554,8 +561,8 @@ def main():
                 dyn_fld = f"dyn_{ses.slugify_extra((m['dyn_entry'].get('shipName') or {}).get('EN') or '', (m['dyn_entry'].get('skinName') or {}).get('EN') or 'Default', m['dyn_entry'].get('id', ''))}"
                 return is_skin_complete(m["folder"]) and os.path.exists(os.path.join(ASSETS_DIR, dyn_fld, "spine_bundle.js"))
             if m["kind"] == "dynamic":
-                return os.path.exists(os.path.join(ASSETS_DIR, m["folder"], "spine_bundle.js"))
-            return os.path.exists(os.path.join(ASSETS_DIR, m["folder"], "painting.png"))
+                return os.path.exists(os.path.join(ASSETS_DIR, m["folder"], "spine_bundle.js")) and os.path.exists(os.path.join(ASSETS_DIR, m["folder"], "painting_face.json"))
+            return os.path.exists(os.path.join(ASSETS_DIR, m["folder"], "painting.png")) and os.path.exists(os.path.join(ASSETS_DIR, m["folder"], "painting_face.json"))
 
         selected = None
         if not matches:
@@ -591,7 +598,8 @@ def main():
                     if os.path.exists(marker):
                         try: os.remove(marker)
                         except OSError: pass
-                    ok = bool(download_single_skin(selected["l2d_item"]))
+                    ok = bool(download_single_skin(selected["l2d_item"], force=do_force))
+                    if ok: ses.download_painting_face(selected["skin_code"], os.path.join(ASSETS_DIR, selected["folder"]), force=do_force)
                     if ok: rebuild_js_lists()
                 if selected["dyn_entry"]:
                     res_d = ses.sync_dynamic_skin(selected["dyn_entry"], force=do_force)
@@ -612,3 +620,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

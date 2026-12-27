@@ -1,7 +1,7 @@
 (function () {
     const skinCodeToFolder = {};
 
-    // Baut automatisch eine Map von skinCode (z.B. "aerbien_5") -> lokaler Ordnername
+    // Automatically builds a map from skinCode (e.g. "aerbien_5") -> local folder name
     async function initSkinMapping() {
         if (typeof charData === 'undefined') return;
         const folders = Object.values(charData);
@@ -21,7 +21,7 @@
     function resolveLocalUrl(urlStr) {
         if (!urlStr || typeof urlStr !== 'string') return urlStr;
 
-        // 1. Live2D-Assets (model3.json, moc3, Texturen, Motions) umleiten
+        // 1. Redirect Live2D assets (model3.json, moc3, textures, motions)
         const assetMatch = urlStr.match(/azlassets\.nagami\.moe\/(?:[A-Z]+\/)?live2d\/([^\/]+)\/(.+)$/i);
         if (assetMatch) {
             const rawCode = assetMatch[1].toLowerCase();
@@ -33,7 +33,7 @@
             return `./assets/${folder}/${restPath}`;
         }
 
-        // 2. states.json umleiten
+        // 2. Redirect states.json
         const stateMatch = urlStr.match(/data\.nagami\.moe\/(?:live2d|l2d)\/(?:[A-Z]+\/)?([^\/?]+)\.json/i);
         if (stateMatch) {
             const rawCode = stateMatch[1].toLowerCase();
@@ -47,7 +47,7 @@
             return `./assets/bg/${bgMatch[1]}`;
         }
 
-        // 4. Audio-Dateien (.ogg) umleiten
+        // 4. Redirect audio files (.ogg)
         const audioMatch = urlStr.match(/azlassets\.nagami\.moe\/(?:[A-Z]+\/)?(?:voices|audio)\/([^\/]+)\/([^\/?]+)/i);
         if (audioMatch) {
             const rawCode = audioMatch[1].toLowerCase();
@@ -58,7 +58,7 @@
         return urlStr;
     }
 
-    // window.fetch abfangen
+    // Intercept window.fetch
     const origFetch = window.fetch.bind(window);
     window.fetch = function (resource, init) {
         if (typeof resource === 'string') {
@@ -72,7 +72,7 @@
         return origFetch(resource, init);
     };
 
-    // XMLHttpRequest abfangen (wird von PIXI / Cubism genutzt)
+    // Intercept XMLHttpRequest (used by PIXI / Cubism)
     const origXhrOpen = XMLHttpRequest.prototype.open;
     XMLHttpRequest.prototype.open = function (method, url, ...rest) {
         return origXhrOpen.call(this, method, resolveLocalUrl(url), ...rest);

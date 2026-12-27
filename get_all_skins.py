@@ -1,4 +1,4 @@
-import base64
+﻿import base64
 import os
 import re
 import json
@@ -44,9 +44,9 @@ VOICE_MAP = {
     "main_2_ex": ["main_2_ex"],
     "main_3": ["main_3"],
     "main_3_ex": ["main_3_ex"],
-    "touch_body": ["touch_1", "touch_body"],
+    "touch_body": ["touch", "touch_1", "touch_body"],
     "touch_body_ex": ["touch_1_ex", "touch_body_ex"],
-    "touch_special": ["touch_2", "touch_special"],
+    "touch_special": ["touch2", "touch_2", "touch_special"],
     "touch_special_ex": ["touch_2_ex", "touch_special_ex"],
     "touch_head": ["touch_head", "headtouch"],
     "touch_head_ex": ["touch_head_ex", "headtouch_ex"],
@@ -161,7 +161,7 @@ def discover_new_skins():
             print(f"  [Debug] {url} -> {e}")
 
     if not isinstance(mapping, dict):
-        print("[Catalog] Could not fetch l2d_mapping.json – continuing with local folders.")
+        print("[Catalog] Could not fetch l2d_mapping.json â€“ continuing with local folders.")
         return {}
     states_map = {}
     for url in [
@@ -694,6 +694,30 @@ def slugify_extra(ship_name, skin_name, fallback_id):
     raw = f"{ship_name}_{skin_name}".strip().lower()
     return re.sub(r"[^a-z0-9]+", "_", raw).strip("_") or f"skin_{fallback_id}"
 
+def detect_skin_quotes(skin_id, ship_id, asset=""):
+    sid = str(skin_id or "").strip()
+    gid = str(ship_id or "").strip()
+    base_sid = f"{gid}0" if gid else ""
+    if not sid or sid == gid or sid == base_sid:
+        return []
+    sv = fetch_json(f"{DATA_BASE}/voices/JP/{sid}.json")
+    bv = fetch_json(f"{DATA_BASE}/voices/JP/{base_sid}.json") if base_sid else {}
+    if not isinstance(sv, dict):
+        return []
+    s_entries = sv.get(sid) or sv.get(asset) or sv
+    b_entries = (bv.get(base_sid) or bv) if isinstance(bv, dict) else {}
+    if not isinstance(s_entries, dict):
+        return []
+    out = []
+    for k, v in s_entries.items():
+        if not isinstance(v, dict): continue
+        sc = v.get("cue") or v.get("audio") or ""
+        b_ent = b_entries.get(k) if isinstance(b_entries, dict) else None
+        bc = b_ent.get("cue") or b_ent.get("audio") or "" if isinstance(b_ent, dict) else ""
+        if sc and sc != bc:
+            out.append(k)
+    return sorted(out)
+
 def download_voices_and_subtitles(skin_dir, skin_id="", ship_id="", asset="", force=False):
     sub_path = os.path.join(skin_dir, "subtitles.json")
     sounds_dir = os.path.join(skin_dir, "sounds")
@@ -778,6 +802,25 @@ def build_offline_spine_bundle(skin_dir, model_meta):
     open(os.path.join(skin_dir, "spine_bundle.js"), "w", encoding="utf-8").write("window.__ACTIVE_SPINE_BUNDLE__ = " + json.dumps(bundle, ensure_ascii=False) + ";\n")
     return True
 
+RARITY_BG_MAP = {}
+
+def resolve_and_download_bg(bg_code, force=False):
+    raw = str(bg_code or "").strip()
+    if not raw:
+        return ""
+    clean = re.sub(r"\.(png|jpg|jpeg|webp)$", "", raw, flags=re.IGNORECASE)
+    cands = [f"star_level_bg_{clean}", clean] if clean.isdigit() else [clean, f"bg_{clean}"]
+    for cand in cands:
+        for ext in ("png", "webp", "jpg"):
+            dest = os.path.join(BG_DIR, f"{cand}.{ext}")
+            if os.path.exists(dest) and os.path.getsize(dest) > 0:
+                return f"{cand}.{ext}"
+        for prefix in (f"{ASSETS_BASE}/JP/background", f"{ASSETS_BASE}/JP/bg", f"{ASSETS_BASE}/EN/background", f"{ASSETS_BASE}/background"):
+            dest = os.path.join(BG_DIR, f"{cand}.png")
+            if download_file(f"{prefix}/{urllib.parse.quote(cand)}.png", dest, overwrite=force):
+                return f"{cand}.png"
+    return ""
+
 def sync_dynamic_skin(entry, force=False):
     sid, asset = str(entry.get("id") or "").strip(), str(entry.get("asset") or "").strip()
     if not sid or not asset: return None
@@ -805,34 +848,99 @@ def sync_dynamic_skin(entry, force=False):
     p_dest = os.path.join(sdir, "painting.png")
     has_p = (os.path.exists(p_dest) and not force) or bool(download_file(f"{ASSETS_BASE}/JP/painting/{urllib.parse.quote(asset)}.png", p_dest, overwrite=force))
     download_icon(asset, sdir, force=force)
-    bg_file = download_bg(entry.get("background"))
+    bg_file = resolve_and_download_bg(s_meta.get("background") or entry.get("background") or "", force=force)
     if not build_offline_spine_bundle(sdir, m_meta): return None
     download_voices_and_subtitles(sdir, sid, ship_id, asset, force=force)
+    download_painting_face(asset, sdir, force=force)
     meta = {"skinId": sid, "shipId": ship_id, "asset": asset, "shipName": ship_en, "skinName": skin_en, "displayName": f"{ship_en} - {skin_en}", "mode": "dual" if has_p else "spine", "hasPainting": has_p, "bg": bg_file}
     open(os.path.join(sdir, "meta.json"), "w", encoding="utf-8").write(json.dumps(meta, indent=2, ensure_ascii=False))
     return folder
+def download_painting_face(asset, sdir, force=False):
+    pf_dest = os.path.join(sdir, "painting_face.json")
+    if os.path.exists(pf_dest) and not force:
+        return True
+    pf_data = None
+    pf_data = fetch_json(f"{DATA_BASE}/paintingface/JP/skins/{urllib.parse.quote(asset)}.json")
+    if not isinstance(pf_data, dict) or not pf_data.get("layers") or not pf_data.get("faces"):
+        return False
+    rel_files = set()
+    for lyr in pf_data.get("layers", []):
+        if lyr.get("file"): rel_files.add(lyr["file"])
+    for fc in pf_data.get("faces", []):
+        if fc.get("file"): rel_files.add(fc["file"])
+        if fc.get("subFile"): rel_files.add(fc["subFile"])
+    for rf in sorted(rel_files):
+        clean_rf = rf.lstrip("/")
+        local_p = os.path.join(sdir, "pf", *clean_rf.split("/"))
+        os.makedirs(os.path.dirname(local_p), exist_ok=True)
+        if not os.path.exists(local_p) or force:
+            if not download_file(f"{ASSETS_BASE}/JP/paintingface/{urllib.parse.quote(asset)}/{clean_rf}", local_p, overwrite=force):
+                download_file(f"{ASSETS_BASE}/JP/paintingface/{urllib.parse.quote(asset)}/{clean_rf}", local_p, overwrite=force)
+    open(pf_dest, "w", encoding="utf-8").write(json.dumps(pf_data, ensure_ascii=False))
+    return True
+
 def sync_static_ship(ship, force=False):
     asset = str(ship.get("painting") or "").strip()
     gid = str(ship.get("groupId") or "").strip()
-    tid = str(ship.get("templateId") or "").strip()
-    if not asset: return None
-    ship_en = (ship.get("names") or {}).get("EN") or (ship.get("names") or {}).get("JP") or asset
-    folder = f"static_{slugify_extra(ship_en, 'default', gid or asset)}"
+    sid = str(ship.get("skinId") or ship.get("templateId") or "").strip()
+    if not asset:
+        return None
+    ship_names = ship.get("shipName") or ship.get("names") or {}
+    skin_names = ship.get("skinName") or {}
+    ship_en = (ship_names.get("EN") or ship_names.get("JP") or asset).strip()
+    raw_skin_en = (skin_names.get("EN") or skin_names.get("JP") or "").strip()
+    is_default = (not raw_skin_en) or (raw_skin_en.lower() == ship_en.lower()) or (gid and sid == f"{gid}0")
+    skin_en = "Default" if is_default else raw_skin_en
+    display_name = f"{ship_en} - {skin_en}"
+    folder = f"static_{slugify_extra(ship_en, skin_en, sid or asset)}"
     sdir = os.path.join(ASSETS_DIR, folder)
     p_dest = os.path.join(sdir, "painting.png")
     if os.path.exists(p_dest) and not force:
-        download_voices_and_subtitles(sdir, tid, gid, asset, force=False)
+        download_voices_and_subtitles(sdir, sid, gid, asset, force=False)
+        download_painting_face(asset, sdir, force=False)
         return folder
     os.makedirs(sdir, exist_ok=True)
     if not download_file(f"{ASSETS_BASE}/JP/painting/{urllib.parse.quote(asset)}.png", p_dest, overwrite=force):
         if not download_file(f"{ASSETS_BASE}/EN/painting/{urllib.parse.quote(asset)}.png", p_dest, overwrite=force):
             try:
-                if not os.listdir(sdir): os.rmdir(sdir)
-            except Exception: pass
+                if not os.listdir(sdir):
+                    os.rmdir(sdir)
+            except Exception:
+                pass
             return None
     download_icon(asset, sdir, force=force)
-    download_voices_and_subtitles(sdir, tid, gid, asset, force=force)
-    meta = {"skinId": tid, "shipId": gid, "asset": asset, "shipName": ship_en, "skinName": "Default", "displayName": f"{ship_en} - Default", "mode": "static", "hasPainting": True, "bg": ""}
+    download_voices_and_subtitles(sdir, sid, gid, asset, force=force)
+    download_painting_face(asset, sdir, force=force)
+    sq = [] if is_default else detect_skin_quotes(sid, gid, asset)
+    raw_bg = ""
+    tags = ship.get("tags") or []
+    if asset:
+        sk_detail = fetch_json(f"{DATA_BASE}/paintingface/JP/skins/{urllib.parse.quote(asset)}.json") or {}
+        if isinstance(sk_detail, dict):
+            raw_bg = sk_detail.get("background") or ""
+            if not raw_bg:
+                for v in (sk_detail.get("variants") or []):
+                    if isinstance(v, dict) and v.get("background"):
+                        raw_bg = v.get("background")
+                        break
+    if not raw_bg:
+        r_val = int(ship.get("_rarity") or 4)
+        if "retrofit" in skin_en.lower() and r_val < 6:
+            r_val += 1
+        raw_bg = ""
+    bg_file = resolve_and_download_bg(raw_bg, force=force)
+    meta = {
+        "skinId": sid,
+        "shipId": gid,
+        "asset": asset,
+        "shipName": ship_en,
+        "skinName": skin_en,
+        "displayName": display_name,
+        "mode": "static",
+        "hasPainting": True,
+        "bg": bg_file,
+        "skinQuotes": sq
+    }
     open(os.path.join(sdir, "meta.json"), "w", encoding="utf-8").write(json.dumps(meta, indent=2, ensure_ascii=False))
     return folder
 
@@ -891,13 +999,13 @@ def ask_skin_types(args):
         return {"l2d", "dynamic", "dualform", "static"}
     if chosen:
         return chosen
-    print("\nWelche Skin-Arten sollen heruntergeladen werden?")
+    print("\nWhich skin types should be downloaded?")
     print("  [1] Live2D (l2d)")
     print("  [2] Dynamic / Spine (dynamic)")
     print("  [3] Dual-Form (dualform)")
     print("  [4] Static (static)")
-    print("  [all] Alle 4 Typen")
-    raw = input("Auswahl (z.B. 1,2,3 oder l2d,dynamic,dualform): ").strip().lower()
+    print("  [all] All 4 types")
+    raw = input("Selection (e.g. 1,2,3 or l2d,dynamic,dualform): ").strip().lower()
     if not raw or raw == "all":
         return {"l2d", "dynamic", "dualform", "static"}
     aliases = {"1": "l2d", "l2d": "l2d", "live2d": "l2d", "2": "dynamic", "dynamic": "dynamic", "dyn": "dynamic", "spine": "dynamic", "3": "dualform", "dualform": "dualform", "dual": "dualform", "4": "static", "static": "static"}
@@ -939,7 +1047,7 @@ if __name__ == "__main__":
         dyn_norms.add(_nk(f"{sh} - {sk}"))
     dual_norms = l2d_norms & dyn_norms
 
-    # 1. Live2D & Dual-Form Live2D-Teil
+    # 1. Live2D & Dual-Form Live2D part
     if "l2d" in selected_types or "dualform" in selected_types:
         l2d_folders = []
         for fld, info in sorted(discovered.items()):
@@ -956,7 +1064,7 @@ if __name__ == "__main__":
                 print(f"  [L2D {i}/{len(l2d_folders)}] Synced {fut.result()}")
         rebuild_js_lists(discovered)
 
-    # 2. Dynamic & Dual-Form Dynamic-Teil
+    # 2. Dynamic & Dual-Form Dynamic part
     if "dynamic" in selected_types or "dualform" in selected_types:
         target_dyn = []
         for v in dyn_items:
@@ -975,20 +1083,37 @@ if __name__ == "__main__":
                 print(f"  [Dyn {i}/{len(target_dyn)}] {'Ready' if res else 'Skipped'}: {(it.get('displayName') or {}).get('EN') or it.get('asset')} -> {res or '-'}")
                 if i % 15 == 0: rebuild_extra_skins_js()
 
-    # 3. Static
+    # 3. Static (all skins, defaults, and retrofits via paintingface/index.json)
     if "static" in selected_types:
         s_idx = fetch_json(f"{DATA_BASE}/ships/index.json") or {}
-        ships = [s for s in (s_idx.get("ships") or []) if isinstance(s, dict) and "JP" in (s.get("servers") or [])]
+        rarity_by_gid = {str(sh.get("groupId")): int(sh.get("rarity") or 4) for sh in (s_idx.get("ships") or []) if isinstance(sh, dict) and sh.get("groupId")}
+        p_idx = fetch_json(f"{DATA_BASE}/paintingface/index.json") or {}
+        ships = [s for s in (p_idx.get("entries") or []) if isinstance(s, dict) and "JP" in (s.get("servers") or [])]
+        for s in ships:
+            s["_rarity"] = rarity_by_gid.get(str(s.get("groupId") or ""), 4)
         seen = existing_assets()
-        ships = [s for s in ships if str(s.get("painting") or "").lower() not in seen]
+        if not force_mode:
+            ships = [s for s in ships if str(s.get("painting") or "").lower() not in seen]
         if filter_terms:
-            ships = [s for s in ships if any(t in f"{s.get('painting','')} {(s.get('names') or {}).get('EN','')}".lower() for t in filter_terms)]
-        print(f"[Static] Syncing {len(ships)} Static ship artwork(s)...")
+            ships = [
+                s for s in ships
+                if any(
+                    t in f"{s.get('painting','')} {(s.get('shipName') or {}).get('EN','')} {(s.get('skinName') or {}).get('EN','')}".lower()
+                    for t in filter_terms
+                )
+            ]
+        print(f"[Static] Syncing {len(ships)} Static skin/ship artwork(s)...")
         with ThreadPoolExecutor(max_workers=6) as ex:
             futs = {ex.submit(sync_static_ship, sh, force_mode): sh for sh in ships}
             for i, fut in enumerate(as_completed(futs), 1):
                 sh, res = futs[fut], fut.result()
-                print(f"  [Static {i}/{len(ships)}] {'Ready' if res else 'Skipped'}: {(sh.get('names') or {}).get('EN') or sh.get('painting')} -> {res or '-'}")
+                lbl = f"{(sh.get('shipName') or {}).get('EN') or sh.get('painting')} - {(sh.get('skinName') or {}).get('EN') or 'Default'}"
+                print(f"  [Static {i}/{len(ships)}] {'Ready' if res else 'Skipped'}: {lbl} -> {res or '-'}")
                 if i % 25 == 0: rebuild_extra_skins_js()
 
     rebuild_extra_skins_js()
+
+
+
+
+
