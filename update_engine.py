@@ -88,6 +88,8 @@ def discover_entry_nodes():
 
 
 def build_nagami_spine_bundle(new_manifest):
+    if os.path.exists(os.path.join(OUT_DIR, 'nagami-spine-bundle.js')):
+        return True
     spine_chunk = None
     for fname in sorted(os.listdir(OUT_DIR)):
         if not fname.endswith(".js") or fname in ("engine-entry.js", "nagami-bundle.js", "nagami-spine-bundle.js"):
