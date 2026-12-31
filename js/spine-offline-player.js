@@ -1,4 +1,4 @@
-﻿(function(global) {
+(function(global) {
   'use strict';
 
   function b64ToUint8(b64) {
@@ -104,6 +104,11 @@
     }
     async load(folder) {
       await this.loadSkinMeta(folder);
+      this.modelMeta = null;
+      try {
+        const mr = await fetch('./assets/' + folder + '/spine_model.json');
+        if (mr.ok) this.modelMeta = await mr.json();
+      } catch (_) {}
       this.destroy();
       const bundle = await loadBundleScript(folder);
       const root = new PIXI.Container();
@@ -211,18 +216,66 @@
       }
       return '0';
     }
+    getHitboxes() {
+      const boxes = [];
+      if (!this.container) return boxes;
+
+      const areas = this.modelMeta && Array.isArray(this.modelMeta.hitAreas) ? this.modelMeta.hitAreas : [];
+      if (areas.length > 0) {
+        const sorted = areas.slice().sort((a, b) => {
+          const ay = ((a.rootPosition && a.rootPosition[1]) || 0) + ((a.position && a.position[1]) || 0);
+          const by = ((b.rootPosition && b.rootPosition[1]) || 0) + ((b.position && b.position[1]) || 0);
+          return by - ay;
+        });
+        const labelMap = { '3': 'Head', 'drag': 'Body', '2': 'Body', '1': 'Special touch' };
+
+        for (const e of sorted) {
+          if (!e || !Array.isArray(e.position) || !Array.isArray(e.size)) continue;
+          const rp = Array.isArray(e.rootPosition) ? e.rootPosition : [0, 0];
+          const pv = Array.isArray(e.pivot) ? e.pivot : [0.5, 0.5];
+          const lx = rp[0] + e.position[0] - e.size[0] * pv[0];
+          const ly = -(rp[1] + e.position[1]) - e.size[1] * (1 - pv[1]);
+          const p1 = this.container.toGlobal(new PIXI.Point(lx, ly));
+          const p2 = this.container.toGlobal(new PIXI.Point(lx + e.size[0], ly + e.size[1]));
+          const rawName = String(e.name || 'Body');
+          const label = labelMap[rawName.toLowerCase()] || rawName;
+          boxes.push({
+            name: label,
+            rawName: rawName,
+            left: Math.min(p1.x, p2.x),
+            top: Math.min(p1.y, p2.y),
+            width: Math.abs(p2.x - p1.x),
+            height: Math.abs(p2.y - p1.y)
+          });
+        }
+      }
+      return boxes;
+    }
+
+    hitTest(clientX, clientY) {
+      const boxes = this.getHitboxes();
+      let best = null;
+      for (let i = 0; i < boxes.length; i++) {
+        const b = boxes[i];
+        if (clientX >= b.left && clientX <= b.left + b.width &&
+            clientY >= b.top && clientY <= b.top + b.height) {
+          const area = b.width * b.height;
+          if (!best || area <= best.area) best = { box: b, area };
+        }
+      }
+      return best ? best.box.name : null;
+    }
     fitToScreen() {
       if (!this.container || !this.app) return;
       const w = this.app.renderer.width, h = this.app.renderer.height;
       this.container.scale.set(1, 1); this.container.position.set(0, 0);
       for (const it of this.spines) it.spine.update(0.016);
       const b = this.container.getLocalBounds();
-      const sizeEl = document.getElementById('modelSizeSlider');
-      const xEl = document.getElementById('modelXSlider');
-      const yEl = document.getElementById('modelYSlider');
-      const userScale = sizeEl ? (parseFloat(sizeEl.value) / 100) : 1.0;
-      const offX = xEl ? parseFloat(xEl.value) : 0;
-      const offY = yEl ? parseFloat(yEl.value) : 0;
+      const charKey = (window.viewerInstance && window.viewerInstance.currentCharFolder) || localStorage.getItem('selectedCharacter') || 'default';
+      const savedPct = parseFloat(localStorage.getItem('modelSizePct_' + charKey));
+      const userScale = (!isNaN(savedPct) && savedPct > 0) ? (savedPct / 100) : 1.0;
+      const offX = parseFloat(localStorage.getItem('modelOffsetX_' + charKey) || 0);
+      const offY = parseFloat(localStorage.getItem('modelOffsetY_' + charKey) || 0);
       if (b.width > 10 && b.height > 10) {
         const aspect = b.width / b.height;
         const baseS = aspect >= 1.25 ? Math.max(w / b.width, h / b.height) : (h / b.height);

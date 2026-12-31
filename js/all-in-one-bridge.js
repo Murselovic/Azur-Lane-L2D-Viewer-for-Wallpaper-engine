@@ -1,4 +1,4 @@
-﻿(function(global) {
+(function(global) {
   'use strict';
 
   // Single-voice deduplicator: allow only local /sounds/ OGGs and block NagamiCore internal audio from interrupting them
@@ -268,12 +268,11 @@
     const img = document.getElementById('staticArtworkImg');
     if (!img || !img.naturalWidth || !img.naturalHeight) return;
     const isScene = (img.naturalWidth / img.naturalHeight) >= 1.25;
-    const sizeEl = document.getElementById('modelSizeSlider');
-    const xEl = document.getElementById('modelXSlider');
-    const yEl = document.getElementById('modelYSlider');
-    const sc = sizeEl ? (parseFloat(sizeEl.value) / 100) : 1.0;
-    const ox = xEl ? parseFloat(xEl.value) : 0;
-    const oy = yEl ? parseFloat(yEl.value) : 0;
+    const charKey = (window.viewerInstance && window.viewerInstance.currentCharFolder) || localStorage.getItem('selectedCharacter') || 'default';
+    const savedPct = parseFloat(localStorage.getItem('modelSizePct_' + charKey));
+    const sc = (!isNaN(savedPct) && savedPct > 0) ? (savedPct / 100) : 1.0;
+    const ox = parseFloat(localStorage.getItem('modelOffsetX_' + charKey) || 0);
+    const oy = parseFloat(localStorage.getItem('modelOffsetY_' + charKey) || 0);
     img.style.width = isScene ? '100vw' : 'auto';
     img.style.height = '100vh';
     img.style.maxWidth = isScene ? 'none' : '100vw';
@@ -591,6 +590,12 @@ function triggerSpineMotion(motionGroup, isOath) {
         const names = sd.animations.map(a => a.name);
         const candidates = isOath ? [low + '_ex', low] : [low];
         if (low === 'get') candidates.push('unlock');
+        if (low === 'touch_special' || low === 'special') candidates.push('touch2', 'special', 'touch');
+        if (low === 'touch_head' || low === 'head' || low === 'touch_body' || low.startsWith('main_')) candidates.push('touch');
+        const dragCfg = spinePlayer.skinMeta && spinePlayer.skinMeta.interaction && spinePlayer.skinMeta.interaction.drag_data && spinePlayer.skinMeta.interaction.drag_data.config_client;
+        if (Array.isArray(dragCfg) && dragCfg.length > 0 && low !== 'idle' && low !== 'normal') {
+          candidates.push(String(dragCfg[0]).toLowerCase());
+        }
         const hit = names.find(n => candidates.includes(n.toLowerCase()));
         if (hit) {
           item.spine.state.setAnimation(0, hit, false);
@@ -622,6 +627,19 @@ function triggerSpineMotion(motionGroup, isOath) {
     if (alphaBar) alphaBar.addEventListener('click', () => setTimeout(applyCardFilter, 10));
   });
 
-  global.AllInOneBridge = { getBadge, renderInMode, handleCharacter, getSkinMeta, hideExtraRenderers, applyCardFilter, triggerSpineMotion };
+    function getExtraHitboxes() { return (spinePlayer && spinePlayer.getHitboxes) ? spinePlayer.getHitboxes() : []; }
+  function hitTestExtra(x, y) { return (spinePlayer && spinePlayer.hitTest) ? spinePlayer.hitTest(x, y) : null; }
+  function hasActiveExtra() {
+    const st = document.getElementById('staticArtworkOverlay');
+    return Boolean(spinePlayer || staticFacePlayer || (st && st.style.display !== 'none'));
+  }
+
+  function updateExtraTransform() {
+    if (spinePlayer) spinePlayer.fitToScreen();
+    if (staticFacePlayer) staticFacePlayer.fitToScreen();
+    fitStaticArtwork();
+  }
+
+  global.AllInOneBridge = { getBadge, renderInMode, handleCharacter, getSkinMeta, hideExtraRenderers, applyCardFilter, triggerSpineMotion, hasActiveExtra, updateExtraTransform, getExtraHitboxes, hitTestExtra };
 })(window);
 

@@ -282,6 +282,7 @@ class Viewer {
         };
 
         this.bindCanvasInteractions();
+        this.app.ticker.add(() => { if (!this.model) this.updateHitboxOverlay(); });
 
         if (typeof charData !== 'undefined') {
             const charValues = Object.values(charData);
@@ -293,7 +294,12 @@ class Viewer {
         }
     }
     applyModelTransform() {
-        if (!this.model) return;
+        if (!this.model) {
+            if (window.AllInOneBridge && typeof window.AllInOneBridge.updateExtraTransform === 'function') {
+                window.AllInOneBridge.updateExtraTransform(this.currentCharFolder || "default");
+            }
+            return;
+        }
         const width = window.innerWidth;
         const height = window.innerHeight;
         const charKey = this.currentCharFolder || "default";
@@ -342,7 +348,38 @@ class Viewer {
         localStorage.removeItem('modelSizePct_' + charKey);
         localStorage.removeItem('modelOffsetX_' + charKey);
         localStorage.removeItem('modelOffsetY_' + charKey);
+        const sizeSlider = document.getElementById('modelSizeSlider');
+        const sizeVal = document.getElementById('modelSizeVal');
+        if (sizeSlider) sizeSlider.value = 100;
+        if (sizeVal) sizeVal.textContent = 100;
         this.applyModelTransform();
+
+        localStorage.removeItem('backgroundSize');
+        localStorage.removeItem('bgSize');
+        const bgSlider = document.getElementById('bgSizeSlider') || document.getElementById('backgroundSizeSlider');
+        const bgVal = document.getElementById('bgSizeVal') || document.getElementById('backgroundSizeVal');
+        if (bgSlider) {
+            bgSlider.value = 100;
+            bgSlider.dispatchEvent(new Event('input'));
+        }
+        if (bgVal) bgVal.textContent = 100;
+        const bgEl = document.getElementById('backgroundImagePosition');
+        if (bgEl) bgEl.style.transform = 'scale(1)';
+    }
+
+    centerModelAndBG() {
+        const charKey = this.currentCharFolder || "default";
+        localStorage.setItem('modelOffsetX_' + charKey, 0);
+        localStorage.setItem('modelOffsetY_' + charKey, 0);
+        this.applyModelTransform();
+
+        const bgPos = document.getElementById('backgroundImagePosition');
+        if (bgPos) {
+            bgPos.style.left = "0px";
+            bgPos.style.top = "0px";
+        }
+        localStorage.setItem('backgroundX', 0);
+        localStorage.setItem('backgroundY', 0);
     }
 
     async resetPose() {
@@ -599,6 +636,12 @@ class Viewer {
         const resetViewBtn = document.getElementById('resetViewBtn');
         if (resetViewBtn) {
             resetViewBtn.addEventListener('click', () => this.resetView());
+        }
+
+        const centerBtn = document.getElementById('centerModelBtn')
+            || Array.from(document.querySelectorAll('button')).find(b => b.textContent.includes('Center Model'));
+        if (centerBtn) {
+            centerBtn.addEventListener('click', () => this.centerModelAndBG());
         }
 
         const resetPoseBtn = document.getElementById('resetPoseBtn');
@@ -1122,7 +1165,8 @@ this.nagamiController.endWarmup();
         const cb = document.getElementById('showHitboxesCheckbox');
         let overlay = document.getElementById('l2d-hitbox-overlay');
 
-        if (!cb || !cb.checked || !this.model) {
+        const hasExtra = !this.model && window.AllInOneBridge && typeof window.AllInOneBridge.getExtraHitboxes === 'function';
+        if (!cb || !cb.checked || (!this.model && !hasExtra)) {
             if (overlay) overlay.innerHTML = '';
             return;
         }
@@ -1136,6 +1180,17 @@ this.nagamiController.endWarmup();
             document.body.appendChild(overlay);
         }
 
+        if (!this.model && hasExtra) {
+            let extraHtml = '';
+            for (const b of window.AllInOneBridge.getExtraHitboxes()) {
+                const isDrag = b.name.toLowerCase().includes('drag');
+                const col = isDrag ? '#38bdf8' : '#fbbf24';
+                const bg = isDrag ? 'rgba(56, 189, 248, 0.14)' : 'rgba(251, 191, 36, 0.14)';
+                extraHtml += `<div style="position:absolute;left:${Math.round(b.left)}px;top:${Math.round(b.top)}px;width:${Math.round(b.width)}px;height:${Math.round(b.height)}px;border:2px solid ${col};background:${bg};border-radius:4px;box-sizing:border-box;"><span style="position:absolute;top:2px;left:2px;background:${col};color:#0b131e;font-size:10px;font-weight:700;padding:1px 5px;border-radius:3px;white-space:nowrap;">${b.name}</span></div>`;
+            }
+            overlay.innerHTML = extraHtml;
+            return;
+        }
         const internal = this.model.internalModel;
         const core = internal && internal.coreModel;
         if (!core || !core._model) return;
@@ -1279,7 +1334,8 @@ this.nagamiController.endWarmup();
                     }
                 }
 
-                if (this.model && modelCb && modelCb.checked) {
+                const hasAnyModel = this.model || (window.AllInOneBridge && typeof window.AllInOneBridge.hasActiveExtra === 'function' && window.AllInOneBridge.hasActiveExtra());
+                if (hasAnyModel && modelCb && modelCb.checked) {
                     const charKey = this.currentCharFolder || "default";
                     const curX = parseFloat(localStorage.getItem('modelOffsetX_' + charKey) || 0) + ev.movementX;
                     const curY = parseFloat(localStorage.getItem('modelOffsetY_' + charKey) || 0) + ev.movementY;
@@ -1332,6 +1388,19 @@ this.nagamiController.endWarmup();
                     }
                 }
 
+                const canExtra = !this.model && (!disableCb || !disableCb.checked) && (!modelCb || !modelCb.checked) && (!bgCb || !bgCb.checked);
+                if (canExtra && !hasMoved && window.AllInOneBridge && typeof window.AllInOneBridge.hitTestExtra === 'function') {
+                    const hit = window.AllInOneBridge.hitTestExtra(ev.clientX, ev.clientY);
+                    if (hit) {
+                        const low = hit.toLowerCase();
+                        if (low.includes('head') || low === '3') this.startAnimation('touch_head');
+                        else if (low.includes('special') || low === '1') this.startAnimation('touch_special');
+                        else if (low.includes('body') || low.includes('drag') || low === '2') {
+                            const pool = ["touch_body", "main_1", "main_2", "main_3"];
+                            this.startAnimation(pool[Math.floor(Math.random() * pool.length)]);
+                        } else this.startAnimation(hit);
+                    }
+                }
                 activeDragPart = null;
                 dragStart = null;
             };
@@ -1573,11 +1642,19 @@ function selectBG(id) {
     const img = document.getElementById("backgroundImage")
         || document.querySelector(".backgroundimage")
         || document.querySelector("#backgroundImagePosition img");
+    const posEl = document.getElementById("backgroundImagePosition");
     if (!img) return;
     if (id) {
+        if (posEl) {
+            posEl.style.backgroundColor = '';
+            posEl.style.backgroundImage = '';
+            posEl.style.backgroundSize = '';
+        }
+        img.style.opacity = "1";
         img.src = "./assets/bg/" + id;
         img.alt = id;
         img.style.display = "block";
+        localStorage.setItem('selectedBg', id);
     } else {
         img.removeAttribute("src");
         img.style.display = "none";
@@ -1634,5 +1711,60 @@ function reloadAnimation() {
         });
     } else {
         setTimeout(initPlaybackToggles, 0);
+    }
+})();
+
+// Background modal initialization
+(function initBackgroundModal() {
+    function setup() {
+        const bgBtn = document.getElementById('openBgModalBtn')
+            || document.getElementById('bgBtn')
+            || Array.from(document.querySelectorAll('button')).find(b => b.textContent.trim().toLowerCase() === 'background');
+        const bgModal = document.getElementById('bgModal') || document.querySelector('.darken');
+        if (!bgBtn || !bgModal) return;
+
+        const listContainer = bgModal.querySelector('.selectBG, .selectBackground, #bgList, [class*="select"]');
+        const closeBtn = bgModal.querySelector('button[id*="close"], .close-btn, button');
+
+        bgBtn.addEventListener('click', () => {
+            bgModal.style.display = 'flex';
+            bgModal.classList.add('open');
+        });
+
+        if (closeBtn) {
+            closeBtn.addEventListener('click', () => {
+                bgModal.style.display = 'none';
+                bgModal.classList.remove('open');
+            });
+        }
+
+        bgModal.addEventListener('click', (e) => {
+            if (e.target === bgModal) {
+                bgModal.style.display = 'none';
+                bgModal.classList.remove('open');
+            }
+        });
+
+        if (listContainer && typeof backgroundData !== 'undefined' && Array.isArray(backgroundData)) {
+            listContainer.innerHTML = '';
+            backgroundData.forEach(fn => {
+                const item = document.createElement('div');
+                item.style.cssText = 'cursor:pointer;border:1px solid #2d3446;border-radius:6px;overflow:hidden;background:#0f1117;display:flex;flex-direction:column;';
+                item.innerHTML = '<img src="./assets/bg/' + fn + '" loading="lazy" style="width:100%;height:90px;object-fit:cover;display:block;">'
+                    + '<div style="padding:4px 6px;font-size:11px;color:#e2e8f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + fn.replace(/\.(png|jpg|jpeg|webp)$/i, '') + '</div>';
+                item.addEventListener('click', () => {
+                    if (typeof selectBG === 'function') selectBG(fn);
+                    bgModal.style.display = 'none';
+                    bgModal.classList.remove('open');
+                });
+                listContainer.appendChild(item);
+            });
+        }
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', setup);
+    } else {
+        setup();
     }
 })();

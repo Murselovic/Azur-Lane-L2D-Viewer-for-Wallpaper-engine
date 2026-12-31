@@ -1,4 +1,4 @@
-﻿(function(global) {
+(function(global) {
   'use strict';
 
   function decodeTiles(tiles, texW, texH) {
@@ -192,12 +192,11 @@
       if (!this.container || !this.app || !this.layout) return;
       const w = this.app.renderer.width, h = this.app.renderer.height;
       const cw = this.layout.canvas.width || 1600, ch = this.layout.canvas.height || 900;
-      const sizeEl = document.getElementById('modelSizeSlider');
-      const xEl = document.getElementById('modelXSlider');
-      const yEl = document.getElementById('modelYSlider');
-      const userScale = sizeEl ? (parseFloat(sizeEl.value) / 100) : 1.0;
-      const offX = xEl ? parseFloat(xEl.value) : 0;
-      const offY = yEl ? parseFloat(yEl.value) : 0;
+      const charKey = (window.viewerInstance && window.viewerInstance.currentCharFolder) || localStorage.getItem('selectedCharacter') || 'default';
+      const savedPct = parseFloat(localStorage.getItem('modelSizePct_' + charKey));
+      const userScale = (!isNaN(savedPct) && savedPct > 0) ? (savedPct / 100) : 1.0;
+      const offX = parseFloat(localStorage.getItem('modelOffsetX_' + charKey) || 0);
+      const offY = parseFloat(localStorage.getItem('modelOffsetY_' + charKey) || 0);
 
       const aspect = cw / ch;
       const baseS = aspect >= 1.25 ? Math.max(w / cw, h / ch) : (h / ch);
